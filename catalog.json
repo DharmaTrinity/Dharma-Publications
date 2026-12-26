@@ -128,5 +128,26 @@
       }
     },
     "summary": "Slovak and English editions · Markdown & PDF"
+  },
+  {
+    "id": "synthetic-culture-atlas",
+    "name": "Synthetic Culture Atlas",
+    "summary": "Slovak illustrated research edition v1.0 · original PDF & PDF-derived Markdown · English edition not yet published",
+    "status": "published",
+    "edition": "v1.0",
+    "edition_date": "2026-12-25",
+    "languages": {
+      "sk": {
+        "path": "works/synthetic-culture-atlas/sk.md",
+        "sha256": "bc9c333bb077e76c42ff1b4fab46a62f767276b99012fdd29407c957bba3d066",
+        "markdown_source": "pdf-transcription",
+        "pdf": {
+          "path": "works/synthetic-culture-atlas/sk.pdf",
+          "sha256": "56baa6ccedbfbe380718147940218d8661daae569f3fba6aeb64719253885af3",
+          "pages": 45
+        }
+      }
+    },
+    "notes": "Original PDF supplied for publication; machine-readable companion is a transcription, not a separate authored Markdown edition. Later research remains in Synthetic Culture Observatory. Image credits and licence scope remain in original PDF."
   }
 ]

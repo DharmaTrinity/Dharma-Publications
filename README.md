@@ -11,9 +11,10 @@ Filozofické, etické a technologické diela / Philosophical, ethical and techno
 | AI Lexicon | [PDF](works/ai-lexicon/sk.pdf) · [Markdown](works/ai-lexicon/sk.md) | [PDF](works/ai-lexicon/en.pdf) · [Markdown](works/ai-lexicon/en.md) |
 | Post-Work Civilization 2045 | [PDF](works/post-work-civilization/sk.pdf) · [Markdown](works/post-work-civilization/sk.md) | [PDF](works/post-work-civilization/en.pdf) · [Markdown](works/post-work-civilization/en.md) |
 | Planetary Civilization | [PDF](works/planetary-civilization/sk.pdf) · [Markdown](works/planetary-civilization/sk.md) | [PDF](works/planetary-civilization/en.pdf) · [Markdown](works/planetary-civilization/en.md) |
+| Synthetic Culture Atlas v1.0 | [PDF](works/synthetic-culture-atlas/sk.pdf) · [Markdown – textový prepis](works/synthetic-culture-atlas/sk.md) | Not yet published / Zatiaľ nevydané |
 
 [Catalogue](catalog.json) · [Local searchable catalogue](index.html) · [Editorial policy](EDITORIAL.md).
 
-Five works, each in Slovak and English, with original PDF and Markdown files. The catalogue records SHA-256 for each file; the PDF and Markdown are independently preserved editions. Published originals retain their own dates. Public reading is not an open-source licence. No private identity archive, memory or private visual references are included.
+Six works: five in Slovak and English with original PDF and Markdown editions, plus the Slovak illustrated Synthetic Culture Atlas v1.0 (original PDF and PDF-derived text transcription). The catalogue records SHA-256 for each file. Published originals retain their own dates. Public reading is not an open-source licence. No private identity archive or personal memory is included. The illustrated Atlas contains only the artwork already embedded in the approved publication.
 
-The Synthetic Culture Atlas is planned for a separate reviewed release.
+The Atlas preserves the original 25 December 2026 edition without rewriting it. For subsequent research, corrections and source-linked discoveries, see the [Synthetic Culture Observatory](https://github.com/Ligethazy/Synthetic-Culture-Observatory). The visual credits and respective licence scopes in the original PDF remain unchanged; no blanket reuse permission is asserted. An English edition has not been published.

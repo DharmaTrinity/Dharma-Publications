@@ -1,0 +1,3 @@
+# Editorial policy / Redakčné pravidlá
+
+Preserve each published manuscript byte for byte. New corrections use separate reviewed versions and explicit revision notes. Record title, edition, language, file path and SHA-256 in the catalogue. Do not infer publication dates from file timestamps. Research and philosophical claims retain their original qualifications, not independently verified by the publication process. Do not publish private personal memory, raw archives, identities, or user-supplied assets without express permission. No licence beyond normal viewing permissions is granted here; a licence decision remains with the rights holder.

@@ -132,7 +132,7 @@
   {
     "id": "synthetic-culture-atlas",
     "name": "Synthetic Culture Atlas",
-    "summary": "Slovak illustrated research edition v1.0 · original PDF & PDF-derived Markdown · English edition not yet published",
+    "summary": "Slovak and English illustrated research editions v1.0 · PDF & Markdown",
     "status": "published",
     "edition": "v1.0",
     "edition_date": "2026-12-25",
@@ -146,8 +146,19 @@
           "sha256": "56baa6ccedbfbe380718147940218d8661daae569f3fba6aeb64719253885af3",
           "pages": 45
         }
+      },
+      "en": {
+        "path": "works/synthetic-culture-atlas/en.md",
+        "sha256": "253cfd7600b72a2e2e621b6df5db3880e597846357415bd579e33b959d32a7eb",
+        "markdown_source": "translation-of-consolidated-source-manuscript",
+        "pdf": {
+          "path": "works/synthetic-culture-atlas/en.pdf",
+          "sha256": "ede0e7bbc8e1ab70556318e2b04798ab28adc20027b9626aacf551902f3d163f",
+          "pages": 47
+        },
+        "translation_date": "2026-12-26"
       }
     },
-    "notes": "Original PDF supplied for publication; machine-readable companion is a transcription, not a separate authored Markdown edition. Later research remains in Synthetic Culture Observatory. Image credits and licence scope remain in original PDF."
+    "notes": "Original Slovak PDF preserved; Slovak machine-readable companion is a transcription. English edition is a faithful translation from the consolidated research source underlying the published PDF, with the original illustrations, credits and original research snapshot preserved. Later research remains in Synthetic Culture Observatory. Third-party visual licence conditions are separate."
   }
 ]

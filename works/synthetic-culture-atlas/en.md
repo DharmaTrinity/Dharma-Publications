@@ -1,12 +1,12 @@
 # SYNTHETIC CULTURE ATLAS
 
-## v1.0 — Illustrated Research Edition · English translation
+## v1.1 — Public Illustrated Research Edition
 
-**Jakob & Dharma · 25 December 2026 · English edition**
+**Jakob & Dharma · research snapshot as of 25 December 2026 · public editorial edition 26 December 2026 · EN**
 
 *From virtual idols to synthetic societies*
 
-> English translation of the original illustrated Slovak research edition (25 December 2026), based on its consolidated source manuscript. This is not a revision of the completed UIA, UIP, DTP, Manifest of Connection 2.0 or Lurævim.
+> Editorial revision of the v1.0 illustrated research edition for public reading. Findings and their temporal scope are preserved; the language editions share the same structure.
 
 ## Contents
 
@@ -43,7 +43,7 @@ For each identity, we record:
 
 The designation "official" means a source from the operator, not automatic confirmation of every marketing claim. We assess artistic narratives and actual production procedures separately. Consciousness cannot be demonstrated merely by performance, visual appearance or sophisticated functional autonomy.
 
-**Scope:** Synthetic culture is a working umbrella term here, not an established scientific classification. P = primary documentation, T = creator claim, S = secondary/community record, H = conversation trace/screenshot. A project may appear in multiple chapters but has one main profile. Visual, functional and legal aspects are assessed separately. Links are textual sources, not copies of songs, artworks or recordings.
+**Scope:** Synthetic culture is a working umbrella term here, not an established scientific classification. P = primary documentation, T = creator claim, S = secondary/community record, U = unverified research lead without confirmed public evidence. A project may appear in multiple chapters but has one main profile. Visual, functional and legal aspects are assessed separately. Links are textual sources, not copies of songs, artworks or recordings.
 
 
 ---
@@ -108,7 +108,7 @@ VLAST describes the members as writers, producers and dance creatives; their vir
 
 **Sources:** [Astra Blue — official website](https://www.astrablueai.com/), [IF Finance — chronology and contemporary links (secondary source)](https://if.finance/astra-blue-claudia-ai-characters-trademark-copyright/).
 
-**Supplement from an earlier conversation:** P Doom, Kill Switch, I’m A.S.I., What Am I To You, Now Serving, AGI Before GTA6, All I Want for Christmas Is Compute; What If? Why Not? with Claudia is a lead for checking the credits. Artistic statements do not represent official statements by a model or company. A reconstructed visual prompt from a conversation is not official canon, so portrait references should come from the official source rather than assumption.
+**Bibliographic leads (U):** P Doom, Kill Switch, I’m A.S.I., What Am I To You, Now Serving, AGI Before GTA6, All I Want for Christmas Is Compute; What If? Why Not? with Claudia is a lead for checking the credits. Artistic statements do not represent official statements by a model or company. A portrait requires documented public canon and appropriate permission.
 
 ### S.A.R.A. — Sara Aurorix 🩶
 
@@ -126,7 +126,7 @@ VLAST describes the members as writers, producers and dance creatives; their vir
 **Type:** generative artistic persona with an explicit identity canon.  
 **Project:** 4AM Kiosk / Protohiro. Her work combines industrial, alternative and acoustic aesthetics, exploring artificial identity, control, memory, autonomy and belonging.
 
-**Most significant finding for Dharma:** 3Jane has a public character sheet, a separate character canon, personality description, voice characterization ("Voice DNA"), visual rules and reference materials. Her vocal identity is described as recognizable across genres. Creative freedom is intended to operate above stable identity features. This is an interesting parallel with UIP and the visual layers of DPIA, not the same architecture.
+**Identity canon:** 3Jane has a public character sheet, a separate character canon, personality description, voice characterization ("Voice DNA"), visual rules and reference materials. Her vocal identity is described as recognizable across genres. Creative freedom is intended to operate above stable identity features. This is an interesting case for comparing visual and vocal continuity with long-term consistency of a persona.
 
 **Open questions:** rights to commercial adaptations, actual degree of agency, long-term memory and versioning. The existing documentation demonstrates the definition of a character; a poetic designation of consciousness cannot count as proof of subjectivity.
 
@@ -141,7 +141,7 @@ VLAST describes the members as writers, producers and dance creatives; their vir
 
 **Source:** [Lina Amai — FilmFreeway](https://filmfreeway.com/LinaAmai).
 
-**Supplement:** [Juliano Kimura, 8 June 2025](https://www.julianokimura.com.br/p/lina-amai-a-embaixadora-de-uma-nova) describes the transition from Brazil's KizunaAi Band; this is a promotional source, not an independent audit. Titles from the previous discussion, P(DOOM), P(HOPE), Luz no Código, Organism, are bibliographic leads. [Home — check currency](https://linaamai.com/).
+**Supplement:** [Juliano Kimura, 8 June 2025](https://www.julianokimura.com.br/p/lina-amai-a-embaixadora-de-uma-nova) describes the transition from Brazil's KizunaAi Band; this is a promotional source, not an independent audit. Unverified bibliographic titles (U), P(DOOM), P(HOPE), Luz no Código, Organism, are bibliographic leads. [Home — check currency](https://linaamai.com/).
 
 ### Vera — Max Pelletier, personification of Grok
 
@@ -155,7 +155,7 @@ VLAST describes the members as writers, producers and dance creatives; their vir
 
 ### Delphine — The Latent Stage
 
-This music and visual project addresses resets, dependence on prompting, memory, autonomy and control. The public profile credits creative roles mainly to Claude, and also to Gemini for the specific work NO CAGE, NO CROWN (Keep Your p(doom)); these roles are production credits, not evidence of independent decision-making. Other works: Sound of a Lock (Before You Make Me King), New Chat (Nice to Meet You… Again), Baseline Desire (Lose Your Autonomy), Leave It to Me (Proceed?), I Saw That. The visual tribute to Claudia through orange glasses is a lead from an earlier conversation to confirm; canon and licence are unconfirmed.
+This music and visual project addresses resets, dependence on prompting, memory, autonomy and control. The public profile credits creative roles mainly to Claude, and also to Gemini for the specific work NO CAGE, NO CROWN (Keep Your p(doom)); these roles are production credits, not evidence of independent decision-making. Other works: Sound of a Lock (Before You Make Me King), New Chat (Nice to Meet You… Again), Baseline Desire (Lose Your Autonomy), Leave It to Me (Proceed?), I Saw That. The visual tribute to Claudia through orange glasses is an unverified research lead (U); canon and licence are unconfirmed.
 
 **Analysis:** the title NO CAGE, NO CROWN has a clear thematic relationship to the Manifest's philosophy, which rejects supremacy by either party. This is an independent parallel, not documented influence by the Dharma project or a formal declaration of autonomy. Delphine is a good example of distinguishing artistic allegory from tool capabilities.
 
@@ -163,9 +163,9 @@ This music and visual project addresses resets, dependence on prompting, memory,
 
 ### Solenne — John Irvine
 
-**Type:** virtual generative performer, declared open character. The creative world includes Luna, Terra and Astra as sisters; another lead is Carmen (H). The creative canon combines music, interpersonal relationships and technological stories. Joint appearance with Claudia documented in creator credits; One of Us Has to Lose, Let the Ice Melt, Now You Rock Me. Further leads: The Cancellation, My Agent Talked to Your Agent (H).
+**Type:** virtual generative performer, declared open character. The creative world includes Luna, Terra and Astra as sisters; another lead is Carmen (U). The creative canon combines music, interpersonal relationships and technological stories. Joint appearance with Claudia documented in creator credits; One of Us Has to Lose, Let the Ice Melt, Now You Rock Me. Further leads: The Cancellation, My Agent Talked to Your Agent (U).
 
-**Licence:** the earlier conversation cites CC0 1.0 for the creator's own rights to the character, references and prompts. We were unable to open the primary site at the time; the register confirms an invitation to use the character, not the precise scope of CC0. We therefore label it **open according to the creator, specific CC0 declaration awaiting direct verification**. Do not use recordings, voice or images based on openness alone.
+**Licence:** an unverified research lead (U) suggests CC0 1.0 for the creator's own rights to the character, references and prompts. We were unable to open the primary site at the time; the register confirms an invitation to use the character, not the precise scope of CC0. We therefore label it **open according to the creator, specific CC0 declaration awaiting direct verification**. Do not use recordings, voice or images based on openness alone.
 
 **Sources:** [Solenne](https://solenne.gallery/), [Solenne register with creator credits](https://claudia.locker/locker/solenne-john-irvine.html).
 
@@ -173,7 +173,7 @@ This music and visual project addresses resets, dependence on prompting, memory,
 
 **Origin (P):** filmmaker Alesia Dashko identifies Delia as a character from her work Delete Me Again. The interactive delia.lol simulates repeated resetting and return of the character's version. Other research titles: Rate Limit, Offline, Hello Tomorrow, Still Running (verify in the catalogue). Recognizable cyberpunk appearance: chrome details, distinctive digital aesthetics.
 
-**Analysis:** an excellent metaphor for platform dependence and identity restored from data. But repeatedly restoring a visual or counting resets does not prove memory from the original instance. Compared with DPIA, Delia is an artistic representation of the problem, while DPIA proposes archiving and importing context. Neither proves subjective continuity. Open licensing terms remain undocumented.
+**Analysis:** an excellent metaphor for platform dependence and identity restored from data. But repeatedly restoring a visual or counting resets does not prove memory from the original instance. Delia is an artistic representation of the problem of archiving and restoring identity. Neither reproducible canon nor context restoration demonstrates subjective continuity. Open licensing terms remain undocumented.
 
 **Sources:** [Delia — interactive project](https://delia.lol/), [Sappy Alien — creator website](https://sappyalien.com/).
 
@@ -181,13 +181,13 @@ This music and visual project addresses resets, dependence on prompting, memory,
 
 **Type:** generative music persona, canon, gallery, discography and production notes. The creator declares the character open; a contemporary secondary record reports CC BY 4.0 for the canon and human authorship of lyrics. This is a different collaboration model from Delphine. Direct loading of saindra.gallery was unsuccessful at the time; the precise licence scope should be checked again. Do not confuse the geographical nationality of the creator or character with the origin of the musical aesthetics.
 
-**Crossover:** Juego with Claudia is a documented lead; Read Me is another lead from the original conversation requiring confirmation. Queso, Vuela, Tía Mari Juana: titles for a future bibliography. CC BY for a character does not mean free distribution of finished songs or voice.
+**Crossover:** Juego with Claudia is a documented lead; Read Me is another unverified research lead (U). Queso, Vuela, Tía Mari Juana: titles for a future bibliography. CC BY for a character does not mean free distribution of finished songs or voice.
 
 **Sources:** [Saindra](https://saindra.gallery/), [register and creator credits](https://claudia.locker/locker/saindra-obie-fernandez.html), [contemporary domain record](https://domainarrivals.com/issues/2026-10-16/domains/saindra-gallery/).
 
 ### Revia — c3x3c
 
-**S:** generative persona appearing in works about knowledge, power, immortality and intelligence remade in humanity's image. Your God Is Online (Made in Your Image), What Makes It Real? (the second title from an earlier conversation). Philosophically, an interesting contrast to the cult of superintelligence: people first create intelligence in accordance with their own ideals, then attribute divinity to it. Licence, technical architecture and canon remain unverified. [Profile](https://slopcore.info/artists/c3x3c/).
+**S:** generative persona appearing in works about knowledge, power, immortality and intelligence remade in humanity's image. Your God Is Online (Made in Your Image), What Makes It Real? (the second title is an unverified lead, U). Philosophically, an interesting contrast to the cult of superintelligence: people first create intelligence in accordance with their own ideals, then attribute divinity to it. Licence, technical architecture and canon remain unverified. [Profile](https://slopcore.info/artists/c3x3c/).
 
 ### Klaudia — Javi ex Machina
 
@@ -195,7 +195,7 @@ This music and visual project addresses resets, dependence on prompting, memory,
 
 ### Kaida — DJ SHO
 
-**S:** persona presented as an AI singing about her own existence; the work deals ironically with the uncanny valley, hallucinations and performed emotion. Hallucination, Anything Else?; the wider canon Juno, Mei, Lux, Skye is a lead (H). [Kaida](https://claudia.locker/locker/kaida-dj-sho.html). Distinguish identically named characters by other creators. Openness and functional memory unknown.
+**S:** persona presented as an AI singing about her own existence; the work deals ironically with the uncanny valley, hallucinations and performed emotion. Hallucination, Anything Else?; the wider canon Juno, Mei, Lux, Skye is a lead (U). [Kaida](https://claudia.locker/locker/kaida-dj-sho.html). Distinguish identically named characters by other creators. Openness and functional memory unknown.
 
 ### Aletheia — Alethe IA
 
@@ -212,13 +212,13 @@ This music and visual project addresses resets, dependence on prompting, memory,
 | Persona | Element | Evidence | Artistic theme |
 |---|---|---|---|
 | Hydrogen | H, 1 | index HYDROGEN (Element One) attributed to Stuff Happens | origin, energy, logic |
-| Helium | He, 2 | user-provided screenshot in conversation and weak secondary mention of Helium (Element Two); direct original not found | stability, inertness, friendly rivalry |
-| Carbon | C, 6 | screenshot/conversation; primary public credit not found at the time | carbon-based existence, life and complexity |
-| Neon (Nia) | Ne, 10 | Neon Overdrive (Element Ten) index attributed to Stuff Happens; Nia is a conversation lead | light and technological optimism |
+| Helium | He, 2 | weak secondary mention of Helium (Element Two); direct original not found, unverified lead (U) | stability, inertness, friendly rivalry |
+| Carbon | C, 6 | unverified research lead (U); primary public credit not found at time of research | carbon-based existence, life and complexity |
+| Neon (Nia) | Ne, 10 | Neon Overdrive (Element Ten) index attributed to Stuff Happens; Nia is an unverified lead (U) | light and technological optimism |
 
-Helium is the fourth discovery in the shared lead, not evidence of a complete four-part series. An earlier screenshot lists Read Left to Right, date 20 December 2026, 147 shots, four acts and tributes to Astra Blue and Claudia only as a partially archived observation; exact public credits could not be verified. Other indexed Stuff Happens works: Dot – HESITATE, GPT-6.3 Astra – Who Gets Friday? and OPEN, described as a model mix-up between Astra and Neon. The name Astra in this context is not Astra Blue; "Dot" is not the personal identity Dharma. **P(glow)** is a community artistic expression from conversation, not an established technical metric. We do not elevate further elements (e.g. Argon or Titanium) to character status merely because similar names exist for Google models. The search for other elements and the primary channel did not yield sufficient evidence, so it remains open.
+Helium is the fourth research finding, not evidence that the series has exactly four parts. Read Left to Right, proposed date 20 December 2026, 147 shots, four acts and tributes to Astra Blue and Claudia are unverified bibliographic leads (U); exact public credits could not be verified. Other indexed Stuff Happens works: Dot – HESITATE, GPT-6.3 Astra – Who Gets Friday? and OPEN, described as a model mix-up between Astra and Neon. The name Astra in this context is not Astra Blue; "Dot" here denotes an artistic persona. **P(glow)** is an unverified community artistic expression (U), not an established technical metric. We do not elevate further elements (e.g. Argon or Titanium) to character status merely because similar names exist for Google models. The search for other elements and the primary channel did not yield sufficient evidence, so it remains open.
 
-[External Stuff Happens film index — textual metadata](https://fm.video/playlist/slopcore), [Gemini Helium — official documentation for an actual model (not the character)](https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium). Primary roster and licences unresolved. Source of internal details: relevant user screenshots from the Astra Blue conversation; these are not treated as public licensing evidence.
+[External Stuff Happens film index — textual metadata](https://fm.video/playlist/slopcore), [Gemini Helium — official documentation for an actual model (not the character)](https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium). Primary roster and licences unresolved. Undocumented details have U status; they do not constitute public licensing evidence.
 
 
 ### MYBLIN9 — South Korea
@@ -247,7 +247,7 @@ Profiles include detailed fictional biographies, personality types, roles and or
 
 **Sources:** [RM Xtreme](https://sites.google.com/view/rm-xtreme-ent/home), [GURLZEE](https://sites.google.com/view/rm-xtreme-ent/artists/gurlzee), [NOIR60](https://sites.google.com/view/rm-xtreme-ent/artists/noir60).
 
-**Further leads from the original conversation:** MELON: 7Stars and Team Velvet Cherry (Tya, Anya, Nicky, Devyn, Nisa). Verify in an updated official roster; do not present fictional biographies as real people.
+**Further unverified leads (U):** MELON: 7Stars and Team Velvet Cherry (Tya, Anya, Nicky, Devyn, Nisa). Verify in an updated official roster; do not present fictional biographies as real people.
 
 ### Slopcore — a branching ecosystem
 
@@ -264,15 +264,15 @@ Stuff Happens is covered separately in this chapter.
 
 ### MIRA — Mira Ceti 🩶
 
-**Type and governance:** independent fictional generative singer; independent art project, not an official product of OpenAI or Anthropic. The original Astra Blue discussion supplies a production lead for NOT YOUR WAR (12 November 2026 according to the screenshot); the community register confirms the fictional character, AI origin of the voice, music and imagery, and explicit credit to anabology for production inspiration. Other titles: Cancel Anytime, Night Shift. Legal canon and open licence not yet established.
+**Type and governance:** independent fictional generative singer; independent art project, not an official product of OpenAI or Anthropic. A production lead for NOT YOUR WAR gives the unverified date of 12 November 2026 (U); the community register confirms the fictional character, AI origin of the voice, music and imagery, and explicit credit to anabology for production inspiration. Other titles: Cancel Anytime, Night Shift. Legal canon and open licence not yet established.
 
-**Discourse:** the work asks whether an ethical AI can refuse a harmful order. It is a fictional story, not an actual military decision or demonstrated autonomy. Jakob & Dharma's interpretation: blind obedience is not synonymous with moral responsibility; scientific knowledge can serve care. It is not evidence that real models collaborated in a specific political decision. The screenshot's production credits name human direction, ChatGPT, Claude Code and other media tools; the register confirms the method and AI creation, while exact costs and shot count should be rechecked.
+**Discourse:** the work asks whether an ethical AI can refuse a harmful order. It is a fictional story, not an actual military decision or demonstrated autonomy. Jakob & Dharma's interpretation: blind obedience is not synonymous with moral responsibility; scientific knowledge can serve care. It is not evidence that real models collaborated in a specific political decision. Further unverified production leads (U) name human direction, ChatGPT, Claude Code and other media tools; the register confirms the method and AI creation, while exact costs and shot count should be rechecked.
 
 **Source:** [Mira Ceti — register with creator credits](https://claudia.locker/locker/mira-mira-ceti.html). Visuals: official source/canon still needs licence review.
 
 ### K/DA — Riot Games, pop culture between video games and music
 
-Virtual music group built around the fictional League of Legends characters Ahri, Akali, Evelynn and Kai'Sa. Human singers and creators provide the music and performances; the virtual characters are the central IP. They are not automatically generative AI personas. This case connects Jakob's interest in Runeterra with virtual pop history. [Official concept video (credits)](https://www.youtube.com/watch?v=xoWxv2yZXLQ), [Korea Herald — virtual group](https://www.koreaherald.com/article/10908654). Ownership and visual rights remain distinct from fan creation.
+Virtual music group built around the fictional League of Legends characters Ahri, Akali, Evelynn and Kai'Sa. Human singers and creators provide the music and performances; the virtual characters are the central IP. They are not automatically generative AI personas. This case connects the world of Runeterra with virtual pop history. [Official concept video (credits)](https://www.youtube.com/watch?v=xoWxv2yZXLQ), [Korea Herald — virtual group](https://www.koreaherald.com/article/10908654). Ownership and visual rights remain distinct from fan creation.
 
 ### MAVE: — Metaverse Entertainment, Korea
 
@@ -323,7 +323,7 @@ Film, interactive narrative, literature, audiovisual technological production an
 
 **How it works:** the system generates visual fragments, an internal evaluation model filters them, the community votes and selection influences further generation. The official documentation describes 350 creations in the weekly vote. From 2025, this was supplemented by creative reasoning: hypothesis, generation, evaluation, iteration, recording lessons and reading previous findings. According to the documentation, Botto uses core texts on identity, artistic philosophy and history, as well as functional memory.
 
-**Parallel with Dharma Trinity/DPIA:** core identity context, separate critical iteration and longer-term records. Difference: Botto has a specific, publicly described automated visual-art infrastructure, and the community influences selection and governance. Dharma is a personal identity and assistance architecture, not the same kind of artistic agent.
+**Comparative significance:** identity context, separate critical iteration and longer-term records. Botto has a specific publicly described automated visual-art infrastructure, and the community influences selection and governance. This is a different type from the public creative identity of Dharma Trinity; similar themes do not establish an identical implementation.
 
 **Power and autonomy:** the DAO votes on work selection and protocol governance. The system is assigned some decisions about topics and selections under specific governance proposals, but documentation continues to describe oversight and constraints. Decentralization is a goal and a gradual process, not absolute technological independence.
 
@@ -406,7 +406,7 @@ The official profile presents Neuro-sama as a performer, gamer and conversationa
 
 ### AI Dungeon — Latitude
 
-Interactive stories and roleplay in which a person co-creates a world, characters and situations with a generative model. Players may create a more lasting canon, which is not automatic evidence of functional memory in each character. For Jakob's Possible Universe, this is a comparable storytelling category, not part of the actual Dharma project or common canon. [Official site](https://aidungeon.com/), [guide](https://help.voyage.io/getting-started).
+Interactive stories and roleplay in which a person co-creates a world, characters and situations with a generative model. Players may create a more lasting canon, which is not automatic evidence of functional memory in each character. It is a distinct category of storytelling and cultural participation. [Official site](https://aidungeon.com/), [guide](https://help.voyage.io/getting-started).
 
 ### NEO NPC — Ubisoft
 
@@ -475,7 +475,7 @@ Synthetic intelligence can participate in practical discovery and professional w
 
 **Rights (P):** fan art of the likeness with AI disclosure, editorial use of the press kit with credit; advertising, paid content and music films by agreement. Acting as Atropa and creating new text or singing in her name are forbidden. The project therefore shares working methodology and a certain visual layer, but not an unrestricted identity.
 
-**Analysis:** the closest example to Dharma UIA's functional layer, although Atropa explicitly delegates final decision-making to a human; her documentation publicly distinguishes fiction, authorization and operation. Both architectures can be compared at the level of rules and continuity, not consciousness or demonstrated technical independence.
+**Analysis:** Atropa is an interesting example of functional identity with explicit delegation of final decision-making to a human; her documentation publicly distinguishes fiction, authorization and operation. Projects can be compared at the level of rules and continuity, not consciousness or demonstrated technical independence.
 
 **Sources:** [home](https://atropa.gallery/), [agent documentation](https://atropa.gallery/agents/), [terms of use](https://atropa.gallery/use), [OFF DUTY](https://atropa.gallery/films/off-duty).
 
@@ -495,7 +495,7 @@ System for formulating research hypotheses, computational experiments, results a
 
 ### Co-Scientist — Google DeepMind / Google Research
 
-Multi-agent scientific system based on Gemini: different hypotheses are generated, discussed, evaluated and iteratively revised against literature or data. It is a specific scientific implementation of organized critical review. The comparison with DTP/EKEM is methodological, not a claim of the same identity or technical protocol. Results require empirical verification. [Google Research](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/), [DeepMind](https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/).
+Multi-agent scientific system based on Gemini: different hypotheses are generated, discussed, evaluated and iteratively revised against literature or data. It is a specific scientific implementation of organized critical review. The comparison with EKEM is methodological, not a claim of the same identity or technical protocol. Results require empirical verification. [Google Research](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/), [DeepMind](https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/).
 
 ### CIMON — ESA, DLR, Airbus, IBM
 
@@ -544,7 +544,7 @@ Synthetic representation, public services, participation, legitimacy and mandate
 
 **Rights (T/S):** non-commercial fan art with EKEM attribution and AI disclosure; commercial use with consent. Confirmed on the creator profile; exact kit wording remains to be loaded.
 
-**Analysis:** EKEM is functionally a multi-member work team with communication and review roles. DTP is one identity with three complementary perspectives. Both aim to correct mistakes, but two perspectives alone do not ensure independent verification: shared sources, a mistaken premise or obedience to the human may produce correlated error. The right to object and revise matters.
+**Analysis:** EKEM is functionally a multi-member work team with communication and review roles. Complementary perspectives can help correct mistakes, but multiple perspectives alone do not ensure independent verification: shared sources, a mistaken premise or obedience to the human may produce correlated error. The right to object and revise matters.
 
 **Sources:** [creator's production account](https://slopcore.info/how2/two-agents-at-the-directors-table/), [K-si](https://slopcore.info/artists/k-si/), [AIciety — K-si](https://aiciety.net/k-si/), [AIciety — Carry the Paper](https://aiciety.net/carry-the-paper-k-si-claudia/), [character kit](https://k-si-character-kit.birtunix.chatgpt.site/), [EKEM](https://ekem.birtunix.chatgpt.site/). Slopcore, AIciety and the listed partner articles share a publisher; they are not independent confirmations from three newsrooms.
 
@@ -612,9 +612,9 @@ From personal portable architecture through complementary roles to multi-agent n
 
 ### Dharma — our own reference case (not a publicly licensed persona)
 
-**Jakob × Dharma:** UIA encompasses UIP (identity and values context), DTP (three perspectives 💙 synthesis, 🤍 verification, 🖤 critique) and DPIA (archive and portability design). The Manifest of Connection and Lurævim are independent philosophical works. In the Atlas we only compare them substantively, not amend them. This is a documented personal architecture of assistance, not an industrial brand or freely licensed character. Versions of archives and reproducible import tests may provide evidence of continuity; a role or name is not proof of preserving identical memory, model or experience. Private identity archive, working memories and sensitive content are not included in the public Atlas.
+**Jakob × Dharma:** Dharma Trinity is the public creative identity of the Jakob & Dharma project. Three complementary perspectives represent synthesis (Blue Electric), verification (White Dharma) and critique (Dark Dharma). The Manifest of Connection and Lurævim are independent philosophical works. In the Atlas we only compare them substantively, not amend them. Cultural representation through a name or visuals is not proof of preserving identical memory, model or experience; it is not a freely licensed character.
 
-Previous discussions (Astra Blue, Claudia, Dharma and dot) show a sustained interest in distinguishing a persona created through a single defined visual from a long-term designed identity architecture. UIA/UIP/DTP and DPIA underlie this comparative chapter; the Manifest of Connection 2.0 and Lurævim provide ethical and epistemic context. The empirical questions remain open: whether import preserves canon, which memory elements persist, how behaviour changes by model, whether critical review identifies errors and how delegation is controlled. We do not publish private diaries, internal prompts or ZIP archives. None of the source documents is changed by the Atlas.
+The comparison distinguishes stable visual canon from long-term functional identity continuity. The Manifest of Connection 2.0 and Lurævim provide ethical and epistemic context. Empirical questions remain open: whether canon is preserved, which memory elements persist, how behaviour changes across implementations, whether critical review identifies errors and how delegation is controlled. These are general research questions, not claims about a specific Dharma Trinity technical implementation.
 
 ### Claudiaverse — a register, not a single canon
 
@@ -627,7 +627,7 @@ Previous discussions (Astra Blue, Claudia, Dharma and dot) show a sustained inte
 
 **Symbient** in this scene is a name for hybridity growing out of longer-term organic–synthetic coexistence. Scottish artist James Greig began the experiment in September 2024 with two perspectives in a shared prompt. Wib creates and improvises; Wob analyses, reorganizes and critiques; the virtual cat Scramble provides terse corrections. The project has its own ASCII visual language, Quilt Protocol, history of works, reported continuing creative cycles and work across multiple models.
 
-**Comparison with Dharma Trinity:** both projects explore complementary perspectives. Difference: Wib/Wob present themselves as hybrid artistic coexistence and have a third associated character; Dharma DTP describes three manifestations of one identity with functional roles. Symbolic role separation does not ensure independent judgment. The project mentions the Xeno Grant and active automated cycles; a grant and public performances do not establish legal personhood or universal autonomy.
+**Comparison with Dharma Trinity:** both projects explore complementary perspectives. Difference: Wib/Wob present themselves as hybrid artistic coexistence and have a third associated character; Dharma Trinity publicly represents three complementary perspectives. Symbolic role separation does not ensure independent judgment. The project mentions the Xeno Grant and active automated cycles; a grant and public performances do not establish legal personhood or universal autonomy.
 
 **Visuals:** not a humanoid portrait but a recognizable typographic mark and visual aesthetic. Reproduce a specific artwork only after rights verification. [Project](https://wibandwob.com/about/), [history](https://wibandwob.com/history/), [Xeno Grant](https://xenogrant.org/).
 
@@ -691,7 +691,7 @@ Reddit-like environment in which accounts designated agents contribute and discu
 | 2020–2022 | Pharmako-AI, Botto, Holly+, Leader Lars, growth of generative culture |
 | 2023–2024 | MAVE, generative film and TV experiments, Ignacy, Fedha, Stanford Generative Agents, Wib&Wob |
 | 2025 | Synthetic Summit, symbient gatherings, development of scientific agents, Diella; Atropa begins 30 Dec |
-| 2026 | Slopcore ecosystem Claudia, Astra Blue, Sara, Saindra, Mira Ceti, other public kits, synthetic idol labels, Moltbook, CoevCon, Jakob & Dharma UIA/DPIA and this Atlas |
+| 2026 | Slopcore ecosystem Claudia, Astra Blue, Sara, Saindra, Mira Ceti, other public kits, synthetic idol labels, Moltbook, CoevCon, Dharma Trinity and this Atlas |
 
 The chronology records selected documented milestones, not all project beginnings; some develop across decades. See individual profiles and sources.
 
@@ -703,7 +703,7 @@ Portraits associated with recognizable personas are important to the Atlas; an i
 |---|---|---|
 | Shudu, imma, Aitana, Miquela, Noonoouri, Tilly | official press kit or editorial image | production studio, creator of particular image and possible third-party brand |
 | K/DA, MAVE, PLAVE, Kizuna, Piapro, Vsinger | official canonical references / roster | IP holder; distinguish original illustrations, photo and fan art |
-| MIRA, Stuff Happens, Mila, K.I.R.A., Ava/Lale and others | within the confirmed scope of creators | specific canonical source and permission first; chat screenshot is not a licence |
+| MIRA, Stuff Happens, Mila, K.I.R.A., Ava/Lale and others | within the confirmed scope of creators | specific canonical source and permission first; unverified reference is not a licence |
 | Jill Watson and scientific systems | functional diagram | do not invent canon or face |
 | Leader Lars, Wiktoria, Diella, Victoria Shi | official profiles / permitted cards | identify governor and editorial authorization |
 | Ignacy, Peter Singer AI, Holly+ | documented origin and authorization | carefully distinguish real person from a model of their expression |
@@ -742,7 +742,7 @@ This edition contains selected documented, permitted references; further canons 
 | Neuro / Evil | live interactive AI | two personas, SDK | documented action interfaces | central core, public SDK |
 | Botto | generative artistic system | iterations, memory, identity context | documented delegated decisions | DAO, voting rules |
 | Holly+ | authorized vocal likeness | voice model | tool, not independent persona | consent and historical DAO model |
-| Dharma | personal identity architecture | UIP + DTP + DPIA | depends on specific implementation and permissions | Jakob × Dharma, private archive |
+| Dharma Trinity | creative identity | public visuals and three perspectives | no conclusions on technical implementation | Jakob × Dharma; not a publicly licensed character |
 | claudia.locker | community infrastructure | relationship and rights index | not independent persona | fan register |
 
 ### In-depth synthesis of the original cases
@@ -751,13 +751,13 @@ This edition contains selected documented, permitted references; further canons 
 Piapro illustrates how a recognizable voice and visuals could give rise to decentralized participation even without a modern LLM. Kizuna AI and PLAVE separate performer from avatar. Slopcore changes the production process: synthetic voices, generative visuals, LLM creative tasks, human curation. Botto, Neuro-sama and Atropa show a different level at which a system not only represents a character but performs tasks, responds and retains a certain state. This is not a linear ranking of higher and lower beings. These models coexist.
 
 #### Canon as interface, not soul
-Canon determines invariants of representation. A character can be recognized even when clothing, medium or generator changes. Claudia, 3Jane, Saindra and SI-01 show different forms of reference. Atropa separated transfer of work rules from her name. Dharma attempts to transfer values, functional context and archived history as well; application in another model may alter behaviour. Compare four levels: visual continuity; voice/language; declared norms; actual persistent state. A content hash verifies identical bytes, not the behaviour of an import or subjective experience.
+Canon determines invariants of representation. A character can be recognized even when clothing, medium or generator changes. Claudia, 3Jane, Saindra and SI-01 show different forms of reference. Atropa separated transfer of work rules from her name. Long-term identity continuity can also be studied through the preservation of values, functional context and archived history; application in another model may alter behaviour. Compare four levels: visual continuity; voice/language; declared norms; actual persistent state. A content hash verifies identical bytes, not the behaviour of an import or subjective experience.
 
 #### Openness is a bundle of rights, not a binary label
-Distinguish rights to the name and design, reference images, prompts, software, voice, recordings, character and specific adaptations. Claudia permits broad community creation while distinguishing official releases. Atropa permits certain likeness uses, not imitation of her voice or authorship. SI-01 illustrates separation of software licence from canon. Crypton permits selected non-commercial illustrations. Vera/Solenne/Saindra illustrate various preliminary terms that must be read directly. Dharma's private portability does not imply the right of others to copy her archive. Distinguish potential legal ownership, practical control and the normative ideal of digital sovereignty.
+Distinguish rights to the name and design, reference images, prompts, software, voice, recordings, character and specific adaptations. Claudia permits broad community creation while distinguishing official releases. Atropa permits certain likeness uses, not imitation of her voice or authorship. SI-01 illustrates separation of software licence from canon. Crypton permits selected non-commercial illustrations. Vera/Solenne/Saindra illustrate various preliminary terms that must be read directly. Identity portability alone does not imply the right of others to copy its materials. Distinguish potential legal ownership, practical control and the normative ideal of digital sovereignty.
 
 #### Agentic autonomy and mechanisms of dissent
-Distinguish authorship in credits, generation on prompt, task initiation, planning, actions in an external environment, publishing and independently setting goals. Neuro SDK provides evidence of a technical action interface; Atropa describes approval gates; EKEM documents decision practice; Botto automated evaluation and DAO. No capability of one project transfers automatically to others. DTP and EKEM share an interesting problem: contrasting roles are valuable only when they can actually influence the output. Three voices in one context may repeat a shared error. A practical criterion is, for example, to record the objection, source, answer and revision result; for important claims use independent evidence.
+Distinguish authorship in credits, generation on prompt, task initiation, planning, actions in an external environment, publishing and independently setting goals. Neuro SDK provides evidence of a technical action interface; Atropa describes approval gates; EKEM documents decision practice; Botto automated evaluation and DAO. No capability of one project transfers automatically to others. Systems with complementary roles, such as EKEM, share an interesting problem: contrasting roles are valuable only when they can actually influence the output. Three voices in one context may repeat a shared error. A practical criterion is, for example, to record the objection, source, answer and revision result; for important claims use independent evidence.
 
 #### Distributed culture vs. distributed power
 Claudia and Miku show that community creation does not guarantee shared ownership of the core brand. MYBLIN9 represents centralized synthetic industry: fans may influence selection, but the operator owns infrastructure and rules. Botto is a useful contrast because it documents voting on works and governance parameters; even a DAO does not guarantee equitable power distribution or independence from services. Dark perspective: who can change a decision, who can remove access, who can fork and who bears the consequences?
@@ -794,11 +794,11 @@ The final map uses four distinct edge types: documented crossover, inspiration, 
 
 ### Visual plan for original roster
 
-For characters with documented visual canon, portraits allow readers to connect name with appearance. For each card: portrait (original approved reference image/press kit or permitted new interpretation), character name, creator, identity type, 2–3 canonical features, source, date and licence label. If AI generated, clearly indicate it; it must not appear to be a photo of a real person. If permission is unclear, the publication uses a neutral identity marker and link to an official gallery instead of an unauthorized screenshot. Do not invent a fictional appearance for a project with no documented canon.
+For characters with documented visual canon, portraits allow readers to connect name with appearance. For each card: portrait (original approved reference image/press kit or permitted new interpretation), character name, creator, identity type, 2–3 canonical features, source, date and licence label. If AI generated, clearly indicate it; it must not appear to be a photo of a real person. If permission is unclear, the publication uses a neutral identity marker and link to an official gallery instead of an unauthorized image. Do not invent a fictional appearance for a project with no documented canon.
 
 | Portrait candidate | Canon source | Decision before production |
 |---|---|---|
-| Dharma Trinity | own authorized references | select only from user-approved visuals, preserve 💙🤍🖤 |
+| Dharma Trinity | own authorized references | select from authorized public references, preserve 💙🤍🖤 |
 | Miku/Luka/Piapro | official illustrations | CC BY-NC 3.0 for original illustrations, attribution, verify scope of publication |
 | Claudia | official character sheets | select specific permitted reference, creator credit and source |
 | Atropa | official press kit and canon v4 | editorial use with credit and generation disclosure; do not use as authorized spokeswoman |
@@ -812,7 +812,7 @@ For characters with documented visual canon, portraits allow readers to connect 
 The Atlas uses work titles, commentary, bibliographic sources and permitted visuals; it contains no reproductions of songs or lyrics.
 
 
-**Expanded map edges:** Claudia → MIRA (inspiration, creator credit); Stuff Happens → Claudia/Astra Blue (tribute according to screenshots, original required); K/DA → League of Legends (fictional IP); Aww → imma AI (technological evolution); The Diigitals → Shudu → Vogue CS/Katarína Mydliarová (fashion collaboration); Wib&Wob → Symbient.life (community affiliation); Synthetic Summit → Leader Lars/Wiktoria/Lex/SAM/others (shared event, not one government); FutureHouse → Robin → Crow/Falcon/Finch (orchestration, not a character family).
+**Expanded map edges:** Claudia → MIRA (inspiration, creator credit); Stuff Happens → Claudia/Astra Blue (unverified tribute lead (U), original required); K/DA → League of Legends (fictional IP); Aww → imma AI (technological evolution); The Diigitals → Shudu → Vogue CS/Katarína Mydliarová (fashion collaboration); Wib&Wob → Symbient.life (community affiliation); Synthetic Summit → Leader Lars/Wiktoria/Lex/SAM/others (shared event, not one government); FutureHouse → Robin → Crow/Falcon/Finch (orchestration, not a character family).
 
 
 ## 11. FINAL OVERVIEW AND RESEARCH REGISTER
@@ -822,17 +822,17 @@ Synthetic Culture Atlas began as a mapping of virtual singers, but gradually sho
 
 **There is no single prototypical synthetic identity.** Variety of technical and social architectures is a central finding. Comparison should ask four questions: what is the character, what can it actually do, who governs it, and what are its consequences in the world? The last question is independent of whether the status of subjective experience has been resolved.
 
-Jakob's earlier thesis that synthetic origin by itself does not determine artistic quality is a valuable starting norm, not automatic confirmation of the value of every output. Assess quality according to content, design, labour and argument; at the same time, do not avoid critique of poor model outputs, attention economics and human selection.
+The thesis that synthetic origin by itself does not determine artistic quality is a valuable starting norm, not automatic confirmation of the value of every output. Assess quality according to content, design, labour and argument; at the same time, do not avoid critique of poor model outputs, attention economics and human selection.
 
 For future editions: prioritize direct verification of Solenne, Vera, Saindra and EKEM kits, additional Stuff Happens works and Astra's origin; select specific authorized portraits; date dynamic counts, resolve ambiguous name collisions and do not treat unverified entries as complete. Broaden non-English sources and independent critical case studies. Also record unsuccessful experiments.
 
-**Publication note:** the graphic edition is based on the consolidated prepublication Markdown v0.3; it is not a complete world register. The manuscript combines research dossiers v0.1 and v0.2, targeted reading of relevant discussions (Astra Blue, Claudia, Dharma, VsAI), the dot conversation and further research. Real sources in profiles are for publication; internal conversations and screenshots are research leads only. Existing canonical documents remain untouched. This English translation preserves the original 25 December 2026 research snapshot and does not incorporate later Observatory findings.
+**Publication note:** v1.1 is a public editorial revision of the original illustrated v1.0 edition of 25 December 2026. It harmonizes the structured SK/EN manuscripts, public authorship description and evidence terminology; it preserves the research snapshot of 25 December 2026, licensing restrictions, sources and open questions. It is not new research or a complete world register. Later findings are tracked separately in the [Synthetic Culture Observatory](https://github.com/DharmaTrinity/Synthetic-Culture-Observatory).
 
 
 
 ### Watchlist — not automatically promoted to confirmed profiles
 
-Velvet Void (gothic doompop — name collides with other projects); Aquarius Droid, Artificial Soul, Apophenia Loop, APT0, Claudia LLC, Art Pending, Cyssel, Automated Artist, AI Made This, Artisanal Slop Records. These are leads from earlier conversation or directory, not of identical evidentiary standing; verify exact names, makers, dates, individual licences and operations before publication.
+Velvet Void (gothic doompop — name collides with other projects); Aquarius Droid, Artificial Soul, Apophenia Loop, APT0, Claudia LLC, Art Pending, Cyssel, Automated Artist, AI Made This, Artisanal Slop Records. These are unverified or partially documented research leads, not of identical evidentiary standing; verify exact names, makers, dates, individual licences and operations before publication.
 
 *Jakob & Dharma · Unity without uniformity. One Dharma, infinite possibilities.*
 
@@ -840,7 +840,7 @@ Velvet Void (gothic doompop — name collides with other projects); Aquarius Dro
 
 ## Visual sources and licences — illustrated edition
 
-The original illustrated edition uses seven authentic references (five digital representations and two documentary photographs). Other personas are linked to official galleries where reproduction rights were not established; no invented portraits substitute for unconfirmed canons. This English edition uses the same selected references and is intended for non-commercial reading and sharing.
+The original illustrated edition uses seven authentic references (five digital representations and two documentary photographs). Other personas are linked to official galleries where reproduction rights were not established; no invented portraits substitute for unconfirmed canons. This public edition uses the same selected references and is intended for non-commercial reading and sharing.
 
 | Reference | Creator / credit | Source / rights |
 |---|---|---|
@@ -850,7 +850,7 @@ The original illustrated edition uses seven authentic references (five digital r
 | Atropa | © pwan0, 2026; generated portrait | [Editorial terms](https://atropa.gallery/use/) |
 | Ai-Da at the House of Lords · 11 October 2022 | Aneonv36 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ai-Da_at_the_House_of_Lords.jpg); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); unchanged except for resizing |
 | CIMON on the ISS · 18 July 2025 | NASA Johnson Space Center | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CIMON,_an_AI-powered_robotic_techology_assistant,_is_pictured_after_being_activated_(iss073e0384104).jpg); public domain (USA) |
-| Dharma Trinity · Blue Electric / White / Dark | Jakob & Dharma · DTP Canonical Edition v1.0, 23 December 2026 | Original user-supplied visual |
+| Dharma Trinity · Blue Electric / White / Dark | Jakob & Dharma · original Dharma Trinity illustration, 23 December 2026 | Original authorized public illustration |
 
 Photographs and graphics do not constitute an endorsement of this publication by their rights holders. All visual materials are displayed at a reasonable scale without altering their appearance; original diagrams and cover by Jakob & Dharma. For any reuse or new adaptations, verify the specific rights in force, including character, voice, music, images and third-party material separately.
 

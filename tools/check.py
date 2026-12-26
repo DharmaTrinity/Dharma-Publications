@@ -3,9 +3,20 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 rows=json.loads((root/'catalog.json').read_text())
 assert len({r['id'] for r in rows})==len(rows)
+paths=set()
+def check(d, suffix):
+ p=(root/d['path']).resolve()
+ assert (root/'works') in p.parents and p.is_file() and p.suffix==suffix
+ assert p not in paths
+ paths.add(p)
+ b=p.read_bytes()
+ assert hashlib.sha256(b).hexdigest()==d['sha256']
+ if suffix=='.pdf':
+  assert b.startswith(b'%PDF-') and d['pages']>0
 for r in rows:
+ assert set(r['languages'])=={'sk','en'}
  for lang,d in r['languages'].items():
-  p=(root/d['path']).resolve()
-  assert (root/'works') in p.parents and p.is_file()
-  assert hashlib.sha256(p.read_bytes()).hexdigest()==d['sha256']
-print('OK:',len(rows),'works;',sum(len(r['languages']) for r in rows),'verified editions')
+  check(d,'.md')
+  if 'pdf' in d: check(d['pdf'],'.pdf')
+assert paths=={p.resolve() for p in (root/'works').rglob('*') if p.is_file()}
+print('OK:',len(rows),'works;',len(paths),'verified files')

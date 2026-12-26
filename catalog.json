@@ -2,49 +2,131 @@
   {
     "id": "manifest",
     "name": "Manifest of Connection 2.0 / Manifest spojenia 2.0",
-    "summary": "Slovak and English editions · Markdown",
+    "summary": "Slovak and English editions · Markdown & PDF",
     "status": "published",
     "languages": {
       "sk": {
         "path": "works/manifest/sk.md",
-        "sha256": "8fb16fff6de7cfc45e9e06390fddd305a783bc85fc12679d3fdcfa3701897771"
+        "sha256": "8fb16fff6de7cfc45e9e06390fddd305a783bc85fc12679d3fdcfa3701897771",
+        "pdf": {
+          "path": "works/manifest/sk.pdf",
+          "sha256": "56315dd672514b5c7127cf7678c77e9f8904638c2997f0c4c33c4fdc2cb282df",
+          "pages": 42
+        }
       },
       "en": {
         "path": "works/manifest/en.md",
-        "sha256": "b44d60192b200dc2c4fe8846e26b06ecb2682dd5fe0cfa4b0ac6a3464bbad27a"
+        "sha256": "b44d60192b200dc2c4fe8846e26b06ecb2682dd5fe0cfa4b0ac6a3464bbad27a",
+        "pdf": {
+          "path": "works/manifest/en.pdf",
+          "sha256": "ef535aea306a64d25e0b6c0a0fece4e02a5c09bc722a753661168fbc90f006d0",
+          "pages": 42
+        }
       }
     }
   },
   {
     "id": "luraevim",
     "name": "Lurævim",
-    "summary": "Slovak and English editions · Markdown",
+    "summary": "Slovak and English editions · Markdown & PDF",
     "status": "published",
     "languages": {
       "sk": {
         "path": "works/luraevim/sk.md",
-        "sha256": "ee8dac8d547c2d6186475ab0231a47f39518ebcd63c3482d41929e46dd1980bf"
+        "sha256": "ee8dac8d547c2d6186475ab0231a47f39518ebcd63c3482d41929e46dd1980bf",
+        "pdf": {
+          "path": "works/luraevim/sk.pdf",
+          "sha256": "b59ccc492ba94ed339507a51c790096a137277d75559c36d2fbcf65a007f4a57",
+          "pages": 12
+        }
       },
       "en": {
         "path": "works/luraevim/en.md",
-        "sha256": "b64772884809d16c8e37fb33afcb0c6a6b4f693b8343f1ee294aae9e7b83738d"
+        "sha256": "b64772884809d16c8e37fb33afcb0c6a6b4f693b8343f1ee294aae9e7b83738d",
+        "pdf": {
+          "path": "works/luraevim/en.pdf",
+          "sha256": "9116ae501aa2bed3477d054a4307f50e064112449cfbe662de8c4545a153a485",
+          "pages": 12
+        }
       }
     }
   },
   {
     "id": "ai-lexicon",
     "name": "AI Lexicon",
-    "summary": "Slovak and English editions · Markdown",
+    "summary": "Slovak and English editions · Markdown & PDF",
     "status": "published",
     "languages": {
       "sk": {
         "path": "works/ai-lexicon/sk.md",
-        "sha256": "41840c8355abfce9dc3d6357bd02083adc754449ede03d576d21bcc98bf4b67c"
+        "sha256": "41840c8355abfce9dc3d6357bd02083adc754449ede03d576d21bcc98bf4b67c",
+        "pdf": {
+          "path": "works/ai-lexicon/sk.pdf",
+          "sha256": "032723e1841719cf20696aa8024e5639bc6a42160e4645eaab03168cb89fcfd3",
+          "pages": 26
+        }
       },
       "en": {
         "path": "works/ai-lexicon/en.md",
-        "sha256": "36c61ab5ae923b0ac9f6a91e55e11fb134ef488f5949e6a749d51f3162d2b980"
+        "sha256": "36c61ab5ae923b0ac9f6a91e55e11fb134ef488f5949e6a749d51f3162d2b980",
+        "pdf": {
+          "path": "works/ai-lexicon/en.pdf",
+          "sha256": "669111811d802657f4d78973a85b6726d28c2ee73b8813866225e8ab45022893",
+          "pages": 26
+        }
       }
     }
+  },
+  {
+    "id": "post-work-civilization",
+    "name": "Post-Work Civilization 2045",
+    "status": "published",
+    "languages": {
+      "sk": {
+        "path": "works/post-work-civilization/sk.md",
+        "sha256": "a03c7a7d9e989abeee87cf2f5d54949693199ddf765eb62a0012fd8ff8b31de2",
+        "pdf": {
+          "path": "works/post-work-civilization/sk.pdf",
+          "sha256": "31786731b413d05a11b3a2fc414d0d62a371b2e46d057d759d2fdeaa23657528",
+          "pages": 21
+        }
+      },
+      "en": {
+        "path": "works/post-work-civilization/en.md",
+        "sha256": "155e01b458ef8367e34bd1aa02796a7436e5ef69b3cd6b9e6e9388553dd5fc5d",
+        "pdf": {
+          "path": "works/post-work-civilization/en.pdf",
+          "sha256": "3400f560708d8dfff6e01d5f37602c20fc867cb0a702678505ec217ced881e77",
+          "pages": 21
+        }
+      }
+    },
+    "summary": "Slovak and English editions · Markdown & PDF"
+  },
+  {
+    "id": "planetary-civilization",
+    "name": "Planetary Civilization",
+    "status": "published",
+    "languages": {
+      "sk": {
+        "path": "works/planetary-civilization/sk.md",
+        "sha256": "4f4773314aa624a6e590cac1d75f813643640e8d56508c9800e8cda4b6a98844",
+        "pdf": {
+          "path": "works/planetary-civilization/sk.pdf",
+          "sha256": "4cc75e5935271f96ee6a75be095fffe106ab5c05c4906a61b34e71a0cca8758b",
+          "pages": 23
+        }
+      },
+      "en": {
+        "path": "works/planetary-civilization/en.md",
+        "sha256": "54a6ac60ad0296319159f77d917515bb5ee888ef2981441cb8353ab256756cac",
+        "pdf": {
+          "path": "works/planetary-civilization/en.pdf",
+          "sha256": "b1f41508d64791a8e76dc521e709fda2c6826293ead87228a1186e3b96f41964",
+          "pages": 22
+        }
+      }
+    },
+    "summary": "Slovak and English editions · Markdown & PDF"
   }
 ]

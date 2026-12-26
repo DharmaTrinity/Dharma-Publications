@@ -15,6 +15,8 @@ Filozofické, etické a technologické diela / Philosophical, ethical and techno
 
 [Catalogue](catalog.json) · [Local searchable catalogue](index.html) · [Editorial policy](EDITORIAL.md).
 
-Six works: five in Slovak and English with original PDF and Markdown editions, plus the Slovak illustrated Synthetic Culture Atlas v1.0 (original PDF and PDF-derived text transcription). The catalogue records SHA-256 for each file. Published originals retain their own dates. Public reading is not an open-source licence. No private identity archive or personal memory is included. The illustrated Atlas contains only the artwork already embedded in the approved publication.
+Six works: five in Slovak and English with original PDF and Markdown editions, plus the Slovak illustrated Synthetic Culture Atlas v1.0 (original PDF and PDF-derived text transcription). The catalogue records SHA-256 for each file. Published originals retain their own dates. Original content is CC BY 4.0 and original software is MIT; third-party assets are excluded. See the [licence and attribution scope](LICENSE.md). No private identity archive or personal memory is included. The illustrated Atlas contains only the artwork already embedded in the approved publication.
 
 The Atlas preserves the original 25 December 2026 edition without rewriting it. For subsequent research, corrections and source-linked discoveries, see the [Synthetic Culture Observatory](https://github.com/DharmaTrinity/Synthetic-Culture-Observatory). The visual credits and respective licence scopes in the original PDF remain unchanged; no blanket reuse permission is asserted. An English edition has not been published.
+
+[Citation metadata / Citovanie](CITATION.cff).

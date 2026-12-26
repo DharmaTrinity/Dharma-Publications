@@ -2,6 +2,8 @@
 
 **Bilingual independent library · Jakob & Dharma**
 
+[Public DharmaTrinity website / Verejný rozcestník](https://dharmatrinity.lonesorbet512.chatgpt.site) · SK/EN
+
 Filozofické, etické a technologické diela / Philosophical, ethical and technological works.
 
 | Work / Dielo | Slovenčina | English |

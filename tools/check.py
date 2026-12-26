@@ -14,7 +14,11 @@ def check(d, suffix):
  if suffix=='.pdf':
   assert b.startswith(b'%PDF-') and d['pages']>0
 for r in rows:
- assert set(r['languages'])=={'sk','en'}
+ assert set(r['languages']) in ({'sk','en'}, {'sk'}, {'en'})
+ assert r['languages']
+ if r['id']=='synthetic-culture-atlas':
+  assert r['languages']['sk']['markdown_source']=='pdf-transcription'
+  assert r['languages']['sk']['pdf']['pages']==45
  for lang,d in r['languages'].items():
   check(d,'.md')
   if 'pdf' in d: check(d['pdf'],'.pdf')

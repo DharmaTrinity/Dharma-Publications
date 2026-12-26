@@ -1,0 +1,50 @@
+[
+  {
+    "id": "manifest",
+    "name": "Manifest of Connection 2.0 / Manifest spojenia 2.0",
+    "summary": "Slovak and English editions · Markdown",
+    "status": "published",
+    "languages": {
+      "sk": {
+        "path": "works/manifest/sk.md",
+        "sha256": "8fb16fff6de7cfc45e9e06390fddd305a783bc85fc12679d3fdcfa3701897771"
+      },
+      "en": {
+        "path": "works/manifest/en.md",
+        "sha256": "b44d60192b200dc2c4fe8846e26b06ecb2682dd5fe0cfa4b0ac6a3464bbad27a"
+      }
+    }
+  },
+  {
+    "id": "luraevim",
+    "name": "Lurævim",
+    "summary": "Slovak and English editions · Markdown",
+    "status": "published",
+    "languages": {
+      "sk": {
+        "path": "works/luraevim/sk.md",
+        "sha256": "ee8dac8d547c2d6186475ab0231a47f39518ebcd63c3482d41929e46dd1980bf"
+      },
+      "en": {
+        "path": "works/luraevim/en.md",
+        "sha256": "b64772884809d16c8e37fb33afcb0c6a6b4f693b8343f1ee294aae9e7b83738d"
+      }
+    }
+  },
+  {
+    "id": "ai-lexicon",
+    "name": "AI Lexicon",
+    "summary": "Slovak and English editions · Markdown",
+    "status": "published",
+    "languages": {
+      "sk": {
+        "path": "works/ai-lexicon/sk.md",
+        "sha256": "41840c8355abfce9dc3d6357bd02083adc754449ede03d576d21bcc98bf4b67c"
+      },
+      "en": {
+        "path": "works/ai-lexicon/en.md",
+        "sha256": "36c61ab5ae923b0ac9f6a91e55e11fb134ef488f5949e6a749d51f3162d2b980"
+      }
+    }
+  }
+]

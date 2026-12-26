@@ -132,33 +132,34 @@
   {
     "id": "synthetic-culture-atlas",
     "name": "Synthetic Culture Atlas",
-    "summary": "Slovak and English illustrated research editions v1.0 · PDF & Markdown",
+    "summary": "Slovak and English public illustrated research editions v1.1 · PDF & structured Markdown",
     "status": "published",
-    "edition": "v1.0",
-    "edition_date": "2026-12-25",
+    "edition": "v1.1",
+    "edition_date": "2026-12-26",
     "languages": {
       "sk": {
         "path": "works/synthetic-culture-atlas/sk.md",
-        "sha256": "bc9c333bb077e76c42ff1b4fab46a62f767276b99012fdd29407c957bba3d066",
-        "markdown_source": "pdf-transcription",
+        "sha256": "8ff3063038c4dae36fb47293a8bf2fd9540d6746eadb249883015d51309c813b",
+        "markdown_source": "structured-public-editorial-manuscript",
         "pdf": {
           "path": "works/synthetic-culture-atlas/sk.pdf",
-          "sha256": "56baa6ccedbfbe380718147940218d8661daae569f3fba6aeb64719253885af3",
+          "sha256": "63583042d30720e732c27f2e4562076b7e50b2a73c26252ae2d21deedd97735a",
           "pages": 45
         }
       },
       "en": {
         "path": "works/synthetic-culture-atlas/en.md",
-        "sha256": "253cfd7600b72a2e2e621b6df5db3880e597846357415bd579e33b959d32a7eb",
-        "markdown_source": "translation-of-consolidated-source-manuscript",
+        "sha256": "1383373c04cfae63af66bc39167fa03fdb6fb4ea53e175fe2616907bba0434e3",
+        "markdown_source": "structured-public-editorial-manuscript",
         "pdf": {
           "path": "works/synthetic-culture-atlas/en.pdf",
-          "sha256": "ede0e7bbc8e1ab70556318e2b04798ab28adc20027b9626aacf551902f3d163f",
-          "pages": 47
+          "sha256": "27e84e0ca2d1547c9c5ef5d2719925fe643db1077fae64b7f84b500d02c9c98b",
+          "pages": 46
         },
         "translation_date": "2026-12-26"
       }
     },
-    "notes": "Original Slovak PDF preserved; Slovak machine-readable companion is a transcription. English edition is a faithful translation from the consolidated research source underlying the published PDF, with the original illustrations, credits and original research snapshot preserved. Later research remains in Synthetic Culture Observatory. Third-party visual licence conditions are separate."
+    "notes": "Public editorial revision of the illustrated research edition v1.0, retaining the original research snapshot and illustration credits. Aligned structured manuscripts in Slovak and English; no new research. Later findings are tracked separately in Synthetic Culture Observatory. Third-party visual licence conditions are separate.",
+    "research_snapshot_date": "2026-12-25"
   }
 ]

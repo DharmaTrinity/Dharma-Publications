@@ -17,8 +17,12 @@ for r in rows:
  assert set(r['languages']) in ({'sk','en'}, {'sk'}, {'en'})
  assert r['languages']
  if r['id']=='synthetic-culture-atlas':
-  assert r['languages']['sk']['markdown_source']=='pdf-transcription'
+  assert set(r['languages'])=={'sk','en'}
+  assert r['edition']=='v1.1' and r['research_snapshot_date']=='2026-12-25'
+  for ed in r['languages'].values():
+   assert ed['markdown_source']=='structured-public-editorial-manuscript'
   assert r['languages']['sk']['pdf']['pages']==45
+  assert r['languages']['en']['pdf']['pages']==46
  for lang,d in r['languages'].items():
   check(d,'.md')
   if 'pdf' in d: check(d['pdf'],'.pdf')

@@ -315,5 +315,35 @@
         }
       }
     }
+  },
+  {
+    "id": "from-syntax-to-intent",
+    "name": "From Syntax to Intent / Od syntaxe k zámeru",
+    "summary": "Independent philosophical-technological monograph · 17 chapters, 3 appendices · Slovak and English editions · Markdown & PDF",
+    "status": "published",
+    "edition": "v1.0",
+    "edition_date": "2026-12-27",
+    "languages": {
+      "sk": {
+        "path": "works/from-syntax-to-intent/sk.md",
+        "sha256": "5d86dda0bf11fc7ce1bc77dbe6b560bb515239a5247b61db7807074f72cd01e5",
+        "pdf": {
+          "path": "works/from-syntax-to-intent/sk.pdf",
+          "sha256": "24e0424d27882ba5b83f17a1c789e763dd133b54c2fc7c472c3716a3e30f12bc",
+          "pages": 19,
+          "cover_template": "cover-2026-12-27"
+        }
+      },
+      "en": {
+        "path": "works/from-syntax-to-intent/en.md",
+        "sha256": "6a4b242e065d6e85cf5d5ef955c2662dc8e71d529a27730dfea669b4d3d0951f",
+        "pdf": {
+          "path": "works/from-syntax-to-intent/en.pdf",
+          "sha256": "53cb41003e50b7dbf5ab3bed21f9aa4b769921238a52f578359f8dd073bdaba6",
+          "pages": 20,
+          "cover_template": "cover-2026-12-27"
+        }
+      }
+    }
   }
 ]

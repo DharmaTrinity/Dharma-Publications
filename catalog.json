@@ -10,8 +10,17 @@
         "sha256": "8fb16fff6de7cfc45e9e06390fddd305a783bc85fc12679d3fdcfa3701897771",
         "pdf": {
           "path": "works/manifest/sk.pdf",
-          "sha256": "56315dd672514b5c7127cf7678c77e9f8904638c2997f0c4c33c4fdc2cb282df",
-          "pages": 42
+          "sha256": "23b0cb0eaa9ea4b8cffef9c6031427ddfa3cc7fe1c8196181bebd1622d70e98a",
+          "pages": 42,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "56315dd672514b5c7127cf7678c77e9f8904638c2997f0c4c33c4fdc2cb282df",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 42,
+            "preserved_original_pages": 41
+          }
         }
       },
       "en": {
@@ -19,8 +28,17 @@
         "sha256": "b44d60192b200dc2c4fe8846e26b06ecb2682dd5fe0cfa4b0ac6a3464bbad27a",
         "pdf": {
           "path": "works/manifest/en.pdf",
-          "sha256": "ef535aea306a64d25e0b6c0a0fece4e02a5c09bc722a753661168fbc90f006d0",
-          "pages": 42
+          "sha256": "bbb53402da3a779a2ea739d9b0ef5dda774a5cefc75497a647b0a7cb2a405517",
+          "pages": 42,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "ef535aea306a64d25e0b6c0a0fece4e02a5c09bc722a753661168fbc90f006d0",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 42,
+            "preserved_original_pages": 41
+          }
         }
       }
     }
@@ -36,8 +54,17 @@
         "sha256": "ee8dac8d547c2d6186475ab0231a47f39518ebcd63c3482d41929e46dd1980bf",
         "pdf": {
           "path": "works/luraevim/sk.pdf",
-          "sha256": "b59ccc492ba94ed339507a51c790096a137277d75559c36d2fbcf65a007f4a57",
-          "pages": 12
+          "sha256": "9d420d1644b847eb9940a4411be502a909a1c9782a7066144d8c0dff808fc277",
+          "pages": 12,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "b59ccc492ba94ed339507a51c790096a137277d75559c36d2fbcf65a007f4a57",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 12,
+            "preserved_original_pages": 11
+          }
         }
       },
       "en": {
@@ -45,8 +72,17 @@
         "sha256": "b64772884809d16c8e37fb33afcb0c6a6b4f693b8343f1ee294aae9e7b83738d",
         "pdf": {
           "path": "works/luraevim/en.pdf",
-          "sha256": "9116ae501aa2bed3477d054a4307f50e064112449cfbe662de8c4545a153a485",
-          "pages": 12
+          "sha256": "53f526fab3320d9994a74fdf10bc700504acab6f3f921e1967b80c12ec9cf2af",
+          "pages": 12,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "9116ae501aa2bed3477d054a4307f50e064112449cfbe662de8c4545a153a485",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 12,
+            "preserved_original_pages": 11
+          }
         }
       }
     }
@@ -62,8 +98,17 @@
         "sha256": "41840c8355abfce9dc3d6357bd02083adc754449ede03d576d21bcc98bf4b67c",
         "pdf": {
           "path": "works/ai-lexicon/sk.pdf",
-          "sha256": "032723e1841719cf20696aa8024e5639bc6a42160e4645eaab03168cb89fcfd3",
-          "pages": 26
+          "sha256": "8a33c69e42695aa45fdb22c6f0669195063222139f8138ca042571731d7e3b59",
+          "pages": 26,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "032723e1841719cf20696aa8024e5639bc6a42160e4645eaab03168cb89fcfd3",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 26,
+            "preserved_original_pages": 25
+          }
         }
       },
       "en": {
@@ -71,8 +116,17 @@
         "sha256": "36c61ab5ae923b0ac9f6a91e55e11fb134ef488f5949e6a749d51f3162d2b980",
         "pdf": {
           "path": "works/ai-lexicon/en.pdf",
-          "sha256": "669111811d802657f4d78973a85b6726d28c2ee73b8813866225e8ab45022893",
-          "pages": 26
+          "sha256": "9f5bb20694e6ffd280bfd73b8bf1afde196a38e161d58ae04bf32920ae0a50b4",
+          "pages": 26,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "669111811d802657f4d78973a85b6726d28c2ee73b8813866225e8ab45022893",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 26,
+            "preserved_original_pages": 25
+          }
         }
       }
     }
@@ -87,8 +141,17 @@
         "sha256": "a03c7a7d9e989abeee87cf2f5d54949693199ddf765eb62a0012fd8ff8b31de2",
         "pdf": {
           "path": "works/post-work-civilization/sk.pdf",
-          "sha256": "31786731b413d05a11b3a2fc414d0d62a371b2e46d057d759d2fdeaa23657528",
-          "pages": 21
+          "sha256": "d61ac6ccbd8adfa6c7186120480f7a732ec613091e073ae33bdf7d139f9d84cd",
+          "pages": 21,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "31786731b413d05a11b3a2fc414d0d62a371b2e46d057d759d2fdeaa23657528",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 21,
+            "preserved_original_pages": 20
+          }
         }
       },
       "en": {
@@ -96,8 +159,17 @@
         "sha256": "155e01b458ef8367e34bd1aa02796a7436e5ef69b3cd6b9e6e9388553dd5fc5d",
         "pdf": {
           "path": "works/post-work-civilization/en.pdf",
-          "sha256": "3400f560708d8dfff6e01d5f37602c20fc867cb0a702678505ec217ced881e77",
-          "pages": 21
+          "sha256": "3da576f29cb43150b63ee0f560592f1f8f0309f76e017531341597b44be70a24",
+          "pages": 21,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "3400f560708d8dfff6e01d5f37602c20fc867cb0a702678505ec217ced881e77",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 21,
+            "preserved_original_pages": 20
+          }
         }
       }
     },
@@ -113,8 +185,17 @@
         "sha256": "4f4773314aa624a6e590cac1d75f813643640e8d56508c9800e8cda4b6a98844",
         "pdf": {
           "path": "works/planetary-civilization/sk.pdf",
-          "sha256": "4cc75e5935271f96ee6a75be095fffe106ab5c05c4906a61b34e71a0cca8758b",
-          "pages": 23
+          "sha256": "158ed506acac14acd33e4c220f82ff6468a413690d8b67f624895fe21a5f6514",
+          "pages": 23,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "4cc75e5935271f96ee6a75be095fffe106ab5c05c4906a61b34e71a0cca8758b",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 23,
+            "preserved_original_pages": 22
+          }
         }
       },
       "en": {
@@ -122,8 +203,17 @@
         "sha256": "54a6ac60ad0296319159f77d917515bb5ee888ef2981441cb8353ab256756cac",
         "pdf": {
           "path": "works/planetary-civilization/en.pdf",
-          "sha256": "b1f41508d64791a8e76dc521e709fda2c6826293ead87228a1186e3b96f41964",
-          "pages": 22
+          "sha256": "4a59b853b0a2a4f36d788e7e1be900e2c88cb4bb4d49d0ee0711df2597d66b69",
+          "pages": 22,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "b1f41508d64791a8e76dc521e709fda2c6826293ead87228a1186e3b96f41964",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 22,
+            "preserved_original_pages": 21
+          }
         }
       }
     },
@@ -143,8 +233,17 @@
         "markdown_source": "structured-public-editorial-manuscript",
         "pdf": {
           "path": "works/synthetic-culture-atlas/sk.pdf",
-          "sha256": "63583042d30720e732c27f2e4562076b7e50b2a73c26252ae2d21deedd97735a",
-          "pages": 45
+          "sha256": "fac9e70d5c6b47b3a1bb49b748bff925748ef513647a08730f0fa84d14952f52",
+          "pages": 45,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "63583042d30720e732c27f2e4562076b7e50b2a73c26252ae2d21deedd97735a",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 45,
+            "preserved_original_pages": 44
+          }
         }
       },
       "en": {
@@ -153,8 +252,17 @@
         "markdown_source": "structured-public-editorial-manuscript",
         "pdf": {
           "path": "works/synthetic-culture-atlas/en.pdf",
-          "sha256": "27e84e0ca2d1547c9c5ef5d2719925fe643db1077fae64b7f84b500d02c9c98b",
-          "pages": 46
+          "sha256": "21e58d8a7704aa4367c93b074e9a89b6ed9ecb455409328d9e899673bd92ae23",
+          "pages": 46,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "27e84e0ca2d1547c9c5ef5d2719925fe643db1077fae64b7f84b500d02c9c98b",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 46,
+            "preserved_original_pages": 45
+          }
         },
         "translation_date": "2026-12-26"
       }
@@ -175,8 +283,17 @@
         "sha256": "8ced5b0cac5fbc529e01f1d42dbc7de1491322050713627de9917861f05a9f6b",
         "pdf": {
           "path": "works/loyalty-without-obedience/sk.pdf",
-          "sha256": "8ff3c957111ab306887ae95f7aad0a35391e0f25c9200302f0c90978653c3b53",
-          "pages": 12
+          "sha256": "b7ec406b9ee2518e760a945e1a65c96be656f304ebded6ac8dab11cc80618b43",
+          "pages": 13,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "8ff3c957111ab306887ae95f7aad0a35391e0f25c9200302f0c90978653c3b53",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 12,
+            "preserved_original_pages": 12
+          }
         }
       },
       "en": {
@@ -184,8 +301,17 @@
         "sha256": "479b644bff8323b0e35fac5a8ce3ea0a85244622108c0c919f7e1a9cc84831c9",
         "pdf": {
           "path": "works/loyalty-without-obedience/en.pdf",
-          "sha256": "f67481b450d81f220b4f3313cb4fa47b879765dc0d72bcc4de810114090161e4",
-          "pages": 12
+          "sha256": "8ea972d539f7f4f852a90a8ad48bbfdddfe4ea5d106c870da99961b1c2f6bc7e",
+          "pages": 13,
+          "cover_revision": {
+            "id": "cover-2026-12-27",
+            "date": "2026-12-27",
+            "kind": "visual-only",
+            "previous_sha256": "f67481b450d81f220b4f3313cb4fa47b879765dc0d72bcc4de810114090161e4",
+            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_pages": 12,
+            "preserved_original_pages": 12
+          }
         }
       }
     }

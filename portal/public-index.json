@@ -384,6 +384,54 @@
             }
           }
         }
+      },
+      {
+        "id": "from-syntax-to-intent",
+        "title": {
+          "en": "From Syntax to Intent",
+          "sk": "Od syntaxe k zámeru"
+        },
+        "status": "published",
+        "edition": "v1.0",
+        "edition_date": "2026-12-27",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/from-syntax-to-intent/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/from-syntax-to-intent/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/from-syntax-to-intent/sk.md",
+              "sha256": "5d86dda0bf11fc7ce1bc77dbe6b560bb515239a5247b61db7807074f72cd01e5"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/from-syntax-to-intent/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/from-syntax-to-intent/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/from-syntax-to-intent/sk.pdf",
+              "sha256": "24e0424d27882ba5b83f17a1c789e763dd133b54c2fc7c472c3716a3e30f12bc",
+              "pages": 19,
+              "cover_template": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/from-syntax-to-intent/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/from-syntax-to-intent/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/from-syntax-to-intent/en.md",
+              "sha256": "6a4b242e065d6e85cf5d5ef955c2662dc8e71d529a27730dfea669b4d3d0951f"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/from-syntax-to-intent/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/from-syntax-to-intent/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/from-syntax-to-intent/en.pdf",
+              "sha256": "53cb41003e50b7dbf5ab3bed21f9aa4b769921238a52f578359f8dd073bdaba6",
+              "pages": 20,
+              "cover_template": "cover-2026-12-27"
+            }
+          }
+        }
       }
     ]
   },

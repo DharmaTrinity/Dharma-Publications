@@ -65,3 +65,12 @@ def check_public(value):
 check_public(public)
 assert 'href="public-index.json"' in (root/'portal/index.html').read_text(encoding='utf-8')
 print('OK: unified public index matches library and local evidence files')
+
+# The public-facing headline count and library cards must stay aligned.
+import re
+portal_html=(root/"portal/index.html").read_text(encoding="utf-8")
+hero=re.search(r'<div class="stat"><b>(\d+)</b><span data-i="en">Published works</span>',portal_html)
+assert hero and int(hero.group(1))==len(rows), "Public portal headline count differs from catalogue"
+library=portal_html.split('<section id="publications"',1)[1].split('<section id="research"',1)[0]
+assert library.count('<article class="work">')==len(rows), "Public portal library cards differ from catalogue"
+print("OK: public portal work count and cards")

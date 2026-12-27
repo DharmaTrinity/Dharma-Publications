@@ -2,7 +2,7 @@
 
 **Bilingual independent library · Jakob & Dharma**
 
-[Public DharmaTrinity website / Verejný rozcestník](https://dharmatrinity.lonesorbet512.chatgpt.site) · SK/EN · [Portable website source](portal/README.md)
+[Public Lurævim website / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · SK/EN · [Portable website source](portal/README.md)
 
 Filozofické, etické a technologické diela / Philosophical, ethical and technological works.
 

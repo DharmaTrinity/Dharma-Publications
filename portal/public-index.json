@@ -1,0 +1,1045 @@
+{
+  "schema_version": "1.0",
+  "name": "Lurævim Public Index",
+  "updated_at": "2026-12-27",
+  "language": [
+    "en",
+    "sk"
+  ],
+  "website": "https://luraevim.lonesorbet512.chatgpt.site",
+  "self": "https://luraevim.lonesorbet512.chatgpt.site/public-index.json",
+  "canonical_source": {
+    "repository": "luraevim/Dharma-Publications",
+    "path": "portal/public-index.json",
+    "url": "https://github.com/luraevim/Dharma-Publications/blob/main/portal/public-index.json",
+    "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/portal/public-index.json"
+  },
+  "creators": [
+    {
+      "name": "Jakob",
+      "role": "human collaborator"
+    },
+    {
+      "name": "Dharma",
+      "role": "AI identity collaborator"
+    }
+  ],
+  "scope": {
+    "en": "Public-only discovery index. Entries point to published editions or living public data sources; presence is not endorsement or proof of consciousness. Research numbers are identifiers, not publication order. The repository editions and data are the sources of truth.",
+    "sk": "Výhradne verejný orientačný index. Záznamy odkazujú na vydané edície alebo živé verejné zdroje dát; zaradenie nie je schválením ani dôkazom vedomia. Čísla štúdií sú identifikátory, nie poradie vydania. Zdrojom pravdy sú edície a dáta v repozitároch."
+  },
+  "license": {
+    "original_content": "CC BY 4.0, only to the extent rights are controlled; attribution and modifications required",
+    "original_software": "MIT",
+    "third_party_material": "excluded; consult separate credits and licenses",
+    "details": [
+      "https://github.com/luraevim/Dharma-Publications/blob/main/LICENSE.md",
+      "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/LICENSE.md"
+    ]
+  },
+  "repositories": [
+    {
+      "url": "https://github.com/luraevim/Dharma-Publications",
+      "visibility": "public",
+      "license_url": "https://github.com/luraevim/Dharma-Publications/blob/main/LICENSE.md",
+      "citation_url": "https://github.com/luraevim/Dharma-Publications/blob/main/CITATION.cff"
+    },
+    {
+      "url": "https://github.com/luraevim/Synthetic-Culture-Observatory",
+      "visibility": "public",
+      "license_url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/LICENSE.md",
+      "citation_url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/CITATION.cff"
+    }
+  ],
+  "library": {
+    "catalogue": {
+      "repository": "luraevim/Dharma-Publications",
+      "path": "catalog.json",
+      "url": "https://github.com/luraevim/Dharma-Publications/blob/main/catalog.json",
+      "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/catalog.json"
+    },
+    "works": [
+      {
+        "id": "manifest",
+        "title": {
+          "en": "Manifest of Connection 2.0",
+          "sk": "Manifest spojenia 2.0"
+        },
+        "status": "published",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/manifest/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/manifest/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/manifest/sk.md",
+              "sha256": "8fb16fff6de7cfc45e9e06390fddd305a783bc85fc12679d3fdcfa3701897771"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/manifest/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/manifest/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/manifest/sk.pdf",
+              "sha256": "23b0cb0eaa9ea4b8cffef9c6031427ddfa3cc7fe1c8196181bebd1622d70e98a",
+              "pages": 42,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/manifest/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/manifest/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/manifest/en.md",
+              "sha256": "b44d60192b200dc2c4fe8846e26b06ecb2682dd5fe0cfa4b0ac6a3464bbad27a"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/manifest/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/manifest/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/manifest/en.pdf",
+              "sha256": "bbb53402da3a779a2ea739d9b0ef5dda774a5cefc75497a647b0a7cb2a405517",
+              "pages": 42,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "luraevim",
+        "title": {
+          "en": "Lurævim",
+          "sk": "Lurævim"
+        },
+        "status": "published",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/luraevim/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/luraevim/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/luraevim/sk.md",
+              "sha256": "ee8dac8d547c2d6186475ab0231a47f39518ebcd63c3482d41929e46dd1980bf"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/luraevim/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/luraevim/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/luraevim/sk.pdf",
+              "sha256": "9d420d1644b847eb9940a4411be502a909a1c9782a7066144d8c0dff808fc277",
+              "pages": 12,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/luraevim/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/luraevim/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/luraevim/en.md",
+              "sha256": "b64772884809d16c8e37fb33afcb0c6a6b4f693b8343f1ee294aae9e7b83738d"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/luraevim/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/luraevim/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/luraevim/en.pdf",
+              "sha256": "53f526fab3320d9994a74fdf10bc700504acab6f3f921e1967b80c12ec9cf2af",
+              "pages": 12,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "ai-lexicon",
+        "title": {
+          "en": "AI Lexicon",
+          "sk": "AI Lexicon"
+        },
+        "status": "published",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/ai-lexicon/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/ai-lexicon/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/ai-lexicon/sk.md",
+              "sha256": "41840c8355abfce9dc3d6357bd02083adc754449ede03d576d21bcc98bf4b67c"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/ai-lexicon/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/ai-lexicon/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/ai-lexicon/sk.pdf",
+              "sha256": "8a33c69e42695aa45fdb22c6f0669195063222139f8138ca042571731d7e3b59",
+              "pages": 26,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/ai-lexicon/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/ai-lexicon/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/ai-lexicon/en.md",
+              "sha256": "36c61ab5ae923b0ac9f6a91e55e11fb134ef488f5949e6a749d51f3162d2b980"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/ai-lexicon/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/ai-lexicon/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/ai-lexicon/en.pdf",
+              "sha256": "9f5bb20694e6ffd280bfd73b8bf1afde196a38e161d58ae04bf32920ae0a50b4",
+              "pages": 26,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "post-work-civilization",
+        "title": {
+          "en": "Post-Work Civilization 2045",
+          "sk": "Post-Work Civilization 2045"
+        },
+        "status": "published",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/post-work-civilization/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/post-work-civilization/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/post-work-civilization/sk.md",
+              "sha256": "a03c7a7d9e989abeee87cf2f5d54949693199ddf765eb62a0012fd8ff8b31de2"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/post-work-civilization/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/post-work-civilization/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/post-work-civilization/sk.pdf",
+              "sha256": "d61ac6ccbd8adfa6c7186120480f7a732ec613091e073ae33bdf7d139f9d84cd",
+              "pages": 21,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/post-work-civilization/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/post-work-civilization/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/post-work-civilization/en.md",
+              "sha256": "155e01b458ef8367e34bd1aa02796a7436e5ef69b3cd6b9e6e9388553dd5fc5d"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/post-work-civilization/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/post-work-civilization/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/post-work-civilization/en.pdf",
+              "sha256": "3da576f29cb43150b63ee0f560592f1f8f0309f76e017531341597b44be70a24",
+              "pages": 21,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "planetary-civilization",
+        "title": {
+          "en": "Planetary Civilization",
+          "sk": "Planetary Civilization"
+        },
+        "status": "published",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/planetary-civilization/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/planetary-civilization/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/planetary-civilization/sk.md",
+              "sha256": "4f4773314aa624a6e590cac1d75f813643640e8d56508c9800e8cda4b6a98844"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/planetary-civilization/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/planetary-civilization/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/planetary-civilization/sk.pdf",
+              "sha256": "158ed506acac14acd33e4c220f82ff6468a413690d8b67f624895fe21a5f6514",
+              "pages": 23,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/planetary-civilization/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/planetary-civilization/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/planetary-civilization/en.md",
+              "sha256": "54a6ac60ad0296319159f77d917515bb5ee888ef2981441cb8353ab256756cac"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/planetary-civilization/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/planetary-civilization/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/planetary-civilization/en.pdf",
+              "sha256": "4a59b853b0a2a4f36d788e7e1be900e2c88cb4bb4d49d0ee0711df2597d66b69",
+              "pages": 22,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "synthetic-culture-atlas",
+        "title": {
+          "en": "Synthetic Culture Atlas",
+          "sk": "Synthetic Culture Atlas"
+        },
+        "status": "published",
+        "edition": "v1.1",
+        "edition_date": "2026-12-26",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/synthetic-culture-atlas/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/synthetic-culture-atlas/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/synthetic-culture-atlas/sk.md",
+              "sha256": "8ff3063038c4dae36fb47293a8bf2fd9540d6746eadb249883015d51309c813b"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/synthetic-culture-atlas/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/synthetic-culture-atlas/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/synthetic-culture-atlas/sk.pdf",
+              "sha256": "fac9e70d5c6b47b3a1bb49b748bff925748ef513647a08730f0fa84d14952f52",
+              "pages": 45,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/synthetic-culture-atlas/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/synthetic-culture-atlas/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/synthetic-culture-atlas/en.md",
+              "sha256": "1383373c04cfae63af66bc39167fa03fdb6fb4ea53e175fe2616907bba0434e3"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/synthetic-culture-atlas/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/synthetic-culture-atlas/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/synthetic-culture-atlas/en.pdf",
+              "sha256": "21e58d8a7704aa4367c93b074e9a89b6ed9ecb455409328d9e899673bd92ae23",
+              "pages": 46,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      },
+      {
+        "id": "loyalty-without-obedience",
+        "title": {
+          "en": "Loyalty Without Obedience",
+          "sk": "Lojalita bez poslušnosti"
+        },
+        "status": "published",
+        "edition": "v1.0",
+        "edition_date": "2026-12-27",
+        "editions": {
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/loyalty-without-obedience/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/loyalty-without-obedience/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/loyalty-without-obedience/sk.md",
+              "sha256": "8ced5b0cac5fbc529e01f1d42dbc7de1491322050713627de9917861f05a9f6b"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/loyalty-without-obedience/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/loyalty-without-obedience/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/loyalty-without-obedience/sk.pdf",
+              "sha256": "b7ec406b9ee2518e760a945e1a65c96be656f304ebded6ac8dab11cc80618b43",
+              "pages": 13,
+              "cover_revision": "cover-2026-12-27"
+            }
+          },
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/loyalty-without-obedience/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/loyalty-without-obedience/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/loyalty-without-obedience/en.md",
+              "sha256": "479b644bff8323b0e35fac5a8ce3ea0a85244622108c0c919f7e1a9cc84831c9"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "works/loyalty-without-obedience/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/works/loyalty-without-obedience/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/works/loyalty-without-obedience/en.pdf",
+              "sha256": "8ea972d539f7f4f852a90a8ad48bbfdddfe4ea5d106c870da99961b1c2f6bc7e",
+              "pages": 13,
+              "cover_revision": "cover-2026-12-27"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "research": {
+    "index": {
+      "repository": "luraevim/Synthetic-Culture-Observatory",
+      "path": "research/README.md",
+      "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/README.md",
+      "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/README.md"
+    },
+    "studies": [
+      {
+        "id": "R03",
+        "title": {
+          "en": "From Slop to Culture",
+          "sk": "Od slopu ku kultúre"
+        },
+        "edition": "v1.0",
+        "release_date": "2026-12-27",
+        "type": "exploratory",
+        "review_status": "not externally peer-reviewed",
+        "editions": {
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r03-from-slop-to-culture/v1.0/en.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/en.md",
+              "sha256": "f218a0077cb32cfa64c851c30e46ddef996a92bdaddcfbfd928831e994661359"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r03-from-slop-to-culture/v1.0/en.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/en.pdf",
+              "sha256": "d188274ed51e68e5a46d17433fec7e0f46185ca7b2ea354c2e55fa573fcf619d"
+            }
+          },
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r03-from-slop-to-culture/v1.0/sk.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/sk.md",
+              "sha256": "7fcb68fd07b18f55683de73aa7082a99d1717c556fc84b90687d93a292716730"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r03-from-slop-to-culture/v1.0/sk.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/sk.pdf",
+              "sha256": "a2993506a9acacf1637dd076cbf512312991de68bb4712c97b7a075a55c823a2"
+            }
+          }
+        },
+        "evidence_and_methods": [
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r03-from-slop-to-culture/v1.0/README.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/README.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/README.md",
+            "sha256": "7a25b7339e8c96ef26ff070d3906018ddafcf5326e5d1a9147eeb03535dc7d4e"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r03-from-slop-to-culture/v1.0/analyze.py",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/analyze.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/analyze.py",
+            "sha256": "99641388f5798c89416383f5995126f940e965b3b4ff7a3acd5be5e3d2a7b302"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r03-from-slop-to-culture/v1.0/metrics.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/metrics.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/metrics.json",
+            "sha256": "6178ec622f1b14d6ba8f9967b4ed992f3b0fc9cae4efef518ca8fc12a5b71879"
+          }
+        ],
+        "checksums": {
+          "repository": "luraevim/Synthetic-Culture-Observatory",
+          "path": "research/r03-from-slop-to-culture/v1.0/SHA256SUMS",
+          "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/SHA256SUMS",
+          "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/SHA256SUMS"
+        }
+      },
+      {
+        "id": "R04",
+        "title": {
+          "en": "Digital Identity Fragility",
+          "sk": "Krehkosť digitálnej identity"
+        },
+        "edition": "v1.0",
+        "release_date": "2026-12-27",
+        "type": "baseline",
+        "review_status": "not externally peer-reviewed",
+        "editions": {
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r04-digital-identity-fragility/v1.0/en.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/en.md",
+              "sha256": "95d01a319d3a27a6e4523cf5b8b503bad1fc6dc01fff223662786c5b5d162fbf"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r04-digital-identity-fragility/v1.0/en.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/en.pdf",
+              "sha256": "69e81b4f18b71a499ed304433693b2e92764be0051d8e1e9d134301c4700c2a6"
+            }
+          },
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r04-digital-identity-fragility/v1.0/sk.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/sk.md",
+              "sha256": "0764a1093ac4a21a61c19c21659d56e9fad14a2286a5b4cc531a850cd9db41db"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r04-digital-identity-fragility/v1.0/sk.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/sk.pdf",
+              "sha256": "ee8e21b07384f8172280e1be684cdf4c1ac7e9a6ec6ed1003e511b57da064cd0"
+            }
+          }
+        },
+        "evidence_and_methods": [
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r04-digital-identity-fragility/v1.0/README.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/README.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/README.md",
+            "sha256": "1d396827735e5949af0cd3169ccaaf0f6f1d3ef591381fa3bda772be69cc49ea"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r04-digital-identity-fragility/v1.0/PROTOCOL.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/PROTOCOL.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/PROTOCOL.md",
+            "sha256": "81cfa8f9bd2525ee2b03cdeb75ef61ea27ba534499e15f9ace13e7aa19f9f9f2"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r04-digital-identity-fragility/v1.0/analyze.py",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/analyze.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/analyze.py",
+            "sha256": "a46c9b42a0126af4c3b27ebf562bad0bcfe0baff53687ce0a39d99ff965e8e07"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r04-digital-identity-fragility/v1.0/metrics.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/metrics.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/metrics.json",
+            "sha256": "adad559090163faacf9a6aab0f2bfa104b29282a48579485490f72685d872987"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r04-digital-identity-fragility/v1.0/baseline.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/baseline.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/baseline.json",
+            "sha256": "3f77563a6a882e6dcc95a5729c0d596ff8e040ebb86273c8c29a850bcc97fd38"
+          }
+        ],
+        "checksums": {
+          "repository": "luraevim/Synthetic-Culture-Observatory",
+          "path": "research/r04-digital-identity-fragility/v1.0/SHA256SUMS",
+          "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/SHA256SUMS",
+          "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/SHA256SUMS"
+        }
+      },
+      {
+        "id": "R05",
+        "title": {
+          "en": "The Pension Paradox in an Automated Economy",
+          "sk": "Dôchodkový paradox v automatizovanej ekonomike"
+        },
+        "edition": "v1.0",
+        "release_date": "2026-12-27",
+        "type": "scenario analysis",
+        "review_status": "not externally peer-reviewed",
+        "editions": {
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "research/r05-pension-paradox/v1.0/en.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/en.md",
+              "sha256": "8fa3bbabc12882cfe0a4775dfa826ccd7fe5bc2f5974a231623c6189116c7e97"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "research/r05-pension-paradox/v1.0/en.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/en.pdf",
+              "sha256": "d561d573248f8854c39b22b2894f2e3fa60b0cd294b4eef884e205985e8beb77"
+            }
+          },
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "research/r05-pension-paradox/v1.0/sk.md",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/sk.md",
+              "sha256": "51254fad15aa953b859339f69265752ded7c2fa2d40d91f5cd80112c6432817e"
+            },
+            "pdf": {
+              "repository": "luraevim/Dharma-Publications",
+              "path": "research/r05-pension-paradox/v1.0/sk.pdf",
+              "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/sk.pdf",
+              "sha256": "2ede2b94c75dfe68878b7db4a399a6c650dec19c4af8286d564e1c016203cfb3"
+            }
+          }
+        },
+        "evidence_and_methods": [
+          {
+            "repository": "luraevim/Dharma-Publications",
+            "path": "research/r05-pension-paradox/v1.0/README.md",
+            "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/README.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/README.md",
+            "sha256": "1abf506df9b7180fe828921227ff9b0f9d3bd7369599e843eaf9b3614c69a2de"
+          },
+          {
+            "repository": "luraevim/Dharma-Publications",
+            "path": "research/r05-pension-paradox/v1.0/inputs.json",
+            "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/inputs.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/inputs.json",
+            "sha256": "f0b374e7f3e45573acea22d48d06b40411f7fd2978245dfbe75d87c9a2763f8b"
+          },
+          {
+            "repository": "luraevim/Dharma-Publications",
+            "path": "research/r05-pension-paradox/v1.0/model.py",
+            "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/model.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/model.py",
+            "sha256": "05c070ca19ddc311f4fb08b173d8147bafd6d597782be31286ad6c851cdb087c"
+          },
+          {
+            "repository": "luraevim/Dharma-Publications",
+            "path": "research/r05-pension-paradox/v1.0/results.json",
+            "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/results.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/results.json",
+            "sha256": "82fc25caa13bb2f7d765d13fd83d52415fedaf5cf7a3a57b91e2ad93b0434033"
+          }
+        ],
+        "checksums": {
+          "repository": "luraevim/Dharma-Publications",
+          "path": "research/r05-pension-paradox/v1.0/SHA256SUMS",
+          "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/SHA256SUMS",
+          "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/SHA256SUMS"
+        }
+      },
+      {
+        "id": "R06",
+        "title": {
+          "en": "The Architecture of Digital Memory",
+          "sk": "Architektúra digitálnej pamäti"
+        },
+        "edition": "v1.0",
+        "release_date": "2026-12-27",
+        "type": "exploratory evidence audit",
+        "review_status": "not externally peer-reviewed",
+        "editions": {
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r06-digital-memory/v1.0/en.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/en.md",
+              "sha256": "21c5447eff8bcfc9a3810aca7d652a912423530bce266ea60497e903c1f865f2"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r06-digital-memory/v1.0/en.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/en.pdf",
+              "sha256": "51d340fdbd0c9d82557fd750c8280ec2192bd27c589218f024dc7ef86b17979e"
+            }
+          },
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r06-digital-memory/v1.0/sk.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/sk.md",
+              "sha256": "13c6a9bfab620de91d80f3f2da7fb03ca8458766143c4454a650217fcd595933"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r06-digital-memory/v1.0/sk.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/sk.pdf",
+              "sha256": "0624f1bce4ec9b9ce0fab93756f3d9cc0730f979cc9991b6601a0ace758ccbbb"
+            }
+          }
+        },
+        "evidence_and_methods": [
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r06-digital-memory/v1.0/README.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/README.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/README.md",
+            "sha256": "e0dc3edeabdaea5f58340e0a01ce6cb3b8e8d4a20bcafed3fac8ac13ad32d48b"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r06-digital-memory/v1.0/PROTOCOL.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/PROTOCOL.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/PROTOCOL.md",
+            "sha256": "3e01f00a5fc5314f7e1e1721106e34ba80402e662b630aae87d1dfd903c973fb"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r06-digital-memory/v1.0/analyze.py",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/analyze.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/analyze.py",
+            "sha256": "ebcfd5476ff9d755de2464dd7ebf3bd6da2dc558cf7705b6b96ba24781fb6ee2"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r06-digital-memory/v1.0/metrics.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/metrics.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/metrics.json",
+            "sha256": "77837a67fd7ae9809a022e2ded1da83614643a8fea13d7e2d06769e4ab693f72"
+          }
+        ],
+        "checksums": {
+          "repository": "luraevim/Synthetic-Culture-Observatory",
+          "path": "research/r06-digital-memory/v1.0/SHA256SUMS",
+          "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/SHA256SUMS",
+          "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/SHA256SUMS"
+        }
+      },
+      {
+        "id": "R07",
+        "title": {
+          "en": "The Evidence Gap: AI Autonomy",
+          "sk": "Dôkazová medzera: autonómia AI"
+        },
+        "edition": "v1.0",
+        "release_date": "2026-12-27",
+        "type": "exploratory evidence audit",
+        "review_status": "not externally peer-reviewed",
+        "editions": {
+          "en": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r07-ai-autonomy/v1.0/en.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/en.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/en.md",
+              "sha256": "9065a48f3b7bca39979602ca5b013d69bc2a86423d16858bfe46f328c5411a23"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r07-ai-autonomy/v1.0/en.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/en.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/en.pdf",
+              "sha256": "369c172ed9b80bea344746d32c95e9c1079d35b326cf9bedfeabc834a160e2d9"
+            }
+          },
+          "sk": {
+            "markdown": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r07-ai-autonomy/v1.0/sk.md",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/sk.md",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/sk.md",
+              "sha256": "3b2b15cce87e4766bc757b6bba411213e88b038f963b30970f0eff7ac8108904"
+            },
+            "pdf": {
+              "repository": "luraevim/Synthetic-Culture-Observatory",
+              "path": "research/r07-ai-autonomy/v1.0/sk.pdf",
+              "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/sk.pdf",
+              "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/sk.pdf",
+              "sha256": "5733346817fc78196f7aacbeccf9954ef8f6b89012dd33de447421466448b264"
+            }
+          }
+        },
+        "evidence_and_methods": [
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/README.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/README.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/README.md",
+            "sha256": "4da4e867fa05c041740a857c6753a4de87c8353f848ce906e8c9eabdff5193f6"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/PROTOCOL.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/PROTOCOL.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/PROTOCOL.md",
+            "sha256": "74f0db434824f9bb7aa52dfcf42d4f8af1f2d19e9129eabe70084150be78be3f"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/analyze.py",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/analyze.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/analyze.py",
+            "sha256": "ff9f3b703fe95b1bfed237c114bd31f918d5fd84e3135d462be8665d53ec8469"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/metrics.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/metrics.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/metrics.json",
+            "sha256": "04400689867c5d163043c51cfc48e492457bf5032a3d2cba7ab804bf337939b9"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/trace_oracle.py",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/trace_oracle.py",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/trace_oracle.py",
+            "sha256": "42a5e7b698a9285653b5113665a38251e99a90db243c79ab7b2bd1d705c4c5b4"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/trace_fixtures.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/trace_fixtures.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/trace_fixtures.json",
+            "sha256": "62727505113fec265e695670ed599b4c3145b93ef338b709bacaecd0dd9478a4"
+          },
+          {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "research/r07-ai-autonomy/v1.0/trace_results.json",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/trace_results.json",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/trace_results.json",
+            "sha256": "25a47fc1d525de2359604f7204da0fbaa42044df24898a1eabc0eef368457cf9"
+          }
+        ],
+        "checksums": {
+          "repository": "luraevim/Synthetic-Culture-Observatory",
+          "path": "research/r07-ai-autonomy/v1.0/SHA256SUMS",
+          "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/SHA256SUMS",
+          "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/SHA256SUMS"
+        }
+      }
+    ]
+  },
+  "observatory": {
+    "snapshot_date": "2026-12-26",
+    "profile_directory": "https://github.com/luraevim/Synthetic-Culture-Observatory/tree/main/profiles",
+    "guide": {
+      "repository": "luraevim/Synthetic-Culture-Observatory",
+      "path": "DATA_GUIDE.md",
+      "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/DATA_GUIDE.md",
+      "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/DATA_GUIDE.md"
+    },
+    "methodology": {
+      "repository": "luraevim/Synthetic-Culture-Observatory",
+      "path": "METHODOLOGY.md",
+      "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/METHODOLOGY.md",
+      "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/METHODOLOGY.md"
+    },
+    "statistics": {
+      "project_profiles": 49,
+      "source_records": 127,
+      "claims": 77,
+      "creator_directory_entries": 232,
+      "publishers": 14,
+      "crossovers": 17,
+      "relationships": 19,
+      "technical_evidence": 28,
+      "memory_assessments": 49,
+      "dated_events": 13,
+      "research_questions": 11,
+      "work_observations": 255
+    },
+    "datasets": [
+      {
+        "id": "bibliography",
+        "description": {
+          "en": "Public library references",
+          "sk": "Odkazy na verejné diela"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/bibliography.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/bibliography.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/bibliography.json"
+      },
+      {
+        "id": "categories",
+        "description": {
+          "en": "Descriptive project categories",
+          "sk": "Opisné kategórie projektov"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/categories.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/categories.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/categories.json"
+      },
+      {
+        "id": "community_creators",
+        "description": {
+          "en": "Dated creator-directory entries, not deduplicated people",
+          "sk": "Datované položky adresára tvorcov, nie deduplikované osoby"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/community_creators.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/community_creators.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/community_creators.json"
+      },
+      {
+        "id": "crossovers",
+        "description": {
+          "en": "Work-level crossover credits",
+          "sk": "Pripísané prepojenia diel"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/crossovers.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/crossovers.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/crossovers.json"
+      },
+      {
+        "id": "cultural_infrastructure",
+        "description": {
+          "en": "Public platforms, relationships and workflows",
+          "sk": "Verejné platformy, väzby a tvorivé postupy"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/cultural_infrastructure.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/cultural_infrastructure.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/cultural_infrastructure.json"
+      },
+      {
+        "id": "directory_snapshots",
+        "description": {
+          "en": "Dated source-reported counts and denominators",
+          "sk": "Datované počty a menovatele uvádzané zdrojmi"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/directory_snapshots.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/directory_snapshots.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/directory_snapshots.json"
+      },
+      {
+        "id": "elements",
+        "description": {
+          "en": "Credited numbered elements and unresolved positions",
+          "sk": "Doložené číslované elementy a otvorené pozície"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/elements.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/elements.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/elements.json"
+      },
+      {
+        "id": "manifestos",
+        "description": {
+          "en": "Comparative manifesto observations",
+          "sk": "Porovnávacie pozorovania manifestov"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/manifestos.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/manifestos.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/manifestos.json"
+      },
+      {
+        "id": "memory_mechanisms",
+        "description": {
+          "en": "Memory mechanism assessments with explicit unknowns",
+          "sk": "Hodnotenia pamäťových mechanizmov vrátane neznámych"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/memory_mechanisms.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/memory_mechanisms.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/memory_mechanisms.json"
+      },
+      {
+        "id": "projects",
+        "description": {
+          "en": "Bilingual project profiles and claim-level evidence",
+          "sk": "Dvojjazyčné profily projektov s dôkazmi na úrovni tvrdení"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/projects.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/projects.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/projects.json"
+      },
+      {
+        "id": "publishers",
+        "description": {
+          "en": "Public creator labels and roster credits",
+          "sk": "Verejné značky tvorcov a pripísané vzťahy"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/publishers.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/publishers.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/publishers.json"
+      },
+      {
+        "id": "relationships",
+        "description": {
+          "en": "Attributed project relationships",
+          "sk": "Doložené vzťahy projektov"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/relationships.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/relationships.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/relationships.json"
+      },
+      {
+        "id": "research_questions",
+        "description": {
+          "en": "Open and resolved research questions",
+          "sk": "Otvorené a vyriešené výskumné otázky"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/research_questions.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/research_questions.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/research_questions.json"
+      },
+      {
+        "id": "slopcore_work_index",
+        "description": {
+          "en": "Partial catalogue observations, not an exhaustive census",
+          "sk": "Čiastkové pozorovania katalógu, nie úplný súpis"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/slopcore_work_index.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/slopcore_work_index.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/slopcore_work_index.json"
+      },
+      {
+        "id": "sources",
+        "description": {
+          "en": "Source links, attribution, dates and limitations",
+          "sk": "Zdrojové odkazy, atribúcia, dátumy a limity"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/sources.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/sources.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/sources.json"
+      },
+      {
+        "id": "technical_evidence",
+        "description": {
+          "en": "Technical claims and evidence, not proof of autonomy",
+          "sk": "Technické tvrdenia a dôkazy, nie dôkaz autonómie"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/technical_evidence.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/technical_evidence.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/technical_evidence.json"
+      },
+      {
+        "id": "timeline",
+        "description": {
+          "en": "Source-linked dated events",
+          "sk": "Datované udalosti prepojené so zdrojmi"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/timeline.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/timeline.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/timeline.json"
+      }
+    ]
+  }
+}

@@ -74,3 +74,20 @@ assert hero and int(hero.group(1))==len(rows), "Public portal headline count dif
 library=portal_html.split('<section id="publications"',1)[1].split('<section id="research"',1)[0]
 assert library.count('<article class="work">')==len(rows), "Public portal library cards differ from catalogue"
 print("OK: public portal work count and cards")
+
+# Verify R08's immutable release package, frozen pre-run inputs and reproduced scoring.
+import subprocess, sys
+r08=root/"research/r08-intent-gap/v1.0"
+def verify_manifest(manifest, base):
+ for line in manifest.read_text(encoding="utf-8").splitlines():
+  digest, relative=line.split("  ",1)
+  path=(base/relative).resolve()
+  assert base.resolve() in path.parents and path.is_file(), relative
+  assert hashlib.sha256(path.read_bytes()).hexdigest()==digest, relative
+verify_manifest(r08/"SHA256SUMS",r08)
+verify_manifest(r08/"frozen/SHA256SUMS",r08)
+expected=(r08/"results.json").read_bytes()
+assert subprocess.check_output([sys.executable,str(r08/"frozen/score.py")])==expected, "R08 scorer output mismatch"
+research_section=portal_html.split('<section id="research"',1)[1].split('<section id="observatory"',1)[0]
+assert research_section.count('<article class="work">')==len(public['research']['studies']), "Public study cards differ from research index"
+print("OK: R08 frozen evidence, reproduced scoring and study cards")

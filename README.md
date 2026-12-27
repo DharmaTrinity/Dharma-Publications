@@ -17,7 +17,7 @@ Filozofické, etické a technologické diela / Philosophical, ethical and techno
 | Loyalty Without Obedience / Lojalita bez poslušnosti v1.0 | [PDF](works/loyalty-without-obedience/sk.pdf) · [Markdown](works/loyalty-without-obedience/sk.md) | [PDF](works/loyalty-without-obedience/en.pdf) · [Markdown](works/loyalty-without-obedience/en.md) |
 | From Syntax to Intent / Od syntaxe k zámeru v1.0 | [PDF](works/from-syntax-to-intent/sk.pdf) · [Markdown](works/from-syntax-to-intent/sk.md) | [PDF](works/from-syntax-to-intent/en.pdf) · [Markdown](works/from-syntax-to-intent/en.md) |
 
-[Economic and civilizational research / Ekonomický a civilizačný výskum](research/README.md) · [Full Lurævim Research index](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/README.md)
+[Economic, civilizational and technical research / Ekonomický, civilizačný a technický výskum](research/README.md) · [Full Lurævim Research index](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/README.md)
 
 [Catalogue](catalog.json) · [Local searchable catalogue](index.html) · [Editorial policy](EDITORIAL.md) · [Uniform PDF cover design / Jednotné titulky PDF](COVER_STYLE.md).
 

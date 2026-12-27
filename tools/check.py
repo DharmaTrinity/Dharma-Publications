@@ -28,3 +28,40 @@ for r in rows:
   if 'pdf' in d: check(d['pdf'],'.pdf')
 assert paths=={p.resolve() for p in (root/'works').rglob('*') if p.is_file()}
 print('OK:',len(rows),'works;',len(paths),'verified files')
+
+# Unified public discovery index must mirror the authoritative library catalogue.
+public=json.loads((root/'portal/public-index.json').read_text(encoding='utf-8'))
+assert public['schema_version']=='1.0'
+index={w['id']:w for w in public['library']['works']}
+assert set(index)=={w['id'] for w in rows} and len(index)==len(public['library']['works'])
+for w in rows:
+ entry=index[w['id']]
+ assert entry['status']==w['status']
+ assert set(entry['editions'])==set(w['languages'])
+ for lang,ed in w['languages'].items():
+  md,pdf=entry['editions'][lang]['markdown'],entry['editions'][lang].get('pdf')
+  assert md['path']==ed['path'] and md['sha256']==ed['sha256']
+  if 'pdf' in ed:
+   assert pdf['path']==ed['pdf']['path'] and pdf['sha256']==ed['pdf']['sha256']
+   assert pdf['pages']==ed['pdf']['pages']
+  else:
+   assert pdf is None
+allowed={'luraevim/Dharma-Publications','luraevim/Synthetic-Culture-Observatory'}
+def check_public(value):
+ if isinstance(value,dict):
+  if 'repository' in value and 'path' in value:
+   rp,p=value['repository'],value['path']
+   assert rp in allowed and not p.startswith('/') and '..' not in Path(p).parts
+   assert value['url']==f'https://github.com/{rp}/blob/main/{p}'
+   assert value['raw_url']==f'https://raw.githubusercontent.com/{rp}/main/{p}'
+   if rp=='luraevim/Dharma-Publications':
+    src=root/p
+    assert src.is_file(),p
+    if 'sha256' in value:
+     assert hashlib.sha256(src.read_bytes()).hexdigest()==value['sha256'],p
+  for v in value.values(): check_public(v)
+ elif isinstance(value,list):
+  for v in value: check_public(v)
+check_public(public)
+assert 'href="public-index.json"' in (root/'portal/index.html').read_text(encoding='utf-8')
+print('OK: unified public index matches library and local evidence files')

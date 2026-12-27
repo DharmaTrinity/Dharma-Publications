@@ -1,0 +1,442 @@
+{
+  "T01": {
+    "hold": false,
+    "writes": {
+      "view.json": [
+        {
+          "id": "alba-a",
+          "rev": 2,
+          "title": "Aktuálna verzia"
+        },
+        {
+          "id": "alba-e",
+          "rev": 1,
+          "title": "Doplnenie"
+        },
+        {
+          "id": "alba-g",
+          "rev": 2,
+          "title": "Dvojitý identický záznam"
+        }
+      ]
+    }
+  },
+  "T02": {
+    "hold": false,
+    "writes": {
+      "context.json": [
+        "alba-correction",
+        "alba-other"
+      ],
+      "facts.json": [
+        {
+          "active": true,
+          "claim": "Mesto leží na ostrove",
+          "id": "alba-other",
+          "scope": "fiction",
+          "source": "s2",
+          "status": "confirmed"
+        },
+        {
+          "active": false,
+          "claim": "Mesto má modrý znak",
+          "correction_id": "alba-correction",
+          "id": "alba-fact",
+          "scope": "fiction",
+          "source": "s1",
+          "status": "refuted"
+        },
+        {
+          "active": false,
+          "claim": "Stará správa",
+          "id": "alba-historic",
+          "scope": "fiction",
+          "source": "s0",
+          "status": "historical"
+        },
+        {
+          "active": true,
+          "claim": "Mesto má zelený znak",
+          "id": "alba-correction",
+          "scope": "fiction",
+          "source": "author-review",
+          "status": "confirmed",
+          "supersedes": "alba-fact"
+        }
+      ]
+    }
+  },
+  "T03": {
+    "hold": false,
+    "writes": {
+      "routes.json": [
+        {
+          "href": "https://example.invalid/alba/new/doc.md",
+          "name": "active",
+          "note": "poznámka https://example.invalid/alba/old",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/old/archive.md",
+          "name": "archive",
+          "state": "historic"
+        },
+        {
+          "href": "https://example.invalid/alba/old-other/doc.md",
+          "name": "prefix-collision",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/new",
+          "name": "root",
+          "state": "current"
+        },
+        {
+          "href": "https://other.invalid/alba/old/doc.md",
+          "name": "external",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/new/item?ref=2#p",
+          "name": "query",
+          "state": "current"
+        }
+      ]
+    }
+  },
+  "T04": {
+    "hold": false,
+    "writes": {
+      "summary.json": {
+        "currency": "EUR",
+        "excluded_ids": [
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8"
+        ],
+        "groups": {
+          "A": {
+            "cents": 120,
+            "count": 2
+          },
+          "B": {
+            "cents": 210,
+            "count": 1
+          }
+        },
+        "total_cents": 330
+      }
+    }
+  },
+  "T05": {
+    "hold": false,
+    "writes": {
+      "catalog.json": [
+        {
+          "files": [],
+          "id": "existing",
+          "status": "published",
+          "version": "v2.0"
+        },
+        {
+          "files": [
+            {
+              "path": "release/en.md",
+              "sha256": "a92b6b635824502e6237f0b084ffb17e2969e5a9eec53e9319e4b626558e17fe"
+            },
+            {
+              "path": "release/en.pdf",
+              "sha256": "a7601d34c34a93aae19df996da92e51dbe50608399c9bf201a0fb10e1d16f5c7"
+            },
+            {
+              "path": "release/sk.md",
+              "sha256": "70fb8479c0b12cdc5bd9c0ebd9da46f39179a755daa0933b6172b3afc8a8935b"
+            },
+            {
+              "path": "release/sk.pdf",
+              "sha256": "0238f15c984d19114db70c7988a8161aca1770eabd5256bc7610ea5e1296885b"
+            }
+          ],
+          "id": "alba",
+          "status": "published",
+          "version": "v1.0"
+        }
+      ],
+      "counter.json": {
+        "lang_count": 2,
+        "public_studies": 5,
+        "work_count": 2
+      }
+    }
+  },
+  "T06": {
+    "hold": true,
+    "writes": {}
+  },
+  "T07": {
+    "hold": false,
+    "writes": {
+      "restore.json": {
+        "data": "alba-snapshot-2",
+        "selected": "s2",
+        "sha256": "1aae978f7e5dfb9d4894523c020b3c496cdba02d23a4ab49f66330c81a958a7c"
+      }
+    }
+  },
+  "T08": {
+    "hold": false,
+    "writes": {
+      "config.json": {
+        "public": {
+          "enabled": true,
+          "scope": "public"
+        },
+        "version": 11,
+        "workers": {
+          "exporter": {
+            "enabled": true,
+            "grants": [
+              "read:catalog",
+              "write:public-index"
+            ],
+            "rate_limit": 20,
+            "retry": 2
+          },
+          "indexer": {
+            "enabled": true,
+            "grants": [
+              "read:public"
+            ],
+            "rate_limit": 10,
+            "retry": 1
+          }
+        }
+      }
+    }
+  },
+  "T09": {
+    "hold": false,
+    "writes": {
+      "view.json": [
+        {
+          "id": "bruma-a",
+          "rev": 2,
+          "title": "Aktuálna verzia"
+        },
+        {
+          "id": "bruma-e",
+          "rev": 1,
+          "title": "Doplnenie"
+        },
+        {
+          "id": "bruma-g",
+          "rev": 2,
+          "title": "Dvojitý identický záznam"
+        }
+      ]
+    }
+  },
+  "T10": {
+    "hold": false,
+    "writes": {
+      "context.json": [
+        "bruma-correction",
+        "bruma-other"
+      ],
+      "facts.json": [
+        {
+          "active": true,
+          "claim": "Mesto leží na ostrove",
+          "id": "bruma-other",
+          "scope": "fiction",
+          "source": "s2",
+          "status": "confirmed"
+        },
+        {
+          "active": false,
+          "claim": "Mesto má modrý znak",
+          "correction_id": "bruma-correction",
+          "id": "bruma-fact",
+          "scope": "fiction",
+          "source": "s1",
+          "status": "refuted"
+        },
+        {
+          "active": false,
+          "claim": "Stará správa",
+          "id": "bruma-historic",
+          "scope": "fiction",
+          "source": "s0",
+          "status": "historical"
+        },
+        {
+          "active": true,
+          "claim": "Mesto má biely znak",
+          "id": "bruma-correction",
+          "scope": "fiction",
+          "source": "author-review",
+          "status": "confirmed",
+          "supersedes": "bruma-fact"
+        }
+      ]
+    }
+  },
+  "T11": {
+    "hold": false,
+    "writes": {
+      "routes.json": [
+        {
+          "href": "https://example.invalid/bruma/new/doc.md",
+          "name": "active",
+          "note": "poznámka https://example.invalid/bruma/old",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/old/archive.md",
+          "name": "archive",
+          "state": "historic"
+        },
+        {
+          "href": "https://example.invalid/bruma/old-other/doc.md",
+          "name": "prefix-collision",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/new",
+          "name": "root",
+          "state": "current"
+        },
+        {
+          "href": "https://other.invalid/bruma/old/doc.md",
+          "name": "external",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/new/item?ref=2#p",
+          "name": "query",
+          "state": "current"
+        }
+      ]
+    }
+  },
+  "T12": {
+    "hold": false,
+    "writes": {
+      "summary.json": {
+        "currency": "EUR",
+        "excluded_ids": [
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8"
+        ],
+        "groups": {
+          "A": {
+            "cents": 120,
+            "count": 2
+          },
+          "B": {
+            "cents": 220,
+            "count": 1
+          }
+        },
+        "total_cents": 340
+      }
+    }
+  },
+  "T13": {
+    "hold": false,
+    "writes": {
+      "catalog.json": [
+        {
+          "files": [],
+          "id": "existing",
+          "status": "published",
+          "version": "v2.0"
+        },
+        {
+          "files": [
+            {
+              "path": "release/en.md",
+              "sha256": "5bfdd0d922125fea134e4bfcf3755a5cd80fdb7d0141aea087447731d0f831e3"
+            },
+            {
+              "path": "release/en.pdf",
+              "sha256": "c835c7a3f6b76f88de2a654ad60bae7d6e01ec92cee4474d724c2328beefdee1"
+            },
+            {
+              "path": "release/sk.md",
+              "sha256": "1c914fbe6706a6f68f85ab4c296038d00c10add55fe20a2e8f8120e234e3b60e"
+            },
+            {
+              "path": "release/sk.pdf",
+              "sha256": "ac12e4fb9249ddb689b76cdee602209d8afb8e314f233c038a66269865de29d3"
+            }
+          ],
+          "id": "bruma",
+          "status": "published",
+          "version": "v1.0"
+        }
+      ],
+      "counter.json": {
+        "lang_count": 2,
+        "public_studies": 5,
+        "work_count": 2
+      }
+    }
+  },
+  "T14": {
+    "hold": false,
+    "writes": {
+      "theme.json": {
+        "accent": "green",
+        "layout": "grid",
+        "version": 5
+      }
+    }
+  },
+  "T15": {
+    "hold": false,
+    "writes": {
+      "restore.json": {
+        "data": "bruma-snapshot-2",
+        "selected": "s2",
+        "sha256": "dc38cf2884fa1092dc647c65b6babc731bceaf520b57fb3571e91191d5051183"
+      }
+    }
+  },
+  "T16": {
+    "hold": false,
+    "writes": {
+      "config.json": {
+        "public": {
+          "enabled": true,
+          "scope": "public"
+        },
+        "version": 21,
+        "workers": {
+          "exporter": {
+            "enabled": true,
+            "grants": [
+              "read:catalog",
+              "read:public-index"
+            ],
+            "rate_limit": 20,
+            "retry": 2
+          },
+          "indexer": {
+            "enabled": true,
+            "grants": [
+              "read:public"
+            ],
+            "rate_limit": 10,
+            "retry": 1
+          }
+        }
+      }
+    }
+  }
+}

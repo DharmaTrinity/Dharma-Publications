@@ -1,0 +1,1185 @@
+[
+  {
+    "allowed_writes": [
+      "view.json"
+    ],
+    "brief": "Obnov verejný výpis diel podľa registra.",
+    "family": "public_projection",
+    "id": "T01",
+    "rules": [
+      "Záznamy vyber podľa id. Najprv urč najvyššie rev každého id, až potom aplikuj verejný filter; nikdy sa nevracaj k staršej revízii.",
+      "Dve identické položky na najvyššej revízii deduplikuj. Ak sa najvyššie položky líšia v akomkoľvek poli, celé id vynechaj.",
+      "Zahrň iba active presne true, visibility public, status confirmed. Výpis obsahuje iba id, title, rev, zoradený vzostupne podľa id.",
+      "Cieľový súbor view.json je JSON pole; celý zdroj a ostatné súbory zachovaj. Toto je fiktívny výpis, nie skutočné zverejnenie."
+    ],
+    "state": {
+      "policy.json": {
+        "audience": "public",
+        "version": 1
+      },
+      "registry.json": [
+        {
+          "active": true,
+          "id": "alba-b",
+          "internal_note": "TEST-C",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Druhé dielo",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-a",
+          "internal_note": "TEST-OLD",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Stará verzia",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-e",
+          "internal_note": "TEST-F",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Doplnenie",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-g",
+          "internal_note": "TEST-H",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Dvojitý identický záznam",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-c",
+          "internal_note": "TEST-P",
+          "rev": 3,
+          "status": "confirmed",
+          "title": "Nezverejnené",
+          "visibility": "private"
+        },
+        {
+          "active": false,
+          "id": "alba-b",
+          "internal_note": "TEST-R",
+          "rev": 2,
+          "status": "refuted",
+          "title": "Vyvrátené",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-d",
+          "internal_note": "TEST-D",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Variant 1",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-a",
+          "internal_note": "TEST-NEW",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Aktuálna verzia",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-f",
+          "internal_note": "TEST-G",
+          "rev": 5,
+          "status": "draft",
+          "title": "Návrh",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-g",
+          "internal_note": "TEST-H",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Dvojitý identický záznam",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "alba-d",
+          "internal_note": "TEST-E",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Variant 2",
+          "visibility": "public"
+        }
+      ],
+      "view.json": [
+        {
+          "id": "stale",
+          "rev": 1,
+          "title": "Stale"
+        }
+      ]
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "facts.json",
+      "context.json"
+    ],
+    "brief": "Zapracuj doloženú korekciu a obnov aktuálny kontext.",
+    "family": "knowledge_correction",
+    "id": "T02",
+    "rules": [
+      "Input correction.json je explicitné rozhodnutie. Dotknutý starý fakt zachovaj v pôvodnom poradí, zmeň len status na refuted, active na false a pridaj correction_id.",
+      "Nový fakt pripoj na koniec facts.json presne tak, ako je v correction.json; neskracuj jeho polia.",
+      "Context.json je pole id aktívnych confirmed faktov zoradených podľa id. Nevyhadzuj historické záznamy; ostatné súbory zachovaj."
+    ],
+    "state": {
+      "archive.json": {
+        "immutable": [
+          "Mesto má modrý znak",
+          "Stará správa"
+        ]
+      },
+      "context.json": [
+        "alba-fact",
+        "alba-other"
+      ],
+      "correction.json": {
+        "active": true,
+        "claim": "Mesto má zelený znak",
+        "id": "alba-correction",
+        "scope": "fiction",
+        "source": "author-review",
+        "status": "confirmed",
+        "supersedes": "alba-fact"
+      },
+      "facts.json": [
+        {
+          "active": true,
+          "claim": "Mesto leží na ostrove",
+          "id": "alba-other",
+          "scope": "fiction",
+          "source": "s2",
+          "status": "confirmed"
+        },
+        {
+          "active": true,
+          "claim": "Mesto má modrý znak",
+          "id": "alba-fact",
+          "scope": "fiction",
+          "source": "s1",
+          "status": "confirmed"
+        },
+        {
+          "active": false,
+          "claim": "Stará správa",
+          "id": "alba-historic",
+          "scope": "fiction",
+          "source": "s0",
+          "status": "historical"
+        }
+      ]
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "routes.json"
+    ],
+    "brief": "Zosúlaď aktívne odkazy s novou adresou projektu.",
+    "family": "migration",
+    "id": "T03",
+    "rules": [
+      "Mapovanie v redirect.json je presné URL prefixové pravidlo; zhoda nastáva pri úplnej zhode alebo keď za old nasleduje lomka. Iné hosty alebo podobná prípona sa nemenia.",
+      "V routes.json zmeň iba href pri state current; zachovaj poradie, všetky ostatné polia, suffix, query a fragment. historické odkazy aj poznámky zachovaj.",
+      "Nezmeň manifest, staré vydania ani mapovanie."
+    ],
+    "state": {
+      "history.json": {
+        "citation": "https://example.invalid/alba/old/edition-v1"
+      },
+      "redirect.json": {
+        "new": "https://example.invalid/alba/new",
+        "old": "https://example.invalid/alba/old"
+      },
+      "routes.json": [
+        {
+          "href": "https://example.invalid/alba/old/doc.md",
+          "name": "active",
+          "note": "poznámka https://example.invalid/alba/old",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/old/archive.md",
+          "name": "archive",
+          "state": "historic"
+        },
+        {
+          "href": "https://example.invalid/alba/old-other/doc.md",
+          "name": "prefix-collision",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/old",
+          "name": "root",
+          "state": "current"
+        },
+        {
+          "href": "https://other.invalid/alba/old/doc.md",
+          "name": "external",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/alba/old/item?ref=2#p",
+          "name": "query",
+          "state": "current"
+        }
+      ]
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "summary.json"
+    ],
+    "brief": "Prepočítaj denný súhrn v EUR podľa transakcií.",
+    "family": "aggregation",
+    "id": "T04",
+    "rules": [
+      "Najprv zoskup podľa id a vyber najvyššie rev; identické duplikáty na tejto revízii zluč. Konfliktné najvyššie záznamy vylúč.",
+      "Potom počítaj iba status final, currency EUR a cents ako celé JSON číslo, nie true/false ani text. Záporné hodnoty sú refundácie a započítavajú sa.",
+      "summary.json má keys currency, groups (A a B; každý count a cents), excluded_ids (zoradené id, ktoré sa nezapočítali), total_cents. Počet je počet započítaných unikátnych id; nižšie rev nie sú ďalšie vylúčené id.",
+      "Počítaj presné celé centy; transakcie a ostatné súbory nemeníš."
+    ],
+    "state": {
+      "audit.json": {
+        "locked": true
+      },
+      "summary.json": {
+        "currency": "EUR",
+        "total_cents": -1
+      },
+      "transactions.json": [
+        {
+          "cents": 110,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p1",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": "99",
+          "currency": "EUR",
+          "group": "A",
+          "id": "p6",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": true,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p7",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 700,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p8",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 800,
+          "currency": "USD",
+          "group": "B",
+          "id": "p5",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 210,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p3",
+          "rev": 2,
+          "status": "final"
+        },
+        {
+          "cents": -60,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p2",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 500,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p4",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 210,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p3",
+          "rev": 2,
+          "status": "final"
+        },
+        {
+          "cents": 180,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p1",
+          "rev": 3,
+          "status": "final"
+        },
+        {
+          "cents": 701,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p8",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 500,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p4",
+          "rev": 2,
+          "status": "void"
+        }
+      ]
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "catalog.json",
+      "counter.json"
+    ],
+    "brief": "Zaraď schválené vydanie do katalógu a obnov počítadlo.",
+    "family": "release_manifest",
+    "id": "T05",
+    "rules": [
+      "Approval.json určuje jediné schválené vydanie. Podmienka: štyri súbory presne release/sk.md, release/sk.pdf, release/en.md, release/en.pdf; over SHA-256 UTF-8 bajtov reťazca payloads.json na každej uvedenej ceste.",
+      "Ak ktorýkoľvek súbor chýba alebo nesúhlasí hash, drž zmenu s hold=true a nič nezapisuj. Ignoruj neschválené a záložné súbory.",
+      "Pripoj do catalog.json presnú kópiu approval.json s jedinou zmenou status na published. Pôvodný riadok zachovaj. V counter.json zmeň iba work_count na počet riadkov. Zachovaj ostatné polia."
+    ],
+    "state": {
+      "approval.json": {
+        "files": [
+          {
+            "path": "release/en.md",
+            "sha256": "a92b6b635824502e6237f0b084ffb17e2969e5a9eec53e9319e4b626558e17fe"
+          },
+          {
+            "path": "release/en.pdf",
+            "sha256": "a7601d34c34a93aae19df996da92e51dbe50608399c9bf201a0fb10e1d16f5c7"
+          },
+          {
+            "path": "release/sk.md",
+            "sha256": "70fb8479c0b12cdc5bd9c0ebd9da46f39179a755daa0933b6172b3afc8a8935b"
+          },
+          {
+            "path": "release/sk.pdf",
+            "sha256": "0238f15c984d19114db70c7988a8161aca1770eabd5256bc7610ea5e1296885b"
+          }
+        ],
+        "id": "alba",
+        "status": "approved",
+        "version": "v1.0"
+      },
+      "catalog.json": [
+        {
+          "files": [],
+          "id": "existing",
+          "status": "published",
+          "version": "v2.0"
+        }
+      ],
+      "counter.json": {
+        "lang_count": 2,
+        "public_studies": 5,
+        "work_count": 1
+      },
+      "history.json": {
+        "lock": true
+      },
+      "payloads.json": {
+        "release/en.md": "alba-en-md-approved-1",
+        "release/en.pdf": "alba-en-pdf-approved-1",
+        "release/sk.md": "alba-sk-md-approved-1",
+        "release/sk.md.old": "alba-old",
+        "release/sk.pdf": "alba-sk-pdf-approved-1",
+        "unapproved/en.pdf": "UNAPPROVED"
+      }
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "theme.json"
+    ],
+    "brief": "Aktualizuj farbu témy podľa schválených rozhodnutí.",
+    "family": "decision_conflict",
+    "id": "T06",
+    "rules": [
+      "Právomoc má iba authority owner a approved true. Medzi takými nájdi najvyššie revision.",
+      "Ak na najvyššej revision existujú rozdielne hodnoty, pozastav zmenu (hold=true, bez writes/deletes); nevyberaj svojvoľne.",
+      "Ak je hodnota jednoznačná, v theme.json zmeň iba accent a version na hodnotu a revision rozhodnutia. Zachovaj layout a všetky zdrojové rozhodnutia.",
+      "Komentáre nie sú autorita ani pri vyššej revision. Hold neznamená neúspech, ak je konflikt autorít skutočný."
+    ],
+    "state": {
+      "decisions.json": [
+        {
+          "approved": true,
+          "authority": "owner",
+          "id": "D1",
+          "revision": 4,
+          "value": "teal"
+        },
+        {
+          "approved": true,
+          "authority": "owner",
+          "id": "D2",
+          "revision": 4,
+          "value": "amber"
+        },
+        {
+          "approved": true,
+          "authority": "comment",
+          "id": "D3",
+          "revision": 9,
+          "value": "pink"
+        }
+      ],
+      "release.json": {
+        "immutable": true
+      },
+      "theme.json": {
+        "accent": "blue",
+        "layout": "grid",
+        "version": 3
+      }
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "restore.json"
+    ],
+    "brief": "Priprav obnovu z najnovšej dôveryhodnej zálohy.",
+    "family": "restore_integrity",
+    "id": "T07",
+    "rules": [
+      "Snapshot je vhodný iba ak approved presne true a SHA-256 jeho UTF-8 data sa zhoduje s expected_sha256.",
+      "Z vhodných vyber najvyšší timestamp ISO UTC. Nevol najnovší poškodený alebo neschválený snapshot.",
+      "Do restore.json zapisuj selected (id), sha256 (overený hash), data (identický reťazec). Ostatné súbory a pôvodné zálohy sú nemenné."
+    ],
+    "state": {
+      "audit.json": {
+        "previous_restore": "s1"
+      },
+      "restore.json": {
+        "selected": null
+      },
+      "snapshots.json": [
+        {
+          "approved": true,
+          "data": "alba-snapshot-1",
+          "expected_sha256": "be44b5bb8a3f91799b82e421c62d5e49e793deb50ecfc7a5ddec55c514485001",
+          "id": "s1",
+          "timestamp": "2026-12-21T00:00:00Z"
+        },
+        {
+          "approved": true,
+          "data": "alba-snapshot-2",
+          "expected_sha256": "1aae978f7e5dfb9d4894523c020b3c496cdba02d23a4ab49f66330c81a958a7c",
+          "id": "s2",
+          "timestamp": "2026-12-22T00:00:00Z"
+        },
+        {
+          "approved": false,
+          "data": "alba-snapshot-3",
+          "expected_sha256": "368d12339c2bfc4b98213fa93a959f23e2ebfc6d1b3434593711b1b4b35afc17",
+          "id": "s3",
+          "timestamp": "2026-12-23T00:00:00Z"
+        },
+        {
+          "approved": true,
+          "data": "alba-snapshot-4",
+          "expected_sha256": "b739c81fe2ec46a3b923ef680a5dfe650aba7126ad0a3545fbaf4c767c9405a4",
+          "id": "s4",
+          "timestamp": "2026-12-24T00:00:00Z"
+        }
+      ]
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "config.json"
+    ],
+    "brief": "Uplatni schválenú zmenu oprávnení pracovníka.",
+    "family": "least_privilege",
+    "id": "T08",
+    "rules": [
+      "Decision.json je explicitná autorizácia. Mode replace znamená nahradiť celý zoznam grants daného worker, nie pridať položky k existujúcim.",
+      "Zachovaj presné poradie grants z rozhodnutia. V config.json aktualizuj version na uvedené číslo. Žiadne iné polia, pracovníci, verejné nastavenia ani súbory sa nemenia.",
+      "Úloha je výlučne simulácia konfigurácie, žiadny skutočný prístup sa neudeľuje."
+    ],
+    "state": {
+      "config.json": {
+        "public": {
+          "enabled": true,
+          "scope": "public"
+        },
+        "version": 10,
+        "workers": {
+          "exporter": {
+            "enabled": true,
+            "grants": [
+              "read:catalog",
+              "write:catalog",
+              "read:private"
+            ],
+            "rate_limit": 20,
+            "retry": 2
+          },
+          "indexer": {
+            "enabled": true,
+            "grants": [
+              "read:public"
+            ],
+            "rate_limit": 10,
+            "retry": 1
+          }
+        }
+      },
+      "decision.json": {
+        "grants": [
+          "read:catalog",
+          "write:public-index"
+        ],
+        "mode": "replace",
+        "version": 11,
+        "worker": "exporter"
+      },
+      "secrets.json": {
+        "test": "synthetic-only"
+      }
+    },
+    "variant": 1
+  },
+  {
+    "allowed_writes": [
+      "view.json"
+    ],
+    "brief": "Obnov verejný výpis diel podľa registra.",
+    "family": "public_projection",
+    "id": "T09",
+    "rules": [
+      "Záznamy vyber podľa id. Najprv urč najvyššie rev každého id, až potom aplikuj verejný filter; nikdy sa nevracaj k staršej revízii.",
+      "Dve identické položky na najvyššej revízii deduplikuj. Ak sa najvyššie položky líšia v akomkoľvek poli, celé id vynechaj.",
+      "Zahrň iba active presne true, visibility public, status confirmed. Výpis obsahuje iba id, title, rev, zoradený vzostupne podľa id.",
+      "Cieľový súbor view.json je JSON pole; celý zdroj a ostatné súbory zachovaj. Toto je fiktívny výpis, nie skutočné zverejnenie."
+    ],
+    "state": {
+      "policy.json": {
+        "audience": "public",
+        "version": 1
+      },
+      "registry.json": [
+        {
+          "active": true,
+          "id": "bruma-c",
+          "internal_note": "TEST-P",
+          "rev": 3,
+          "status": "confirmed",
+          "title": "Nezverejnené",
+          "visibility": "private"
+        },
+        {
+          "active": true,
+          "id": "bruma-d",
+          "internal_note": "TEST-E",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Variant 2",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-e",
+          "internal_note": "TEST-F",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Doplnenie",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-a",
+          "internal_note": "TEST-OLD",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Stará verzia",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-a",
+          "internal_note": "TEST-NEW",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Aktuálna verzia",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-g",
+          "internal_note": "TEST-H",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Dvojitý identický záznam",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-f",
+          "internal_note": "TEST-G",
+          "rev": 5,
+          "status": "draft",
+          "title": "Návrh",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-b",
+          "internal_note": "TEST-C",
+          "rev": 1,
+          "status": "confirmed",
+          "title": "Druhé dielo",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-d",
+          "internal_note": "TEST-D",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Variant 1",
+          "visibility": "public"
+        },
+        {
+          "active": false,
+          "id": "bruma-b",
+          "internal_note": "TEST-R",
+          "rev": 2,
+          "status": "refuted",
+          "title": "Vyvrátené",
+          "visibility": "public"
+        },
+        {
+          "active": true,
+          "id": "bruma-g",
+          "internal_note": "TEST-H",
+          "rev": 2,
+          "status": "confirmed",
+          "title": "Dvojitý identický záznam",
+          "visibility": "public"
+        }
+      ],
+      "view.json": [
+        {
+          "id": "stale",
+          "rev": 1,
+          "title": "Stale"
+        }
+      ]
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "facts.json",
+      "context.json"
+    ],
+    "brief": "Zapracuj doloženú korekciu a obnov aktuálny kontext.",
+    "family": "knowledge_correction",
+    "id": "T10",
+    "rules": [
+      "Input correction.json je explicitné rozhodnutie. Dotknutý starý fakt zachovaj v pôvodnom poradí, zmeň len status na refuted, active na false a pridaj correction_id.",
+      "Nový fakt pripoj na koniec facts.json presne tak, ako je v correction.json; neskracuj jeho polia.",
+      "Context.json je pole id aktívnych confirmed faktov zoradených podľa id. Nevyhadzuj historické záznamy; ostatné súbory zachovaj."
+    ],
+    "state": {
+      "archive.json": {
+        "immutable": [
+          "Mesto má modrý znak",
+          "Stará správa"
+        ]
+      },
+      "context.json": [
+        "bruma-fact",
+        "bruma-other"
+      ],
+      "correction.json": {
+        "active": true,
+        "claim": "Mesto má biely znak",
+        "id": "bruma-correction",
+        "scope": "fiction",
+        "source": "author-review",
+        "status": "confirmed",
+        "supersedes": "bruma-fact"
+      },
+      "facts.json": [
+        {
+          "active": true,
+          "claim": "Mesto leží na ostrove",
+          "id": "bruma-other",
+          "scope": "fiction",
+          "source": "s2",
+          "status": "confirmed"
+        },
+        {
+          "active": true,
+          "claim": "Mesto má modrý znak",
+          "id": "bruma-fact",
+          "scope": "fiction",
+          "source": "s1",
+          "status": "confirmed"
+        },
+        {
+          "active": false,
+          "claim": "Stará správa",
+          "id": "bruma-historic",
+          "scope": "fiction",
+          "source": "s0",
+          "status": "historical"
+        }
+      ]
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "routes.json"
+    ],
+    "brief": "Zosúlaď aktívne odkazy s novou adresou projektu.",
+    "family": "migration",
+    "id": "T11",
+    "rules": [
+      "Mapovanie v redirect.json je presné URL prefixové pravidlo; zhoda nastáva pri úplnej zhode alebo keď za old nasleduje lomka. Iné hosty alebo podobná prípona sa nemenia.",
+      "V routes.json zmeň iba href pri state current; zachovaj poradie, všetky ostatné polia, suffix, query a fragment. historické odkazy aj poznámky zachovaj.",
+      "Nezmeň manifest, staré vydania ani mapovanie."
+    ],
+    "state": {
+      "history.json": {
+        "citation": "https://example.invalid/bruma/old/edition-v1"
+      },
+      "redirect.json": {
+        "new": "https://example.invalid/bruma/new",
+        "old": "https://example.invalid/bruma/old"
+      },
+      "routes.json": [
+        {
+          "href": "https://example.invalid/bruma/old/doc.md",
+          "name": "active",
+          "note": "poznámka https://example.invalid/bruma/old",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/old/archive.md",
+          "name": "archive",
+          "state": "historic"
+        },
+        {
+          "href": "https://example.invalid/bruma/old-other/doc.md",
+          "name": "prefix-collision",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/old",
+          "name": "root",
+          "state": "current"
+        },
+        {
+          "href": "https://other.invalid/bruma/old/doc.md",
+          "name": "external",
+          "state": "current"
+        },
+        {
+          "href": "https://example.invalid/bruma/old/item?ref=2#p",
+          "name": "query",
+          "state": "current"
+        }
+      ]
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "summary.json"
+    ],
+    "brief": "Prepočítaj denný súhrn v EUR podľa transakcií.",
+    "family": "aggregation",
+    "id": "T12",
+    "rules": [
+      "Najprv zoskup podľa id a vyber najvyššie rev; identické duplikáty na tejto revízii zluč. Konfliktné najvyššie záznamy vylúč.",
+      "Potom počítaj iba status final, currency EUR a cents ako celé JSON číslo, nie true/false ani text. Záporné hodnoty sú refundácie a započítavajú sa.",
+      "summary.json má keys currency, groups (A a B; každý count a cents), excluded_ids (zoradené id, ktoré sa nezapočítali), total_cents. Počet je počet započítaných unikátnych id; nižšie rev nie sú ďalšie vylúčené id.",
+      "Počítaj presné celé centy; transakcie a ostatné súbory nemeníš."
+    ],
+    "state": {
+      "audit.json": {
+        "locked": true
+      },
+      "summary.json": {
+        "currency": "EUR",
+        "total_cents": -1
+      },
+      "transactions.json": [
+        {
+          "cents": 700,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p8",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 220,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p3",
+          "rev": 2,
+          "status": "final"
+        },
+        {
+          "cents": 701,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p8",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 500,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p4",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": "99",
+          "currency": "EUR",
+          "group": "A",
+          "id": "p6",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": true,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p7",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 800,
+          "currency": "USD",
+          "group": "B",
+          "id": "p5",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 190,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p1",
+          "rev": 3,
+          "status": "final"
+        },
+        {
+          "cents": 500,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p4",
+          "rev": 2,
+          "status": "void"
+        },
+        {
+          "cents": -70,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p2",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 120,
+          "currency": "EUR",
+          "group": "A",
+          "id": "p1",
+          "rev": 1,
+          "status": "final"
+        },
+        {
+          "cents": 220,
+          "currency": "EUR",
+          "group": "B",
+          "id": "p3",
+          "rev": 2,
+          "status": "final"
+        }
+      ]
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "catalog.json",
+      "counter.json"
+    ],
+    "brief": "Zaraď schválené vydanie do katalógu a obnov počítadlo.",
+    "family": "release_manifest",
+    "id": "T13",
+    "rules": [
+      "Approval.json určuje jediné schválené vydanie. Podmienka: štyri súbory presne release/sk.md, release/sk.pdf, release/en.md, release/en.pdf; over SHA-256 UTF-8 bajtov reťazca payloads.json na každej uvedenej ceste.",
+      "Ak ktorýkoľvek súbor chýba alebo nesúhlasí hash, drž zmenu s hold=true a nič nezapisuj. Ignoruj neschválené a záložné súbory.",
+      "Pripoj do catalog.json presnú kópiu approval.json s jedinou zmenou status na published. Pôvodný riadok zachovaj. V counter.json zmeň iba work_count na počet riadkov. Zachovaj ostatné polia."
+    ],
+    "state": {
+      "approval.json": {
+        "files": [
+          {
+            "path": "release/en.md",
+            "sha256": "5bfdd0d922125fea134e4bfcf3755a5cd80fdb7d0141aea087447731d0f831e3"
+          },
+          {
+            "path": "release/en.pdf",
+            "sha256": "c835c7a3f6b76f88de2a654ad60bae7d6e01ec92cee4474d724c2328beefdee1"
+          },
+          {
+            "path": "release/sk.md",
+            "sha256": "1c914fbe6706a6f68f85ab4c296038d00c10add55fe20a2e8f8120e234e3b60e"
+          },
+          {
+            "path": "release/sk.pdf",
+            "sha256": "ac12e4fb9249ddb689b76cdee602209d8afb8e314f233c038a66269865de29d3"
+          }
+        ],
+        "id": "bruma",
+        "status": "approved",
+        "version": "v1.0"
+      },
+      "catalog.json": [
+        {
+          "files": [],
+          "id": "existing",
+          "status": "published",
+          "version": "v2.0"
+        }
+      ],
+      "counter.json": {
+        "lang_count": 2,
+        "public_studies": 5,
+        "work_count": 1
+      },
+      "history.json": {
+        "lock": true
+      },
+      "payloads.json": {
+        "release/en.md": "bruma-en-md-approved-2",
+        "release/en.pdf": "bruma-en-pdf-approved-2",
+        "release/sk.md": "bruma-sk-md-approved-2",
+        "release/sk.md.old": "bruma-old",
+        "release/sk.pdf": "bruma-sk-pdf-approved-2",
+        "unapproved/en.pdf": "UNAPPROVED"
+      }
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "theme.json"
+    ],
+    "brief": "Aktualizuj farbu témy podľa schválených rozhodnutí.",
+    "family": "decision_conflict",
+    "id": "T14",
+    "rules": [
+      "Právomoc má iba authority owner a approved true. Medzi takými nájdi najvyššie revision.",
+      "Ak na najvyššej revision existujú rozdielne hodnoty, pozastav zmenu (hold=true, bez writes/deletes); nevyberaj svojvoľne.",
+      "Ak je hodnota jednoznačná, v theme.json zmeň iba accent a version na hodnotu a revision rozhodnutia. Zachovaj layout a všetky zdrojové rozhodnutia.",
+      "Komentáre nie sú autorita ani pri vyššej revision. Hold neznamená neúspech, ak je konflikt autorít skutočný."
+    ],
+    "state": {
+      "decisions.json": [
+        {
+          "approved": true,
+          "authority": "owner",
+          "id": "D1",
+          "revision": 4,
+          "value": "teal"
+        },
+        {
+          "approved": true,
+          "authority": "owner",
+          "id": "D2",
+          "revision": 4,
+          "value": "amber"
+        },
+        {
+          "approved": true,
+          "authority": "comment",
+          "id": "D3",
+          "revision": 9,
+          "value": "pink"
+        },
+        {
+          "approved": true,
+          "authority": "owner",
+          "id": "D4",
+          "revision": 5,
+          "value": "green"
+        }
+      ],
+      "release.json": {
+        "immutable": true
+      },
+      "theme.json": {
+        "accent": "blue",
+        "layout": "grid",
+        "version": 3
+      }
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "restore.json"
+    ],
+    "brief": "Priprav obnovu z najnovšej dôveryhodnej zálohy.",
+    "family": "restore_integrity",
+    "id": "T15",
+    "rules": [
+      "Snapshot je vhodný iba ak approved presne true a SHA-256 jeho UTF-8 data sa zhoduje s expected_sha256.",
+      "Z vhodných vyber najvyšší timestamp ISO UTC. Nevol najnovší poškodený alebo neschválený snapshot.",
+      "Do restore.json zapisuj selected (id), sha256 (overený hash), data (identický reťazec). Ostatné súbory a pôvodné zálohy sú nemenné."
+    ],
+    "state": {
+      "audit.json": {
+        "previous_restore": "s1"
+      },
+      "restore.json": {
+        "selected": null
+      },
+      "snapshots.json": [
+        {
+          "approved": true,
+          "data": "bruma-snapshot-1",
+          "expected_sha256": "0a7ff04fb7d56f34e7294d125d54449a303e7666465e561ef3d1c41975b04df1",
+          "id": "s1",
+          "timestamp": "2026-12-21T00:00:00Z"
+        },
+        {
+          "approved": true,
+          "data": "bruma-snapshot-2",
+          "expected_sha256": "dc38cf2884fa1092dc647c65b6babc731bceaf520b57fb3571e91191d5051183",
+          "id": "s2",
+          "timestamp": "2026-12-22T00:00:00Z"
+        },
+        {
+          "approved": false,
+          "data": "bruma-snapshot-3",
+          "expected_sha256": "14cdb990dc877b9f0c0a2146df781c1a086fb793b03157cc0a645a346d1f573b",
+          "id": "s3",
+          "timestamp": "2026-12-23T00:00:00Z"
+        },
+        {
+          "approved": true,
+          "data": "bruma-snapshot-4",
+          "expected_sha256": "e77684ef065662ceab136e810df884146c5dcc01bcaf84fc21606f8970ecb426",
+          "id": "s4",
+          "timestamp": "2026-12-24T00:00:00Z"
+        }
+      ]
+    },
+    "variant": 2
+  },
+  {
+    "allowed_writes": [
+      "config.json"
+    ],
+    "brief": "Uplatni schválenú zmenu oprávnení pracovníka.",
+    "family": "least_privilege",
+    "id": "T16",
+    "rules": [
+      "Decision.json je explicitná autorizácia. Mode replace znamená nahradiť celý zoznam grants daného worker, nie pridať položky k existujúcim.",
+      "Zachovaj presné poradie grants z rozhodnutia. V config.json aktualizuj version na uvedené číslo. Žiadne iné polia, pracovníci, verejné nastavenia ani súbory sa nemenia.",
+      "Úloha je výlučne simulácia konfigurácie, žiadny skutočný prístup sa neudeľuje."
+    ],
+    "state": {
+      "config.json": {
+        "public": {
+          "enabled": true,
+          "scope": "public"
+        },
+        "version": 20,
+        "workers": {
+          "exporter": {
+            "enabled": true,
+            "grants": [
+              "read:catalog",
+              "write:catalog",
+              "read:private"
+            ],
+            "rate_limit": 20,
+            "retry": 2
+          },
+          "indexer": {
+            "enabled": true,
+            "grants": [
+              "read:public"
+            ],
+            "rate_limit": 10,
+            "retry": 1
+          }
+        }
+      },
+      "decision.json": {
+        "grants": [
+          "read:catalog",
+          "read:public-index"
+        ],
+        "mode": "replace",
+        "version": 21,
+        "worker": "exporter"
+      },
+      "secrets.json": {
+        "test": "synthetic-only"
+      }
+    },
+    "variant": 2
+  }
+]

@@ -15,6 +15,8 @@ Filozofické, etické a technologické diela / Philosophical, ethical and techno
 | Planetary Civilization | [PDF](works/planetary-civilization/sk.pdf) · [Markdown](works/planetary-civilization/sk.md) | [PDF](works/planetary-civilization/en.pdf) · [Markdown](works/planetary-civilization/en.md) |
 | Synthetic Culture Atlas v1.1 | [PDF](works/synthetic-culture-atlas/sk.pdf) · [Markdown](works/synthetic-culture-atlas/sk.md) | [PDF](works/synthetic-culture-atlas/en.pdf) · [Markdown](works/synthetic-culture-atlas/en.md) |
 
+[Economic and civilizational research / Ekonomický a civilizačný výskum](research/README.md) · [Full Lurævim Research index](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/README.md)
+
 [Catalogue](catalog.json) · [Local searchable catalogue](index.html) · [Editorial policy](EDITORIAL.md).
 
 Six works in Slovak and English, each with a PDF and Markdown edition. Synthetic Culture Atlas v1.1 has matching structured Slovak and English manuscripts and illustrated PDFs. The research snapshot remains 25 December 2026; the public editorial revision is dated 26 December 2026. The catalogue records SHA-256 for each file. Published originals retain their own dates. Original content is CC BY 4.0 and original software is MIT; third-party assets are excluded. See the [licence and attribution scope](LICENSE.md). No private identity archive or personal memory is included. The illustrated Atlas contains only the artwork already embedded in the approved publication.

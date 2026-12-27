@@ -1,0 +1,74 @@
+{
+  "edition": "R05 v1.0, 2026-12-27",
+  "reference": {
+    "source": "European Commission / EPC, 2024 Ageing Report, Institutional Paper 279, April 2024",
+    "doi": "https://doi.org/10.2765/022983",
+    "policy_vintage": "2022 base year; 2024 publication, Slovak pension assumptions finalised autumn 2023, situation as of 2023-12-01",
+    "country_fiche": "https://economy-finance.ec.europa.eu/document/download/9d858e5d-9263-4055-a008-162bf459da4e_en?filename=2024-ageing-report-country-fiche-Slovakia.pdf#page=30",
+    "table_sources": {
+      "gross_public_pension_spending_pct_gdp": "Table I.1.6 (2022,2045,2070) and Slovakia fiche Table 6 (2030,2040,2050,2060); https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_lt.pdf#page=38",
+      "public_contributions_pct_gdp": "Table II.1.73, printed p. 209; https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_lt.pdf#page=219",
+      "reported_balance_pct_gdp": "Table II.1.74, printed p. 209; same page as table II.1.73",
+      "oadr_65plus_per_100_age20_64": "Table II.1.59, printed p. 202; https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_lt.pdf#page=212",
+      "pensioners_thousand": "Table II.1.76, printed p. 210; https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_lt.pdf#page=220",
+      "contributors_thousand": "Table II.1.83, printed p. 214; https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_lt.pdf#page=224",
+      "support_ratio_contributors_per_100_pensioners": "Table II.1.84, printed p. 214; same page as table II.1.83"
+    },
+    "sk": [
+      {"year":2022,"kind":"historical_base","spending":8.5,"contributions":7.4,"reported_balance":-1.1,"oadr":28.5,"pensioners_k":1390,"contributors_k":2264,"support_ratio":162.9},
+      {"year":2030,"kind":"projection","spending":10.2,"contributions":7.0,"reported_balance":-3.2,"oadr":35.1,"pensioners_k":1584,"contributors_k":2169,"support_ratio":137.0},
+      {"year":2040,"kind":"projection","spending":10.8,"contributions":6.9,"reported_balance":-3.9,"oadr":42.0,"pensioners_k":1733,"contributors_k":2032,"support_ratio":117.2},
+      {"year":2045,"kind":"projection","spending":11.2,"contributions":6.8,"reported_balance":-4.5,"oadr":48.4,"pensioners_k":1801,"contributors_k":1964,"support_ratio":109.1},
+      {"year":2050,"kind":"projection","spending":11.5,"contributions":6.7,"reported_balance":-4.9,"oadr":54.7,"pensioners_k":1829,"contributors_k":1893,"support_ratio":103.5},
+      {"year":2060,"kind":"projection","spending":12.1,"contributions":6.5,"reported_balance":-5.6,"oadr":63.7,"pensioners_k":1823,"contributors_k":1779,"support_ratio":97.6},
+      {"year":2070,"kind":"projection","spending":11.3,"contributions":6.4,"reported_balance":-5.0,"oadr":59.7,"pensioners_k":1669,"contributors_k":1765,"support_ratio":105.7}
+    ],
+    "eu": [
+      {"year":2022,"kind":"historical_base","spending":11.4,"oadr":36.1,"support_ratio":174.4},
+      {"year":2045,"kind":"projection","spending":12.1,"oadr":52.8,"support_ratio":141.5},
+      {"year":2070,"kind":"projection","spending":11.8,"oadr":59.1,"support_ratio":132.3}
+    ],
+    "regional_comparison": [
+      {"country":"CZ","spending_2022":8.7,"spending_2045":10.0,"spending_2070":10.4},
+      {"country":"HU","spending_2022":7.7,"spending_2045":10.2,"spending_2070":12.0},
+      {"country":"PL","spending_2022":10.2,"spending_2045":10.6,"spending_2070":10.1},
+      {"country":"AT","spending_2022":13.7,"spending_2045":14.2,"spending_2070":14.0}
+    ]
+  },
+  "more_recent_context": {
+    "social_insurance_2025": {
+      "pension_benefits_paid_end_year":1824249,
+      "old_age_pension_benefits_paid_in_slovakia":1144849,
+      "average_monthly_solo_old_age_pension_eur":703.29,
+      "as_of":"2025-12-31",
+      "source_count":"https://www.socpoist.sk/sites/default/files/2026-04/9.%20Spr%C3%A1va%20o%20hosp.%20%20SP%20za%20rok%20%202025.pdf#page=17",
+      "source_amount":"https://www.socpoist.sk/sites/default/files/2026-04/9.%20Spr%C3%A1va%20o%20hosp.%20%20SP%20za%20rok%20%202025.pdf#page=18",
+      "source_total":"https://www.socpoist.sk/sites/default/files/2026-04/5.%20V%C3%BDro%C4%8Dn%C3%A1%20spr%C3%A1va%20o%20%C4%8Dinnosti%20Soci%C3%A1lnej%20pois%C5%A5ovne%20za%20rok%202025.pdf#page=60",
+      "note":"Benefit counts are not counts of unique people. Solo old-age average is not an all-benefit average. Not used to recalibrate the AWG 2045 projection."
+    },
+    "cbr_2025": {
+      "adjusted_deficit_contribution_pct_gdp":1.5,
+      "publication":"2026-04, Long-term Sustainability Report for 2025",
+      "source":"https://www.rrz.sk/en/sprava-o-dlhodobej-udrzatelnosti-verejnych-financii-za-rok-2025-april-2026/",
+      "note":"Footnote 7: adjusted measure includes solidarity reserve contributions, treats second pillar contributions as revenue, and excludes one-off effects; not comparable to AWG public contribution-minus-expenditure balance."
+    }
+  },
+  "scenario_assumptions": {
+    "anchor_year":2045,
+    "gdp_reference_units":100,
+    "effective_contribution_rate_multiplier":1,
+    "pensioner_count_multiplier":1,
+    "broader_incremental_tax_base_share_of_scenario_gdp":0.35,
+    "scenarios":[
+      {"id":"reference","contributors":1.0,"taxable_real_base_per_contributor":1.0,"gdp":1.0,"real_pension_per_recipient":1.0},
+      {"id":"complementary_growth","contributors":1.02,"taxable_real_base_per_contributor":1.20,"gdp":1.20,"real_pension_per_recipient":1.05},
+      {"id":"output_without_payroll","contributors":0.90,"taxable_real_base_per_contributor":1.10,"gdp":1.20,"real_pension_per_recipient":1.05},
+      {"id":"displacement","contributors":0.75,"taxable_real_base_per_contributor":1.10,"gdp":1.25,"real_pension_per_recipient":1.05},
+      {"id":"deep_automation","contributors":0.50,"taxable_real_base_per_contributor":1.20,"gdp":1.40,"real_pension_per_recipient":1.10},
+      {"id":"weak_growth","contributors":0.90,"taxable_real_base_per_contributor":1.0,"gdp":1.0,"real_pension_per_recipient":1.0}
+    ],
+    "sensitivity_grid":{"contributors":[0.50,0.75,0.90,1.0,1.10],"taxable_real_base_per_contributor":[1.0,1.10,1.20,1.40],"gdp":1.25,"real_pension_per_recipient":1.05},
+    "funded_transition_diversion_shares":[0.10,0.25,0.50],
+    "note":"Each multiplier is a hypothetical level relative to 2045 reference, not a probability, forecast, statutory tax rate, or annual growth rate. Simplified aggregate stress model. Contribution and expenditure figures are rounded published inputs."
+  }
+}

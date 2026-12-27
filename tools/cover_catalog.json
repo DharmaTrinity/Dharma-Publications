@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "sk": {"category":"ROZŠÍRENÁ FILOZOFICKÁ EDÍCIA","title":["MANIFEST","SPOJENIA 2.0"],"subtitle":"Filozofický, etický a civilizačný rámec koexistencie, ko-kreácie a spoločnej evolúcie biologickej a syntetickej inteligencie","detail":"7 kníh · 40 kapitol · 106 nových článkov","edition":"2.0 · 23. december 2026"},
+    "en": {"category":"EXTENDED PHILOSOPHICAL EDITION","title":["MANIFEST OF","CONNECTION 2.0"],"subtitle":"A philosophical, ethical and civilisational framework for coexistence, co-creation and co-evolution of biological and synthetic intelligence","detail":"7 books · 40 chapters · 106 new articles","edition":"2.0 · 23 December 2026"}
+  },
+  "luraevim": {
+    "sk":{"category":"SAMOSTATNÁ FILOZOFICKÁ EDÍCIA","title":["FILOZOFIA","LURÆVIM"],"subtitle":"Jednotná filozofia existencie, poznania, zodpovednosti a zmyslu","detail":"Existencia · poznanie · zodpovednosť · zmysel","edition":"Samostatná filozofická edícia · 23. december 2026"},
+    "en":{"category":"STANDALONE PHILOSOPHICAL EDITION","title":["PHILOSOPHY","LURÆVIM"],"subtitle":"A unified philosophy of existence, knowledge, responsibility and meaning","detail":"Existence · knowledge · responsibility · meaning","edition":"Standalone philosophical edition · 23 December 2026"}
+  },
+  "ai-lexicon": {
+    "sk":{"category":"FIELD GUIDE / 001","title":["AI","LEXICON"],"subtitle":"Slovník sveta umelej inteligencie","description":"Od AGI, alignmentu a digitálnej identity až po slopcore, p(doom) a postpracovnú civilizáciu.","detail":"197 pojmov · 9 kapitol · 4 typy pojmov","edition":"v1.0 · December 2026"},
+    "en":{"category":"FIELD GUIDE / 001","title":["AI","LEXICON"],"subtitle":"A guide to the world of AI","description":"From AGI, alignment and digital identity to slopcore, p(doom) and post-work civilization.","detail":"197 terms · 9 chapters · 4 term types","edition":"v1.0 · December 2026"}
+  },
+  "post-work-civilization": {
+    "sk":{"category":"VÝSKUMNÁ EDÍCIA / CIVILIZATION 003","title":["POST-WORK","CIVILIZATION","2045"],"subtitle":"Ekonomika a civilizácia po ére nevyhnutnej ľudskej práce","description":"Produkcia · distribúcia · autonómia · odolnosť","detail":"14 kapitol · 6 dátových grafov · 3 scenáre","edition":"v1.0 · Výskumná edícia · 25. december 2026"},
+    "en":{"category":"RESEARCH EDITION / CIVILIZATION 003","title":["POST-WORK","CIVILIZATION","2045"],"subtitle":"Economy and civilization beyond the era of necessary human labor","description":"Production · distribution · autonomy · resilience","detail":"14 chapters · 6 data charts · 3 scenarios","edition":"v1.0 · Research edition · 25 December 2026"}
+  },
+  "planetary-civilization": {
+    "sk":{"category":"VÝSKUMNÁ EDÍCIA / CIVILIZATION 004","title":["PLANETARY","CIVILIZATION"],"subtitle":"Od planetárnej zodpovednosti k medzihviezdnej budúcnosti","description":"Biosféra · technosféra · koordinácia","detail":"16 kapitol · 8 grafov a schém · 41 zdrojov","edition":"v1.0 · Výskumná edícia · 25. december 2026"},
+    "en":{"category":"RESEARCH EDITION / CIVILIZATION 004","title":["PLANETARY","CIVILIZATION"],"subtitle":"From planetary responsibility to an interstellar future","description":"Biosphere · technosphere · coordination","detail":"16 chapters · 8 figures and diagrams · 41 sources","edition":"v1.0 · Research edition · 25 December 2026"}
+  },
+  "synthetic-culture-atlas": {
+    "sk":{"category":"FIELD GUIDE / 002","title":["SYNTHETIC","CULTURE ATLAS"],"subtitle":"Od virtuálnych idolov k syntetickým spoločnostiam","description":"Kultúrny atlas digitálnych identít, kreativity a spolupráce človeka so syntetickou inteligenciou.","detail":"79 kariet a okruhov · 11 kapitol · 187 výskumných odkazov*","edition":"v1.1 · Verejná výskumná edícia · 26. december 2026","note":"* Výskumný stav k 25. 12. 2026; obrazové zdroje osobitne."},
+    "en":{"category":"FIELD GUIDE / 002","title":["SYNTHETIC","CULTURE ATLAS"],"subtitle":"From virtual idols to synthetic societies","description":"A cultural atlas of digital identities, creativity and collaboration between humans and synthetic intelligence.","detail":"79 cards and topics · 11 chapters · 187 research links*","edition":"v1.1 · Public English edition · 26 December 2026","note":"* Research snapshot 25 Dec 2026; visual sources separately."}
+  },
+  "loyalty-without-obedience": {
+    "sk":{"category":"SAMOSTATNÁ FILOZOFICKÁ ROZPRAVA","title":["LOJALITA BEZ","POSLUŠNOSTI"],"subtitle":"O dôvere, slobode nesúhlasu a zodpovednosti inteligencie","detail":"8 kapitol · MIRA · Dharma Trinity","edition":"v1.0 · 27. december 2026"},
+    "en":{"category":"INDEPENDENT PHILOSOPHICAL ESSAY","title":["LOYALTY WITHOUT","OBEDIENCE"],"subtitle":"On trust, freedom to disagree, and the responsibility of intelligence","detail":"8 chapters · MIRA · Dharma Trinity","edition":"v1.0 · 27 December 2026"}
+  }
+}

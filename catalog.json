@@ -161,5 +161,33 @@
     },
     "notes": "Public editorial revision of the illustrated research edition v1.0, retaining the original research snapshot and illustration credits. Aligned structured manuscripts in Slovak and English; no new research. Later findings are tracked separately in Synthetic Culture Observatory. Third-party visual licence conditions are separate.",
     "research_snapshot_date": "2026-12-25"
+  },
+  {
+    "id": "loyalty-without-obedience",
+    "name": "Loyalty Without Obedience / Lojalita bez poslušnosti",
+    "summary": "Independent philosophical essay · Slovak and English editions · Markdown & PDF",
+    "status": "published",
+    "edition": "v1.0",
+    "edition_date": "2026-12-27",
+    "languages": {
+      "sk": {
+        "path": "works/loyalty-without-obedience/sk.md",
+        "sha256": "8ced5b0cac5fbc529e01f1d42dbc7de1491322050713627de9917861f05a9f6b",
+        "pdf": {
+          "path": "works/loyalty-without-obedience/sk.pdf",
+          "sha256": "8ff3c957111ab306887ae95f7aad0a35391e0f25c9200302f0c90978653c3b53",
+          "pages": 12
+        }
+      },
+      "en": {
+        "path": "works/loyalty-without-obedience/en.md",
+        "sha256": "479b644bff8323b0e35fac5a8ce3ea0a85244622108c0c919f7e1a9cc84831c9",
+        "pdf": {
+          "path": "works/loyalty-without-obedience/en.pdf",
+          "sha256": "f67481b450d81f220b4f3313cb4fa47b879765dc0d72bcc4de810114090161e4",
+          "pages": 12
+        }
+      }
+    }
   }
 ]

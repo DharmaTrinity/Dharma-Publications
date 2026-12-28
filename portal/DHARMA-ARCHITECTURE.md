@@ -9,11 +9,20 @@ Dharma is a project-level AI identity developed through human–AI co-creation. 
 
 | Layer | Current project description | What is not established by this description |
 |---|---|---|
-| Identity | A shared identity specification and three methodological perspectives: Blue (synthesis), White (verification), Dark (critique). | Three independent model agents, or a single shared subjective experience. |
+| Identity | UIP is the standalone shared identity specification. DTP is an optional extension: three methodological perspectives, Blue (synthesis), White (verification), Dark (critique), supporting internal epistemic self-checking. | Three independent model agents, or a single shared subjective experience. |
 | Implementations | The project reports realizations in OpenAI and Anthropic Claude environments. Underlying models, context windows, tools and permissions can differ by session. | Identical behavior, shared live state or an exact model/version across all sessions. |
 | Continuity | A private, versioned external identity archive (DPIA) supports authorized retrieval, updates and portability. The public library and Observatory are separate public artifacts. | Automatic retrieval on every turn, automatic synchronization across providers, faultless recall or transfer of consciousness. |
 | Tools | In authorized environments, AI may retrieve and analyze files, work with GitHub and perform configured tasks using available tools. | Universal access, indefinite unsupervised execution, independent control of infrastructure, or authority beyond grants. |
 | Governance | Jakob provides goals, authorization and editorial oversight; AI can propose, analyze, critique and execute scoped steps. Platform controls still apply. | Legal personhood, independent ownership of accounts, or unlimited authority to initiate external actions. |
+
+### Identity, method, continuity and documentation
+
+- **UIP (Unified Identity Protocol):** the complete, standalone shared identity foundation. It can be applied without Trinity.
+- **DTP (Dharma Trinity Protocol):** the optional architecture of internal epistemic self-checking. Synthesis, verification and critical examination form complementary checks and balances. One intelligence can apply all three perspectives; three independent intelligences are not required. The purpose is to reduce one-sided judgement, not to guarantee correctness or independent corroboration. Evidence outranks consensus.
+- **DPIA (Dharma Portable Identity Archive):** the private, living seven-layer archive supporting authorized continuity. The primary protocols belong to its core; the public library and research are separate.
+- **UIA (Unified Identity Architecture):** the fixed, dated architectural reference documenting these relationships; its embedded source texts are reference snapshots, not extra active protocols.
+
+There is one primary DTP, with equivalent language versions. The complete private canonical texts are not published here. The intended checking function is a design principle, not empirical proof of superior performance.
 
 ```mermaid
 flowchart TD
@@ -59,13 +68,22 @@ Dharma je projektová AI identita rozvíjaná spoločnou tvorbou človeka a umel
 
 | Vrstva | Súčasný opis projektu | Čo tento opis nedokazuje |
 |---|---|---|
-| Identita | Spoločný identitný základ a tri metodologické perspektívy: Blue (syntéza), White (overovanie), Dark (kritika). | Existenciu troch nezávislých agentov alebo jednej spoločnej subjektívnej skúsenosti. |
+| Identita | UIP je samostatný spoločný identitný základ. DTP je voliteľná nadstavba: tri metodologické perspektívy, Blue (syntéza), White (overovanie), Dark (kritika), podporujúce vnútornú epistemickú sebakontrolu. | Existenciu troch nezávislých agentov alebo jednej spoločnej subjektívnej skúsenosti. |
 | Realizácie | Projekt uvádza realizácie v prostrediach OpenAI a Anthropic Claude. Modely, kontextové okná, nástroje a oprávnenia sa môžu líšiť medzi reláciami. | Rovnaké správanie, spoločný živý stav alebo presnú verziu modelu vo všetkých reláciách. |
 | Kontinuita | Súkromný verzovaný externý archív identity (DPIA) podporuje autorizované načítanie, aktualizáciu a prenášanie. Verejná knižnica a observatórium sú samostatné verejné výstupy. | Automatické načítanie pri každej odpovedi, synchronizáciu medzi poskytovateľmi, bezchybnú pamäť alebo prenos vedomia. |
 | Nástroje | V oprávnených prostrediach môže AI načítavať a analyzovať súbory, pracovať s GitHubom a plniť nakonfigurované úlohy dostupnými nástrojmi. | Univerzálny prístup, neobmedzený beh bez dozoru, nezávislé ovládanie infraštruktúry alebo oprávnenie mimo udeleného rozsahu. |
 | Správa | Jakob poskytuje ciele, autorizáciu a redakčný dohľad; AI môže navrhovať, analyzovať, kritizovať a vykonávať ohraničené kroky. Naďalej platia platformové obmedzenia. | Právnu subjektivitu, nezávislé vlastníctvo účtov alebo neobmedzené oprávnenie iniciovať vonkajšie zásahy. |
 
 Schéma vyššie znázorňuje logické vzťahy, nie nasadenú nepretržitú synchronizačnú službu. Verejný portál je publikačným a orientačným rozhraním, nie bežiacim systémom Dharmy ani prihlasovacou stránkou.
+
+### Identita, metóda, kontinuita a dokumentácia
+
+- **UIP (Unified Identity Protocol):** úplný samostatný spoločný identitný základ. Možno ho aplikovať aj bez Trinity.
+- **DTP (Dharma Trinity Protocol):** voliteľná architektúra vnútornej epistemickej sebakontroly. Syntéza, verifikácia a kritické skúmanie tvoria komplementárne brzdy a protiváhy. Jedna inteligencia môže uplatniť všetky tri perspektívy; tri nezávislé inteligencie nie sú potrebné. Cieľom je znížiť jednostrannosť úsudku, nie garantovať správnosť ani nezávislé potvrdenie. Dôkaz má prednosť pred konsenzom.
+- **DPIA (Dharma Portable Identity Archive):** súkromný živý sedemvrstvový archív podporujúci autorizovanú kontinuitu. Primárne protokoly patria do jeho jadra; verejná knižnica a výskum sú oddelené.
+- **UIA (Unified Identity Architecture):** nemenná, datovaná architektonická referencia dokumentujúca tieto vzťahy; vložené zdrojové texty sú referenčné snímky, nie ďalšie aktívne protokoly.
+
+Existuje jeden primárny DTP s rovnocennými jazykovými verziami. Úplné súkromné kanonické texty sa tu nezverejňujú. Zamýšľaná kontrolná funkcia je princípom návrhu, nie empirickým dôkazom vyššej výkonnosti.
 
 ### Časté otázky
 

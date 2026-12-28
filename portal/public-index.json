@@ -1211,7 +1211,7 @@
     ]
   },
   "observatory": {
-    "snapshot_date": "2026-12-26",
+    "snapshot_date": "2026-12-28",
     "profile_directory": "https://github.com/luraevim/Synthetic-Culture-Observatory/tree/main/profiles",
     "guide": {
       "repository": "luraevim/Synthetic-Culture-Observatory",
@@ -1227,7 +1227,7 @@
     },
     "statistics": {
       "project_profiles": 49,
-      "source_records": 127,
+      "source_records": 175,
       "claims": 77,
       "creator_directory_entries": 232,
       "publishers": 14,
@@ -1237,7 +1237,11 @@
       "memory_assessments": 49,
       "dated_events": 13,
       "research_questions": 11,
-      "work_observations": 255
+      "work_observations": 1119,
+      "bounded_sample_work_observations": 255,
+      "catalogue_pages_observed": 63,
+      "catalogue_distinct_credit_title_pairs": 1117,
+      "catalogue_distinct_displayed_credits": 231
     },
     "datasets": [
       {
@@ -1426,7 +1430,26 @@
         "path": "data/timeline.json",
         "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/timeline.json",
         "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/timeline.json"
+      },
+      {
+        "id": "slopcore_catalogue_20261228",
+        "description": {
+          "en": "63-page traversal; title and displayed-credit observations with explicit source provenance and duplicate groups",
+          "sk": "Prechod 63 strán; pozorovania názvov a zobrazených kreditov, proveniencia a opakované dvojice"
+        },
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "data/slopcore_catalogue_20261228.json",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/data/slopcore_catalogue_20261228.json",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/data/slopcore_catalogue_20261228.json",
+        "sha256": "310489a4c90ae330502f67bc883c9293ebf5a0a49e106790a372d9b6417f05b2"
       }
-    ]
+    ],
+    "statistics_note": "Source records and latest catalogue traversal updated 2026-12-28; profile, claims, directory and other comparative counts retain 2026-12-26 baseline. Catalogue includes mixed crawl ages and does not deduplicate works or identities.",
+    "catalogue_summary": {
+      "repository": "luraevim/Synthetic-Culture-Observatory",
+      "path": "CATALOGUE.md",
+      "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/CATALOGUE.md",
+      "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/CATALOGUE.md"
+    }
   }
 }

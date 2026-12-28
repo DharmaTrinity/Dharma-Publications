@@ -4,7 +4,7 @@ The portable site consists of [index.html](index.html) and [public-index.json](p
 
 ## Public index / Verejný index
 
-[public-index.json](public-index.json) is a public-only, machine-readable discovery manifest for human and AI readers. It links to released works, study evidence, methods and checksums, and the 17 public Observatory datasets. Each file entry includes its repository path, human-facing GitHub URL and direct raw URL. The canonical library catalogue and the linked source data remain authoritative; registry statistics are dated observations.
+[public-index.json](public-index.json) is a public-only, machine-readable discovery manifest for human and AI readers. It links to released works, study evidence, methods and checksums, and the 18 public Observatory datasets. Each file entry includes its repository path, human-facing GitHub URL and direct raw URL. The canonical library catalogue and the linked source data remain authoritative; registry statistics are dated observations.
 
 Update this index when a public edition, study, linked dataset or reported snapshot changes. Keep the GitHub copy and deployed `/public-index.json` byte-identical. Do not copy private archives or unpublished materials into the public manifest. Revisions to the index do not revise any published manuscript or study.
 

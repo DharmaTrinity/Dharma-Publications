@@ -515,6 +515,22 @@
           "path": "research/r03-from-slop-to-culture/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r03-from-slop-to-culture/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "descriptive_audit",
+          "label": {
+            "en": "Source audit",
+            "sk": "Audit zdrojov"
+          },
+          "evidence": {
+            "en": "Pinned sources and descriptive calculations.",
+            "sk": "Fixované zdroje a deskriptívne výpočty."
+          },
+          "limit": {
+            "en": "Not a causal test; interpretive conclusions are not validated by counts.",
+            "sk": "Nie kauzálny test; počty nevalidujú interpretáciu."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -603,6 +619,22 @@
           "path": "research/r04-digital-identity-fragility/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r04-digital-identity-fragility/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "recorded_baseline",
+          "label": {
+            "en": "Recorded baseline",
+            "sk": "Zaznamenané východisko"
+          },
+          "evidence": {
+            "en": "43 URL retrieval records at T0.",
+            "sk": "43 záznamov načítania URL na T0."
+          },
+          "limit": {
+            "en": "Longitudinal follow-up not completed; not a definitive HTTP audit.",
+            "sk": "Následné longitudinálne meranie nedokončené; nie definitívny HTTP audit."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -684,6 +716,22 @@
           "path": "research/r05-pension-paradox/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r05-pension-paradox/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r05-pension-paradox/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "scenario_calculation",
+          "label": {
+            "en": "Scenario calculation",
+            "sk": "Scenárový výpočet"
+          },
+          "evidence": {
+            "en": "Published source vintage and hypothetical arithmetic.",
+            "sk": "Publikovaná revízia zdrojov a hypotetické výpočty."
+          },
+          "limit": {
+            "en": "A scenario, not a forecast or statutory rate.",
+            "sk": "Scenár, nie prognóza či zákonná sadzba."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -765,6 +813,22 @@
           "path": "research/r06-digital-memory/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r06-digital-memory/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "audit_protocol_not_run",
+          "label": {
+            "en": "Audit · protocol not run",
+            "sk": "Audit · protokol nevykonaný"
+          },
+          "evidence": {
+            "en": "Comparative audit and prospective memory protocol.",
+            "sk": "Komparatívny audit a návrh protokolu pamäti."
+          },
+          "limit": {
+            "en": "Functional-memory test not performed.",
+            "sk": "Funkčný test pamäti nevykonaný."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -867,6 +931,22 @@
           "path": "research/r07-ai-autonomy/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/research/r07-ai-autonomy/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "synthetic_oracle_executed",
+          "label": {
+            "en": "Synthetic oracle run",
+            "sk": "Vykonaný syntetický hodnotiteľ"
+          },
+          "evidence": {
+            "en": "Deterministic oracle evaluated seven invented traces.",
+            "sk": "Deterministický hodnotiteľ vyhodnotil sedem vymyslených stôp."
+          },
+          "limit": {
+            "en": "No external runtime or model-performance test.",
+            "sk": "Bez externého runtime testu či výsledku výkonu modelu."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -1123,6 +1203,22 @@
           "path": "research/r08-intent-gap/v1.0/SHA256SUMS",
           "url": "https://github.com/luraevim/Dharma-Publications/blob/main/research/r08-intent-gap/v1.0/SHA256SUMS",
           "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r08-intent-gap/v1.0/SHA256SUMS"
+        },
+        "evidence_status": {
+          "kind": "simulator_pilot_executed",
+          "label": {
+            "en": "Simulator pilot run",
+            "sk": "Vykonaný simulačný pilot"
+          },
+          "evidence": {
+            "en": "48/48 scored outputs meet fixed criteria; six sessions.",
+            "sk": "48/48 výstupov spĺňa fixované kritériá; šesť relácií."
+          },
+          "limit": {
+            "en": "Ceiling effect; no measured difference, not equivalence; no external actions.",
+            "sk": "Stropový efekt; nezistený rozdiel nie je ekvivalencia; bez externých zásahov."
+          },
+          "independently_replicated": "not established in this public register"
         }
       },
       {
@@ -1206,7 +1302,23 @@
           "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/research/r09-distributed-persona/v1.0/SHA256SUMS",
           "sha256": "cc9447f0d2dca6899d5d6cf1b41b43a34afb383637e7db843f46a50b53e7888d"
         },
-        "evidence_scope": "Aggregate historical audit only; source-level reproduction deliberately withheld for privacy. Public comparative sources are cited in the reports."
+        "evidence_scope": "Aggregate historical audit only; source-level reproduction deliberately withheld for privacy. Public comparative sources are cited in the reports.",
+        "evidence_status": {
+          "kind": "aggregate_calculation",
+          "label": {
+            "en": "Aggregate calculation",
+            "sk": "Agregovaný výpočet"
+          },
+          "evidence": {
+            "en": "Counts and counterfactual graph removal from aggregates.",
+            "sk": "Počty a kontrafaktuálne odobratie uzla z agregátov."
+          },
+          "limit": {
+            "en": "No new behavioral test; historical coding not independently replicable from release.",
+            "sk": "Bez nového behaviorálneho testu; historické kódovanie z edície nezávisle nereplikovateľné."
+          },
+          "independently_replicated": "not established in this public register"
+        }
       }
     ]
   },
@@ -1450,6 +1562,87 @@
       "path": "CATALOGUE.md",
       "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/CATALOGUE.md",
       "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/CATALOGUE.md"
+    }
+  },
+  "public_guides": [
+    {
+      "title": {
+        "en": "Reading guide",
+        "sk": "Sprievodca čítaním"
+      },
+      "section_url": "https://luraevim.lonesorbet512.chatgpt.site#reading-guide",
+      "document": {
+        "repository": "luraevim/Dharma-Publications",
+        "path": "portal/READING-GUIDE.md",
+        "url": "https://github.com/luraevim/Dharma-Publications/blob/main/portal/READING-GUIDE.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/portal/READING-GUIDE.md",
+        "sha256": "8d193a66374463ee9a8ddc5f963277aa87b1e5db6100e91a2915e847aba4d016"
+      }
+    },
+    {
+      "title": {
+        "en": "Dharma technical architecture",
+        "sk": "Technická architektúra Dharmy"
+      },
+      "section_url": "https://luraevim.lonesorbet512.chatgpt.site#architecture",
+      "document": {
+        "repository": "luraevim/Dharma-Publications",
+        "path": "portal/DHARMA-ARCHITECTURE.md",
+        "url": "https://github.com/luraevim/Dharma-Publications/blob/main/portal/DHARMA-ARCHITECTURE.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/portal/DHARMA-ARCHITECTURE.md",
+        "sha256": "c920e8e3dd7f1b07fbee8a7f92dc005c8ae897aeb21c3e95b8835da54a114000"
+      }
+    },
+    {
+      "title": {
+        "en": "Evidence register",
+        "sk": "Register dôkazov"
+      },
+      "section_url": "https://luraevim.lonesorbet512.chatgpt.site#evidence",
+      "document": {
+        "repository": "luraevim/Dharma-Publications",
+        "path": "portal/EVIDENCE-REGISTER.md",
+        "url": "https://github.com/luraevim/Dharma-Publications/blob/main/portal/EVIDENCE-REGISTER.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/portal/EVIDENCE-REGISTER.md",
+        "sha256": "00d5a67b7ba9335c07547c90b6a0cbd2d5972e7cd188fb44fa02366bbcb1720f"
+      }
+    },
+    {
+      "title": {
+        "en": "Experiments & results",
+        "sk": "Experimenty a výsledky"
+      },
+      "section_url": "https://luraevim.lonesorbet512.chatgpt.site#experiments",
+      "document": {
+        "repository": "luraevim/Dharma-Publications",
+        "path": "portal/EXPERIMENTS.md",
+        "url": "https://github.com/luraevim/Dharma-Publications/blob/main/portal/EXPERIMENTS.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/portal/EXPERIMENTS.md",
+        "sha256": "7b8075c478584c0a19116a73aaa48db408fe437ed61c41488ab2af8ebae29f08"
+      }
+    },
+    {
+      "title": {
+        "en": "Open review & contributions",
+        "sk": "Otvorená kritika a prispievanie"
+      },
+      "section_url": "https://luraevim.lonesorbet512.chatgpt.site#participate",
+      "document": {
+        "repository": "luraevim/Dharma-Publications",
+        "path": "CONTRIBUTING.md",
+        "url": "https://github.com/luraevim/Dharma-Publications/blob/main/CONTRIBUTING.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Dharma-Publications/main/CONTRIBUTING.md",
+        "sha256": "a7baa4ace7793f08795730c5e6218cf9ffa0e483e1a033f5f7f09fd28600c64f"
+      }
+    }
+  ],
+  "open_review": {
+    "status": "open feedback, not formal peer review",
+    "publication_issues": "https://github.com/luraevim/Dharma-Publications/issues/new?template=review.md",
+    "research_issues": "https://github.com/luraevim/Synthetic-Culture-Observatory/issues/new?template=review.md",
+    "privacy": {
+      "en": "Public feedback only; do not include personal data or private records.",
+      "sk": "Výhradne verejné podnety; nevkladajte osobné údaje ani súkromné záznamy."
     }
   }
 }

@@ -4,6 +4,12 @@
 
 [Public Lurævim website / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · SK/EN · [Portable website source](portal/README.md) · [Unified public index / Spoločný verejný index](portal/public-index.json)
 
+## Start here / Začnite tu
+
+[Reading guide / Sprievodca čítaním](portal/READING-GUIDE.md) · [Dharma technical architecture / Technická architektúra Dharmy](portal/DHARMA-ARCHITECTURE.md) · [Evidence register / Register dôkazov](portal/EVIDENCE-REGISTER.md) · [Experiments and results / Experimenty a výsledky](portal/EXPERIMENTS.md) · [Open review / Otvorená kritika](CONTRIBUTING.md).
+
+These are public navigation and project-status documents, not new manuscript or study editions. / Ide o verejné orientačné dokumenty a stav projektu, nie nové edície diel alebo štúdií.
+
 Filozofické, etické a technologické diela / Philosophical, ethical and technological works.
 
 | Work / Dielo | Slovenčina | English |

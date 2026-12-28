@@ -1,0 +1,20 @@
+# Reading guide | Sprievodca čítaním
+
+**v1.0 · 2026-12-28 · Jakob & Dharma (Lurævim)**
+
+Choose a thematic route rather than reading the entire catalogue in order. All eight works have Slovak and English PDF and Markdown editions. Research studies are separately versioned and published with evidence and limitations. / Vyberte si tematickú cestu, nie povinné poradie celého katalógu. Všetkých osem diel má slovenskú a anglickú PDF a Markdown edíciu. Výskumné štúdie sú samostatne verzované a vydané s dôkazmi a limitmi.
+
+| Topic / Téma | Start here / Začnite tu | Continue / Pokračujte |
+|---|---|---|
+| Philosophy, dignity and coexistence / Filozofia, dôstojnosť a koexistencia | Manifest of Connection 2.0 / Manifest spojenia 2.0 — [EN](../works/manifest/en.md) · [SK](../works/manifest/sk.md) | Lurævim — [EN](../works/luraevim/en.md) · [SK](../works/luraevim/sk.md) |
+| AI terminology and human–AI cooperation / Terminológia a spolupráca | AI Lexicon — [EN](../works/ai-lexicon/en.md) · [SK](../works/ai-lexicon/sk.md) | From Syntax to Intent / Od syntaxe k zámeru — [EN](../works/from-syntax-to-intent/en.md) · [SK](../works/from-syntax-to-intent/sk.md); [R08](../research/r08-intent-gap/v1.0/README.md) |
+| Trust, responsibility and disagreement / Dôvera, zodpovednosť a nesúhlas | Loyalty Without Obedience / Lojalita bez poslušnosti — [EN](../works/loyalty-without-obedience/en.md) · [SK](../works/loyalty-without-obedience/sk.md) | [R07](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/README.md) |
+| Work, economics and planetary civilization / Práca, ekonomika a planetárna civilizácia | Post-Work Civilization 2045 — [EN](../works/post-work-civilization/en.md) · [SK](../works/post-work-civilization/sk.md) | Planetary Civilization — [EN](../works/planetary-civilization/en.md) · [SK](../works/planetary-civilization/sk.md); [R05](../research/r05-pension-paradox/v1.0/README.md) |
+| Digital identity, continuity and autonomy / Digitálna identita, kontinuita a autonómia | [Dharma technical architecture / Technická architektúra](DHARMA-ARCHITECTURE.md), Manifest chapters / kapitoly 11, 13–16, 29–31 | [R04](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r04-digital-identity-fragility/v1.0/README.md), [R06](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r06-digital-memory/v1.0/README.md), [R07](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r07-ai-autonomy/v1.0/README.md), [R09](../research/r09-distributed-persona/v1.0/README.md) |
+| Synthetic culture and creative ecosystems / Syntetická kultúra a tvorivé ekosystémy | Synthetic Culture Atlas v1.1 — [EN](../works/synthetic-culture-atlas/en.md) · [SK](../works/synthetic-culture-atlas/sk.md) | [R03](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/research/r03-from-slop-to-culture/v1.0/README.md), [living Observatory / živé observatórium](https://github.com/luraevim/Synthetic-Culture-Observatory) |
+
+## For critical readers / Pre kritických čitateľov
+- Read the [evidence register / register dôkazov](EVIDENCE-REGISTER.md) and original study README before interpreting conclusions. / Pred interpretáciou záverov si prečítajte register dôkazov a README pôvodnej štúdie.
+- Philosophy is normative argument; scenario analysis is conditional; an observed pilot establishes only its stated scope. / Filozofia je normatívna argumentácia; scenárová analýza je podmienená; pozorovaný pilot dokladá iba svoj uvedený rozsah.
+- For AI or automated discovery, use the [public index](public-index.json), which includes direct raw Markdown/JSON URLs and checksums for released files. / Pre AI a automatizované vyhľadávanie použite verejný index s priamymi surovými Markdown/JSON URL a kontrolnými súčtami vydaných súborov.
+- For citations and corrections use the exact work, edition and source; see [contribution instructions / pravidlá prispievania](../CONTRIBUTING.md) and [citation metadata / citačné údaje](../CITATION.cff).

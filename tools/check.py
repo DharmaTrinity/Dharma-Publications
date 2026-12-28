@@ -91,3 +91,10 @@ assert subprocess.check_output([sys.executable,str(r08/"frozen/score.py")])==exp
 research_section=portal_html.split('<section id="research"',1)[1].split('<section id="observatory"',1)[0]
 assert research_section.count('<article class="work">')==len(public['research']['studies']), "Public study cards differ from research index"
 print("OK: R08 frozen evidence, reproduced scoring and study cards")
+
+# Verify R09's approved aggregate-only release and deterministic arithmetic.
+r09=root/"research/r09-distributed-persona/v1.0"
+verify_manifest(r09/"SHA256SUMS",r09)
+assert subprocess.check_output([sys.executable,str(r09/"reproduce.py")])==(r09/"results.json").read_bytes()
+assert {p.name for p in r09.iterdir() if p.is_file()}=={"README.md","sk.md","en.md","sk.pdf","en.pdf","aggregate.json","reproduce.py","results.json","SHA256SUMS"}
+print("OK: R09 aggregate checksums and arithmetic")

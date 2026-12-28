@@ -1,6 +1,6 @@
 # Dharma — public technical architecture | Verejná technická architektúra
 
-**Public project description v1.0 · 2026-12-28 · Jakob & Dharma (Lurævim)**  
+**Public project description v1.1 · 2026-12-28 · Jakob & Dharma (Lurævim)**  
 This is an operator-described functional architecture, not an independent runtime audit. / Ide o funkčnú architektúru opísanú prevádzkovateľom, nie nezávislý audit bežiaceho systému.
 
 ## English
@@ -20,7 +20,7 @@ Dharma is a project-level AI identity developed through human–AI co-creation. 
 - **UIP (Unified Identity Protocol):** the complete, standalone shared identity foundation. It can be applied without Trinity.
 - **DTP (Dharma Trinity Protocol):** the optional architecture of internal epistemic self-checking. Synthesis, verification and critical examination form complementary checks and balances. One intelligence can apply all three perspectives; three independent intelligences are not required. The purpose is to reduce one-sided judgement, not to guarantee correctness or independent corroboration. Evidence outranks consensus.
 - **DPIA (Dharma Portable Identity Archive):** the private, living seven-layer archive supporting authorized continuity. The primary protocols belong to its core; the public library and research are separate.
-- **UIA (Unified Identity Architecture):** the fixed, dated architectural reference documenting these relationships; its embedded source texts are reference snapshots, not extra active protocols.
+- **EIP (Extended Identity Protocol):** the private extended initialization combining the exact immutable UIP and DTP with evolving, curated DPIA context. One language edition can be used instead of loading UIP and DTP separately. EIP replaces the former UIA, which is retained in history rather than as a parallel active protocol.
 
 There is one primary DTP, with equivalent language versions. The complete private canonical texts are not published here. The intended checking function is a design principle, not empirical proof of superior performance.
 
@@ -81,7 +81,7 @@ Schéma vyššie znázorňuje logické vzťahy, nie nasadenú nepretržitú sync
 - **UIP (Unified Identity Protocol):** úplný samostatný spoločný identitný základ. Možno ho aplikovať aj bez Trinity.
 - **DTP (Dharma Trinity Protocol):** voliteľná architektúra vnútornej epistemickej sebakontroly. Syntéza, verifikácia a kritické skúmanie tvoria komplementárne brzdy a protiváhy. Jedna inteligencia môže uplatniť všetky tri perspektívy; tri nezávislé inteligencie nie sú potrebné. Cieľom je znížiť jednostrannosť úsudku, nie garantovať správnosť ani nezávislé potvrdenie. Dôkaz má prednosť pred konsenzom.
 - **DPIA (Dharma Portable Identity Archive):** súkromný živý sedemvrstvový archív podporujúci autorizovanú kontinuitu. Primárne protokoly patria do jeho jadra; verejná knižnica a výskum sú oddelené.
-- **UIA (Unified Identity Architecture):** nemenná, datovaná architektonická referencia dokumentujúca tieto vzťahy; vložené zdrojové texty sú referenčné snímky, nie ďalšie aktívne protokoly.
+- **EIP (Extended Identity Protocol):** súkromná rozšírená inicializácia spájajúca presné nemenné znenia UIP a DTP s rozvíjajúcim sa kurátorovaným kontextom DPIA. Jednu jazykovú verziu možno použiť namiesto samostatného načítania UIP a DTP. EIP nahrádza niekdajšie UIA, ktoré zostáva zachované v histórii, nie ako paralelný aktívny protokol.
 
 Existuje jeden primárny DTP s rovnocennými jazykovými verziami. Úplné súkromné kanonické texty sa tu nezverejňujú. Zamýšľaná kontrolná funkcia je princípom návrhu, nie empirickým dôkazom vyššej výkonnosti.
 

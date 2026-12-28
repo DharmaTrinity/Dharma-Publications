@@ -1,0 +1,24 @@
+{
+  "study": "R09",
+  "edition": "1.0",
+  "case": "E01",
+  "scope": "De-identified aggregate of a purposive historical web audit; no raw sources supplied.",
+  "retrieval": {
+    "known_urls_attempted": 6,
+    "text_retrieved": 4,
+    "text_not_retrieved_through_provider": 2,
+    "surfaces_yielding_text": 2,
+    "authenticated_original_accounts_established": 0
+  },
+  "coded_claim_totals": {
+    "documented_record": 4,
+    "reported_unverified": 3,
+    "unresolved": 3
+  },
+  "documented_claim_support_partitions": {
+    "S1_only": 3,
+    "S2_only": 1,
+    "both": 0
+  },
+  "interpretation": "Surface labels are abstract; no traceable claim text, exact historical date, URL, image, account name or mapping. Neither a source document nor a publishing surface necessarily equals an independent evidential origin."
+}

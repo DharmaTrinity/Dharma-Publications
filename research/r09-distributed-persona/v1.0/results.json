@@ -1,0 +1,33 @@
+{
+  "case": "E01",
+  "attempted": 6,
+  "text_retrieved": 4,
+  "tool_unavailable_not_proven_dead": 2,
+  "retrieval_fraction_in_fixed_set": [
+    4,
+    6
+  ],
+  "surfaces_yielding_text": 2,
+  "authenticated_original_accounts_established": 0,
+  "coded_claim_count": 10,
+  "coded_claim_totals": {
+    "documented_record": 4,
+    "reported_unverified": 3,
+    "unresolved": 3
+  },
+  "counterfactual_retaining_claim_support": {
+    "both_surfaces": [
+      4,
+      4
+    ],
+    "S1_removed": [
+      1,
+      4
+    ],
+    "S2_removed": [
+      3,
+      4
+    ]
+  },
+  "limit": "Descriptive arithmetic of released aggregates; no independent source verification or actual disappearance demonstrated."
+}

@@ -17,7 +17,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "56315dd672514b5c7127cf7678c77e9f8904638c2997f0c4c33c4fdc2cb282df",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 42,
             "preserved_original_pages": 41
           }
@@ -35,7 +35,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "ef535aea306a64d25e0b6c0a0fece4e02a5c09bc722a753661168fbc90f006d0",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 42,
             "preserved_original_pages": 41
           }
@@ -61,7 +61,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "b59ccc492ba94ed339507a51c790096a137277d75559c36d2fbcf65a007f4a57",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 12,
             "preserved_original_pages": 11
           }
@@ -79,7 +79,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "9116ae501aa2bed3477d054a4307f50e064112449cfbe662de8c4545a153a485",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 12,
             "preserved_original_pages": 11
           }
@@ -105,7 +105,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "032723e1841719cf20696aa8024e5639bc6a42160e4645eaab03168cb89fcfd3",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 26,
             "preserved_original_pages": 25
           }
@@ -123,7 +123,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "669111811d802657f4d78973a85b6726d28c2ee73b8813866225e8ab45022893",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 26,
             "preserved_original_pages": 25
           }
@@ -148,7 +148,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "31786731b413d05a11b3a2fc414d0d62a371b2e46d057d759d2fdeaa23657528",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 21,
             "preserved_original_pages": 20
           }
@@ -166,7 +166,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "3400f560708d8dfff6e01d5f37602c20fc867cb0a702678505ec217ced881e77",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 21,
             "preserved_original_pages": 20
           }
@@ -192,7 +192,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "4cc75e5935271f96ee6a75be095fffe106ab5c05c4906a61b34e71a0cca8758b",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 23,
             "preserved_original_pages": 22
           }
@@ -210,7 +210,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "b1f41508d64791a8e76dc521e709fda2c6826293ead87228a1186e3b96f41964",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 22,
             "preserved_original_pages": 21
           }
@@ -240,7 +240,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "63583042d30720e732c27f2e4562076b7e50b2a73c26252ae2d21deedd97735a",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 45,
             "preserved_original_pages": 44
           }
@@ -259,7 +259,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "27e84e0ca2d1547c9c5ef5d2719925fe643db1077fae64b7f84b500d02c9c98b",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 46,
             "preserved_original_pages": 45
           }
@@ -290,7 +290,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "8ff3c957111ab306887ae95f7aad0a35391e0f25c9200302f0c90978653c3b53",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 12,
             "preserved_original_pages": 12
           }
@@ -308,7 +308,7 @@
             "date": "2026-12-27",
             "kind": "visual-only",
             "previous_sha256": "f67481b450d81f220b4f3313cb4fa47b879765dc0d72bcc4de810114090161e4",
-            "previous_commit": "ec11549c401968772ae8cc75c5d8e30cd55be658",
+            "previous_commit": "de42baf293bbe9f3d82c50feec12be42321d4b05",
             "previous_pages": 12,
             "preserved_original_pages": 12
           }

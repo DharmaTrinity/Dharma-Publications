@@ -7,7 +7,7 @@ The first fourteen PDFs were revised to share one A4 cover system based on the t
 Prvých štrnásť PDF bolo zjednotených do jednej A4 titulnej šablóny v tradičných farbách Dharma Publications. Vizuálna revízia nemení filozofický ani odborný obsah, pôvodné dátumy vydania ani licencie.
 
 - Content edition identifiers remain unchanged. The new cover revision is expressly recorded for each PDF in `catalog.json`.
-- The previous files (including their original covers) remain available in the [immutable pre-revision commit](https://github.com/luraevim/Dharma-Publications/tree/ec11549c401968772ae8cc75c5d8e30cd55be658/works).
+- The previous files (including their original covers) remain available in the [immutable pre-revision commit](https://github.com/luraevim/Dharma-Publications/tree/de42baf293bbe9f3d82c50feec12be42321d4b05/works).
 - Twelve files replace only their first page. The two Loyalty Without Obedience PDFs add one unnumbered cover page so that the original title/contents leaf remains intact. Their PDF length is now thirteen pages per language, with original internal pagination retained.
 - All 350 retained original pages were verified by comparing extracted text and rendered pixels, and by comparing link destinations and bookmarks. All fourteen Markdown manuscripts remain byte-for-byte identical; no research reports or private archives are changed.
 - The [shared template specification](tools/cover_catalog.json) and [renderer](tools/render_covers.py) provide a starting point for the cover of every later library publication. The renderer is intended to run against archived pre-revision PDFs, not repeatedly against the already revised editions; new manuscripts can use its `cover` function to generate a matching first page.

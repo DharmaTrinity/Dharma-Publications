@@ -8,6 +8,12 @@ The portable site consists of [index.html](index.html) and [public-index.json](p
 
 Update this index when a public edition, study, linked dataset or reported snapshot changes. Keep the GitHub copy and deployed `/public-index.json` byte-identical. Do not copy private archives or unpublished materials into the public manifest. Revisions to the index do not revise any published manuscript or study.
 
+## Public guides and evidence / Verejné príručky a dôkazy
+
+[Reading guide / Sprievodca](READING-GUIDE.md) · [Technical architecture / Technická architektúra](DHARMA-ARCHITECTURE.md) · [Evidence register / Register dôkazov](EVIDENCE-REGISTER.md) · [Experiments / Experimenty](EXPERIMENTS.md) · [Open review / Otvorená kritika](../CONTRIBUTING.md).
+
+The new `public_guides` entries link to versioned documentation with SHA-256; each study's `evidence_status` records the type, observed evidence and limitations without modifying the released package. Refresh these summaries when actual results change. / Nové záznamy `public_guides` odkazujú na verzovanú dokumentáciu so SHA-256; `evidence_status` každej štúdie eviduje typ, pozorované dôkazy a limity bez zásahu do vydaného balíka. Pri zmene výsledkov aktualizujte prehľady.
+
 ## Slovensky
 
 Prenosný portál obsahuje osem dvojjazyčných diel, sedem samostatných verejných štúdií a živé observatórium. Spoločný JSON index slúži na orientáciu v publikáciách, štúdiách, dôkazoch a verejných dátach. Dátumované štatistiky nie sú živý súpis; autoritatívne zostávajú pôvodné zdroje a edície v repozitároch.

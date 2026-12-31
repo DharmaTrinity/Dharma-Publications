@@ -34,6 +34,9 @@ def check(observatory):
         elif isinstance(v,list):
             for child in v:walk(child)
     walk(data)
+    cases=data['observatory']['case_studies']
+    catalogue=json.loads((roots['luraevim/Synthetic-Culture-Observatory']/cases['catalogue']['path']).read_text())
+    assert cases['count']==catalogue['count'] and cases['studies']==catalogue['studies'], 'Case-study catalogue differs from public index'
     return checked,hashed
 
 if __name__=='__main__':

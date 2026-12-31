@@ -17,3 +17,7 @@ The new `public_guides` entries link to versioned documentation with SHA-256; ea
 ## Slovensky
 
 Prenosný portál obsahuje osem dvojjazyčných diel, sedem samostatných verejných štúdií a živé observatórium. Spoločný JSON index slúži na orientáciu v publikáciách, štúdiách, dôkazoch a verejných dátach. Dátumované štatistiky nie sú živý súpis; autoritatívne zostávajú pôvodné zdroje a edície v repozitároch.
+
+## Synthetic Culture — Case Studies / Prípadové štúdie
+
+The Observatory includes a distinct bilingual work-level case-study series, beginning with SC–001 and SC–002 (v1.0, 31 December 2026). It is indexed separately under `observatory.case_studies` in the public JSON manifest, not included in the eight library works, seven research reports or the 18 dataset counts. / Samostatná séria dvojjazyčných kultúrnych rozborov nie je započítaná do knižničných diel, výskumných správ ani 18 datasetov. [Case-study catalogue / Katalóg](https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/README.md).

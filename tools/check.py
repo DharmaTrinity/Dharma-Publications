@@ -98,3 +98,14 @@ verify_manifest(r09/"SHA256SUMS",r09)
 assert subprocess.check_output([sys.executable,str(r09/"reproduce.py")])==(r09/"results.json").read_bytes()
 assert {p.name for p in r09.iterdir() if p.is_file()}=={"README.md","sk.md","en.md","sk.pdf","en.pdf","aggregate.json","reproduce.py","results.json","SHA256SUMS"}
 print("OK: R09 aggregate checksums and arithmetic")
+
+# Cultural case studies belong to the Observatory, not library or R-series counts.
+cases=public['observatory']['case_studies']
+assert cases['count']==len(cases['studies'])
+assert len({x['id'] for x in cases['studies']})==cases['count']
+case_section=portal_html.split('<section id="case-studies"',1)[1].split('<section id="architecture"',1)[0]
+assert case_section.count('<article class="work">')==cases['count']
+for st in cases['studies']:
+ for lang,ed in st['editions'].items():
+  assert ed['markdown']['url'] in case_section and ed['pdf']['url'] in case_section
+print("OK: public case-study cards and discovery index")
